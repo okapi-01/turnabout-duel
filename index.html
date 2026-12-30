@@ -1,0 +1,871 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="referrer" content="no-referrer"><title>逆转裁判 · 证言交锋</title><meta name="description" content="双人法庭卡牌对战，支持单人练习、昵称入座和房间码邀请。非官方同好作品，仅供非商业交流。"><meta name="robots" content="noindex,nofollow"><meta name="color-scheme" content="light"><style>*{box-sizing:border-box}html{background:#170e24;color:#fff5db;font-size:16px;--gold:#ffd78b;--paper:#fff1cf;--ink:#332338;--r:#b12d3b;--b:#235ea0;--slab:"Songti SC",STSong,"Noto Serif SC","SimSun",serif}body{margin:0;font:1rem/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;isolation:isolate}button,input,select{color:inherit;font:inherit;min-height:42px}button,select{cursor:pointer}button{font-weight:650;padding:9px 16px;background:#35233d;border:1px solid #b08b65;border-radius:5px;color:#fff0cd;transition:filter .16s,transform .16s;touch-action:manipulation}button:hover:not([disabled]){filter:brightness(1.14);transform:translateY(-2px)}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #f7ad43;outline-offset:2px}button:disabled{opacity:.55;cursor:default}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--slab);font-weight:900}h2{letter-spacing:3px;font-size:1.85rem}h3{margin:12px 0 5px;color:#8a3528}b,strong{font-weight:750}p{line-height:1.7}small{font-size:.85rem}#scene{z-index:-2;position:fixed;inset:0;overflow:hidden;background:radial-gradient(ellipse,#ffc06b 5%,#5c282f 65%,#220f25 100%)}#scene svg{position:absolute;width:max(100vw,110vh);height:100%;left:50%;transform:translateX(-50%)}#scene:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,#1409182b 64%,#0e07195c 88%,#130e1bd9)}#root{min-height:100vh;min-height:100dvh}.lobby{display:grid;min-height:100vh;min-height:100dvh;place-items:center;align-content:center;gap:16px;padding:clamp(86px,17vh,195px) 16px 62px;position:relative;overflow:hidden}.hero{position:absolute;left:17%;bottom:20.6%;width:min(23vw,36vh);transform:translateX(-50%);filter:drop-shadow(0 8px 0 #230d27ad) drop-shadow(0 0 20px #ffb84a44)}.hero.right{left:83%}.hero svg{display:block;width:100%}.brand{transform:skew(-7deg) rotate(-2deg);text-align:center;position:relative;margin-top:-4px;filter:drop-shadow(0 4px #200e24)}.brand h1{line-height:1.12;color:white;font-size:clamp(3.1rem,8.4vh,5rem);font-family:var(--slab);text-shadow:1px 2px #7c3130,-2px -2px #371625,3px 5px #3e1822,0 0 18px #371625;letter-spacing:5px;white-space:nowrap}.brand h1 i{font-style:normal;color:#ffda81}.brand span{font:700 .78rem/1.4 Georgia,serif;letter-spacing:5px;color:var(--gold);padding:3px 12px;background:#35192c}.paper,dialog{position:relative;background:linear-gradient(105deg,#fde8bb,#fff7e6 44%,#fdefce 85%,#f3d69f);color:var(--ink);border:3px solid #603732;outline:1px solid #ffe8a2;box-shadow:inset 0 0 0 4px #ffe7b2,inset 0 0 0 5px #b48651,0 15px 30px #130c1fd1;border-radius:6px;padding:26px 31px 24px;width:min(446px,100%)}.letter{text-align:center;animation:in .32s ease-out}.letter:before,.letter:after{content:"◆";color:#915531;position:absolute;top:8px;font-size:.83rem}.letter:before{left:12px}.letter:after{right:12px}.eyebrow,.bookhead{font:700 .78rem/1.4 Georgia,serif;color:#895430;letter-spacing:3px}.byline{font-size:.875rem;color:#6d473a;margin:4px 0 12px}.seal{width:58px;height:58px;position:absolute;right:24px;top:21px;display:grid;place-items:center;transform:rotate(13deg);font:800 1.05rem var(--slab);color:#b53d36;border:3px double;border-radius:50%}.rows{display:grid;gap:11px}.tabs{display:flex;gap:3px;padding:3px;background:#c7914c38;border-radius:6px}.tabs button{flex:1;min-height:36px;font-size:.94rem;color:#6b422f;background:none;border:0;padding:6px}.tabs .on{background:#fff9e9;color:#94242e;box-shadow:0 1px 4px #61413155}label{display:flex;align-items:center;text-align:left;font-weight:650;gap:12px;font-size:.94rem}input,select{flex:1;min-width:0;font-size:1rem;border-radius:4px;padding:8px 10px;background:#fffaf0;border:1px solid #be955b}select{appearance:none;background:#fffaf0 url("data:image/svg+xml,%3Csvg fill='none' stroke='%23663424' stroke-width='2' viewBox='0 0 14 8' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1L7 7L13 1'/%3E%3C/svg%3E") no-repeat right 10px center/12px;padding-right:25px}.primary{background:linear-gradient(#c23d3d,#921d2b);border-color:#762331;color:#fff6dd;box-shadow:inset 0 0 0 2px #d48452,0 3px #631927;font-weight:800;letter-spacing:2px}.letter .primary{font-size:1.08rem;min-height:48px}.hollow{background:transparent;color:#703829;border:1px solid #b48a5a}.text{background:none;padding:3px 8px;min-height:30px;border:0;color:inherit;font-size:.925rem;text-decoration:underline;text-decoration-color:#b89570;text-underline-offset:4px}.line{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:9px}.lobby footer{position:absolute;bottom:12px;font-size:.8rem;color:#ffe6bc;text-align:center;padding:0 15px;text-shadow:0 1px 3px #0d0012}.code{font:bold clamp(1.5rem,5vw,2rem) monospace;letter-spacing:.13em;color:#962f2e;border:1px dashed #b57745;border-width:1px 0;display:block;padding:12px 0;margin:10px auto;user-select:all}#msg{pointer-events:none;position:fixed;bottom:16%;left:50%;transform:translateX(-50%);z-index:15;max-width:min(96%,500px);width:max-content;padding:11px 20px;border-radius:7px;background:#160e26f2;color:#ffe4aa;box-shadow:0 3px 16px #0005;text-align:center}#msg:empty{display:none}dialog{padding:26px;max-height:87dvh;width:min(530px,94vw);overflow:auto}dialog::backdrop{background:#090619b8;backdrop-filter:blur(4px)}dialog[open]{animation:in .17s ease-out}dialog h2{font-size:1.55rem;margin:0 22px 12px 0}dialog p{margin-bottom:9px}dialog .line{margin:13px 0 3px}dialog .close{position:absolute;top:9px;right:9px;color:#603732;background:none;border:0;font-size:1.55rem;line-height:1;min-width:40px;padding:3px}.note{background:#efd7a65e;border-left:3px solid #ae6a43;padding:10px 12px;margin:10px 0;font-size:.95rem}.rule{padding:6px 0}.rule summary{font-weight:bold;cursor:pointer;color:#832829}.rule p{margin-top:5px}.rule+.rule{border-top:1px solid #75362440}.inline{font-size:.89rem;color:#72422d}#dialog button.primary{min-width:125px}@keyframes in{from{transform:translateY(9px);opacity:.25}}
+@media(max-width:840px){.hero{left:10%;width:25vw}.hero.right{left:90%}}@media(max-width:630px){.lobby{padding:98px 12px 65px;gap:10px}.hero{width:76px;left:calc(50% - 139px);bottom:auto;top:15px}.hero.right{left:calc(50% + 139px)}.paper{padding:22px 20px 19px}.lobby footer{font-size:.77rem}.seal{right:17px;width:48px;height:48px;font-size:.92rem}.brand h1{font-size:3rem}}@media(max-height:720px) and (min-width:631px){.lobby{padding:60px 16px 46px;gap:9px}.letter{padding:16px 26px}.rows{gap:8px}.brand h1{font-size:2.75rem}.brand span{font-size:.72rem}.letter h2{font-size:1.55rem}.letter .byline{margin:3px 0 7px}}
+.game{--card:clamp(88px,8vw,118px);max-width:1550px;margin:auto;min-height:650px;height:100dvh;display:grid;grid-template-rows:auto auto minmax(255px,1fr) auto auto;gap:8px;padding:0 clamp(10px,3vw,50px) 14px;background:#130f23a6;backdrop-filter:blur(3px)}
+.bar,.heading,.deskhead,.controls{display:flex;align-items:center;gap:10px}.heading,.deskhead{color:#ffe5ad;justify-content:space-between;font-weight:700}.heading small{color:#e1c6af;font-weight:400}.space{flex:1}.bar{font-size:.9rem;min-height:38px}.bar button{font-size:.9rem}.token{font-family:monospace;color:#ffdb95;letter-spacing:1px}#connection{font-size:.8rem;color:#e3dac6}
+.scores{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:2vw}.player{display:flex;align-items:center;gap:10px;border:1px solid #e8bc89;border-radius:6px;background:linear-gradient(105deg,var(--tone),#221c31 93%);padding:6px clamp(10px,2vw,30px);min-width:0;box-shadow:0 5px 10px #08071460}.player div{min-width:0}.player svg{width:46px;flex-shrink:0;filter:drop-shadow(0 2px 2px #0006)}.player b,.player small{display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}.player strong{margin-left:auto;font:bold 2.15rem Georgia;color:#fff1be}.player.live{outline:2px solid var(--gold);outline-offset:1px}.player:last-child{flex-direction:row-reverse;background:linear-gradient(-105deg,var(--tone),#221c31 93%);text-align:right}.player:last-child strong{margin-left:0;margin-right:auto}.vs{display:grid;text-align:center}.vs b{color:var(--gold);letter-spacing:2px;font-family:var(--slab)}
+.playfield{display:grid;min-height:0;grid-template-columns:minmax(0,1fr) auto;gap:10px}.desk,.supply,.tray,.hint{background:#231931f7;border:1px solid #9b7657;border-radius:7px;box-shadow:0 6px 12px #0c071b66}.desk{display:grid;grid-template-rows:40px minmax(0,1fr);overflow:hidden}.deskhead{padding:0 8px 0 15px;font-size:.95rem;border-bottom:1px solid #855d46}.deskhead button{line-height:1.2;min-height:30px;padding:3px 10px;margin-left:4px;font-size:.87rem}
+.stage{overflow:auto;display:flex;position:relative;background:radial-gradient(#c3d4ae22 1px,transparent 1.6px) 0 0/20px 20px,radial-gradient(ellipse at center,#274e4c,#142f32);scrollbar-width:thin;scrollbar-color:#b48d54 #1c2528;overscroll-behavior:contain;box-shadow:inset 0 0 30px #0004}
+#mat{position:relative;--unit:124px;margin:auto;flex-shrink:0;width:calc(var(--cols)*var(--unit));height:calc(var(--rows)*var(--unit));font-size:clamp(13px,calc(var(--unit)*.121),18px)}
+.point,.joint{position:absolute;transform:translate(-50%,-50%)}.point{width:calc(var(--unit)*.74);height:calc(var(--unit)*.74)}.joint{z-index:2}.wire{background:#205840;color:#e4ffc1;border-color:#abce86;font-weight:700;font-size:.76em;min-height:0;line-height:1.1;padding:3px 5px;white-space:nowrap;box-shadow:0 1px 5px #081f16aa}.wire.vertical,.wire.vertical:hover{transform:rotate(90deg)}
+.red{--tone:#aa3044;--pale:#ffe0d8}.blue{--tone:#2562a6;--pale:#d8eeff}.gray{--tone:#655c69;--pale:#e4e0da}
+.tile,.spot{display:flex;width:100%;height:100%;padding:0;align-items:center;flex-direction:column;justify-content:center;gap:.2em;border:2px solid var(--tone);background:linear-gradient(140deg,#fffbed,var(--pale));border-radius:5px;color:var(--tone);line-height:1.2;box-shadow:0 4px #15162785;font-size:inherit}.tile b{font-family:var(--slab);font-size:1.13em}.tag{font:700 .95em Georgia;color:var(--tone)}.worth{font-weight:700;color:#51423c;font-size:.94em}.worth.red,.worth.blue{background:var(--tone);color:white;padding:1px 5px;border-radius:2px}.judge{background:#3a2333;border-color:#e6ad65;color:#f4d191}.judge svg{height:55%;width:75%}.spot,.legal,.chosen{outline:2px solid #ffdf79;outline-offset:2px;box-shadow:0 0 12px #fcc25caf}.chosen{outline-color:white;outline-width:4px}.spot{background:#d6af521f;border:1px dashed #ffd477;font-size:1.7em;color:#ffdf84}.spot small{font-size:.51em}
+.supply{display:flex;flex-direction:column;gap:10px;padding:12px 14px;overflow:auto;max-width:calc(3 * var(--card) + 53px)}.cards{display:flex;flex-wrap:nowrap;gap:9px;align-items:center}.card{display:block;padding:0;border:0;min-height:0;background:none;flex:none;position:relative;box-shadow:0 4px #120e1c}.face{--size:var(--card,112px);width:var(--size);aspect-ratio:.87;display:flex;flex-direction:column;justify-content:space-evenly;text-align:center;align-items:center;border:3px solid var(--tone);border-radius:5px;box-shadow:inset 0 0 0 2px #fffefa,0 2px 5px #0002;background:linear-gradient(150deg,#fffcf3,#f6eaca);font-size:clamp(.875rem,calc(var(--size)*.15),1.1rem);line-height:1.1;color:var(--tone);font-weight:700}.face small{font-size:clamp(.75rem,calc(var(--size)*.135),.91rem);color:#432d2a;white-space:nowrap;letter-spacing:-.04em}.face b{font-size:1.26em;white-space:nowrap;font-family:Georgia,var(--slab)}.face span{color:var(--tone)}.dual{border-bottom-color:var(--ink)}.face.witness{--tone:#936537}.face svg{height:50%;width:85%}.face.link{--tone:#347344}.face.link b{font-size:1.12em}.face:is(.wait,.swap,.object,.cut,.remove){--tone:#a5252c}.face:is(.wait,.swap,.object,.cut,.remove) b{font-style:italic;transform:rotate(-8deg);font-size:1.55em;text-shadow:1px 1px #ffae49}.card.selected{outline:3px solid #ffda78;outline-offset:2px;transform:translateY(-4px)}.available{box-shadow:0 2px 9px #ffb95a66}.card.muted{filter:saturate(.68) brightness(.84)}.card.muted:hover{filter:none}.logs{margin-top:4px;font-size:.92rem}.logs p{border-top:1px solid #fff2ce22;padding:6px 0;color:#eedec8}.logs p:first-of-type{color:#ffd68c}.hint{display:flex;align-items:center;gap:12px;padding:6px 16px;background:#39223af5;min-height:55px;font-size:.97rem}.hint strong{color:#ffd28a}.faceJudge svg{width:40px;height:40px;display:block}.tray{padding:12px 17px;display:flex;align-items:center;justify-content:center;gap:20px}.tray .heading{flex-direction:column;gap:4px}.controls{flex-wrap:wrap;justify-content:flex-end;margin-left:auto;gap:8px}.controls button{font-size:.94rem;padding:7px 12px}.controls button.primary{letter-spacing:0}
+@media(min-width:851px) and (max-height:760px){.game{--card:88px;gap:6px;padding-bottom:7px}.tray{padding:6px 14px}.hint{min-height:42px;padding:3px 12px}.player svg{width:38px}}
+@media(max-width:1000px){.game{--card:84px}.controls{gap:6px}.controls button{padding:7px 10px}.tray{gap:12px}}
+@media(max-width:850px){.game{--card:clamp(78px,21vw,91px);min-height:690px;max-height:1150px;gap:6px;padding:0 8px 8px;grid-template-rows:auto auto minmax(303px,1fr) auto auto}.playfield{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(195px,1fr) auto;gap:6px}.supply{display:flex;max-width:none;flex-direction:row;align-items:center;justify-content:center;padding:6px;overflow:visible}.supply .heading,.tray .heading{flex-direction:column;font-size:.9rem;gap:4px}.game .face{aspect-ratio:.9}.logs{display:none}.tray{padding:8px;gap:8px;flex-wrap:wrap}.tray .cards{justify-content:center}.controls{margin:0;justify-content:center}.controls button{min-height:35px;font-size:.9rem;padding:5px 10px}.card.selected{transform:translateY(-1px)}.hint{font-size:.9rem;padding:5px 9px;min-height:48px}.player{font-size:.94rem;padding:3px 8px;gap:6px}.player svg{width:37px}.player strong{font-size:1.6rem}.vs{font-size:.9rem}.vs b{letter-spacing:0}.bar{gap:4px;min-height:33px}.bar button{padding:0 6px}.desk{grid-template-rows:36px minmax(0,1fr)}.faceJudge svg{width:33px;height:33px}.cards{gap:7px}.face small{font-size:12px}.face.link b{font-size:1em}.face:is(.wait,.swap,.object,.cut,.remove) b{font-size:1.23em}}
+@media(max-width:570px){.tray .heading{display:none}.controls:not(:empty){width:100%}.game{min-height:732px}.bar{font-size:.83rem}.bar button{font-size:.83rem;padding:0 4px}.player svg{display:none}.vs small{font-size:.78rem}.player small{font-size:.8rem}.supply{gap:7px}.supply .heading{font-size:.81rem}.supply .heading small{font-size:.76rem}.token{letter-spacing:0}.scores{gap:8px}.face small{font-size:.75rem}.hint{gap:7px}.tray{padding:7px 3px}.supply .face,.tray .face{--size:clamp(70px,calc(25vw - 13px),88px)}.player div{line-height:1.45}.controls button{padding:6px 9px}#connection{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.face{border-width:2px}.deskhead{font-size:.9rem}.stage{min-height:0}}
+@media(max-width:360px){.game{padding-left:4px;padding-right:4px}.cards{gap:4px}.supply .face,.tray .face{--size:calc(25vw - 9px)}.face small{font-size:11px}.bar button{padding:0 2px}.face.link b{font-size:.94em}.hero{width:61px;left:12%}.hero.right{left:88%}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.lobby footer{display:flex;justify-content:center;align-items:baseline;flex-wrap:wrap;gap:1px 22px;width:100%;line-height:1.5;bottom:10px;font-size:.91rem;color:#ffefcc}
+.lobby footer .creator{font-weight:750;color:#ffdb88}.creator,.source-links a{color:#832629;text-decoration:underline;text-underline-offset:3px}.creator:hover,.source-links a:hover{text-decoration-thickness:2px}.fan-edition{font-size:.83rem}.credit-note{border-block:1px solid #bd9258;margin:0 0 10px;padding:11px 0;color:#613722}.credit-note p{margin:5px 0;line-height:1.6;font-size:.93rem}.source-links{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:8px;font-size:.93rem}.brand span{letter-spacing:3px;white-space:nowrap}
+@media(max-width:540px){.lobby footer{flex-direction:column;align-items:center;bottom:8px}.lobby{padding-bottom:72px}.brand span{letter-spacing:1px;font-size:.75rem}.lobby footer .fan-edition{font-size:.76rem}.seal{right:13px;font-size:.87rem}}
+</style></head><body><div id="scene"></div><main id="root"></main><dialog id="dialog"></dialog><div role="status" id="msg"></div><script>
+'use strict';
+(()=>{
+const near=(a,b)=>Math.abs(a.x-b.x)+Math.abs(a.y-b.y)===1
+const need=(x,msg)=>{if(!x)throw Error(msg)}
+function grid(board){
+ const cells=new Map(),cards=new Map(),d=new Map()
+ for(const p of board){
+  const k=p.x+','+p.y
+  need(Number.isInteger(p.x)&&Number.isInteger(p.y)&&k!=='0,0'&&!cells.has(k),'证言位置重叠或无效')
+  need(!cards.has(p.id)&&p.id!=null,'无效的证言编号')
+  cells.set(k,p);cards.set(p.id,p)
+ }
+ const first=cells.get('0,1')||board.find(p=>Math.abs(p.x)+Math.abs(p.y)===1)
+ const queue=first?[first]:[]
+ if(first)d.set(first.id,1)
+ for(const p of queue)for(const q of board)if(near(p,q)&&!d.has(q.id)){
+  d.set(q.id,d.get(p.id)+1);queue.push(q)
+ }
+ need(d.size===board.length,'证言不能与开庭断开')
+ return {cells,cards,d}
+}
+function placements(board,card){
+ const {cells,d}=grid(board)
+ if(!board.length)return card.req==null?[{x:0,y:1}]:[]
+ const spaces=new Map()
+ for(const p of board)for(const [dx,dy] of [[0,1],[-1,0],[1,0],[0,-1]]){
+  const x=p.x+dx,y=p.y+dy,key=x+','+y
+  if(key==='0,0'||cells.has(key))continue
+  const dist=d.get(p.id),ok=card.req==null||p.c===card.req,old=spaces.get(key)
+  if(!old||old.dist>dist)spaces.set(key,{x,y,dist,ok})
+  else if(old.dist===dist&&ok)old.ok=true
+ }
+ return [...spaces.values()].filter(p=>p.ok).map(({x,y})=>({x,y}))
+}
+const yes=v=>v>0?v:0,negPart=v=>v<0?v:0,posNeg=v=>-yes(v),negPos=v=>-negPart(v)
+const ops=new Map([['ab',[yes,negPart]],['ba',[negPart,yes]],['anb',[posNeg,posNeg]],['bna',[posNeg,posNeg]],['nab',[negPos,negPos]],['eq',[v=>v,v=>v]],['neq',[v=>-v,v=>-v]]])
+function graph(board,edges){
+ const g=grid(board),sets=new Map(),ins=new Map(),outs=new Map()
+ for(const p of board){sets.set(p.id,p.id);ins.set(p.id,[]);outs.set(p.id,[])}
+ const root=k=>{while(sets.get(k)!==k)k=sets.get(k);return k}
+ for(const e of edges){
+  const a=g.cards.get(e.a),b=g.cards.get(e.b)
+  need(a&&b&&near(a,b),'请连接相邻证言')
+  need(a.c!==2&&b.c!==2,'中立证言隔断逻辑')
+  need(ops.has(e.op),'无效逻辑牌')
+  need(root(e.a)!==root(e.b),'逻辑不能重复连接或闭环')
+  sets.set(root(e.b),root(e.a));ins.get(e.b).push(e);outs.get(e.a).push(e)
+ }
+ return {...g,root,ins,outs}
+}
+function links(board,edges){
+ const {root,d}=graph(board,edges),r=[]
+ for(const p of board)for(const q of board)if(near(p,q)&&p.c!==2&&q.c!==2&&root(p.id)!==root(q.id)&&d.get(p.id)<d.get(q.id))r.push({a:p.id,b:q.id})
+ return r
+}
+function swap(board,edges,a,b){
+ const p=board.find(p=>p.id===a),q=board.find(p=>p.id===b)
+ need(p&&q&&near(p,q),'需要两张相邻证言')
+ const id=i=>i===a?b:i===b?a:i
+ const next=board.map(v=>v===p?{...v,x:q.x,y:q.y}:v===q?{...v,x:p.x,y:p.y}:v)
+ const changed=edges.map(e=>({...e,a:id(e.a),b:id(e.b)}))
+ evaluate(next,changed)
+ return {board:next,edges:changed}
+}
+function evaluate(board,edges){
+ const {ins,outs,cards}=graph(board,edges)
+ const fixed={},facts=new Map(),waiting=new Map(),ready=[]
+ for(const p of board){
+  need([0,1,2].includes(p.c)&&[0,1,-1].includes(p.fact??0)&&[0,1,-1,2,-2].includes(p.mark??0),'标记或颜色无效')
+  if(p.c===2)need(!p.mark&&!p.fact,'中立证言不能有标记')
+  if(p.fact)facts.set(p.id,p.fact)
+  const n=ins.get(p.id).length
+  if(!n)ready.push(p)
+  waiting.set(p.id,n)
+ }
+ for(const p of ready)for(const e of outs.get(p.id)){
+  waiting.set(e.b,waiting.get(e.b)-1)
+  if(!waiting.get(e.b))ready.push(cards.get(e.b))
+ }
+ while(true){
+  const strengths=new Map(),hard=new Map(),states={},scores=[0,0],locks=[]
+  for(const p of ready){
+   const {id,c}=p,fact=facts.get(id)||0,vote=fact?0:p.mark||0
+   let support=0,against=0,back=false,req=fact
+   function add(v,forced){
+    if(forced){need(!req||req===Math.sign(forced),'这条逻辑与确定的事实矛盾');req=Math.sign(forced)}
+    if(v>0)support+=v
+    if(v<0)against-=v
+   }
+   for(const e of ins.get(id)){
+    const fn=ops.get(e.op)[0]
+    add(fn(strengths.get(e.a)),fn(hard.get(e.a)||0))
+   }
+   for(const e of outs.get(id))if(facts.has(e.b)){
+    const v=ops.get(e.op)[1](2*facts.get(e.b))
+    add(v,v);if(v)back=true
+   }
+   hard.set(id,req)
+   if(Math.abs(vote)===2&&(vote>0?!against:!support)&&(!req||req===Math.sign(vote))){
+    fixed[id]=Math.sign(vote);locks.push([id,fixed[id]])
+   }
+   const v=fact?2*fact:Math.max(-2,Math.min(2,vote+support-against)),truth=Math.sign(v)||0
+   strengths.set(id,v)
+   let status='未采信',why=''
+   if(c===2)why='中立证言隔断逻辑，不计分'
+   else if(fact){status=fact>0?'事实真':'事实假';why=(fact>0?'白标记永久证实':'黑标记永久证伪')+'，可反推'}
+   else{
+    const r=[]
+    if(vote)r.push(Math.abs(vote)+' 个证人'+(vote>0?'支持':'反对'))
+    if(support)r.push('逻辑支持 '+support)
+    if(against)r.push('逻辑反对 '+against)
+    if(back)r.push('含事实反推')
+    if(!v)r.push(r.length?'双方抵消，不得分':'尚无支持或反对')
+    else if(Math.abs(v)===2){status=v>0?'逻辑真':'逻辑假';r.push('依赖逻辑，不能反推')}
+    else status=truth>0?'采信':'失信'
+    why=r.join('，')
+   }
+   states[id]={status,truth,why}
+   if(c!==2&&truth>0)scores[c]+=p.val||0
+   if(c!==2&&truth<0)scores[1-c]+=p.alt||0
+  }
+  if(!locks.length)return {scores,states,fixed}
+  for(const [id,v] of locks)facts.set(id,v)
+ }
+}
+const seq=(a,b)=>Array.from({length:b-a+1},(_,i)=>i+a)
+const basic=[4,5,8,9,12,13,16,17],gray=[3,56,57]
+const logic=['ab','ab','ab','ba','anb','anb','anb','ba','nab','nab','eq','neq','bna','bna']
+const op=id=>logic[id-20]
+const kind=id=>id<20||id>55?'place':id<34?'link':id<48?'witness':['object','cut','swap','wait','object','cut','swap','remove'][id-48]
+function testimony(id){
+ const c=gray.includes(id)?2:[4,7,9,11,12,15,17,19].includes(id)?0:1
+ return {id,c,val:c===2?0:[10,11,14,15,18,19].includes(id)?2:1,alt:+[18,19].includes(id),req:({6:1,7:0,10:0,11:1,14:2,15:2})[id]??null}
+}
+const shuffle=a=>{for(let n=a.length;n>1;n--){let i=Math.floor(Math.random()*n);[a[n-1],a[i]]=[a[i],a[n-1]]}return a}
+const name=i=>i?'辩方':'检方'
+const log=(g,s)=>{g.log.unshift(s);g.log.length=Math.min(28,g.log.length)}
+const adjacent=(p,q)=>Math.abs(p.x-q.x)+Math.abs(p.y-q.y)===1
+function refill(g,s){
+ while(g.hands[s].length<g.limit){
+  if(!g.deck.length){if(!g.discard.length)return;g.deck=shuffle(g.discard.splice(0))}
+  g.hands[s].push(g.deck.pop())
+ }
+}
+function market(g,reset=false){
+ if(reset)g.stock.push(...g.market.splice(0))
+ const n=Math.min(3,g.stock.length+g.market.length)
+ if(reset)shuffle(g.stock)
+ while(g.market.length<n)g.market.push(g.stock.pop())
+ const valid=id=>placements(g.board,testimony(id)).length
+ if(!g.market.some(valid)){
+  const i=g.stock.findIndex(valid)
+  if(i<0)return false
+  const old=g.market[0];g.market[0]=g.stock[i];g.stock[i]=old
+ }
+ return true
+}
+function createGame(level=1){
+ if(![1,2,3].includes(level))throw Error('无效难度')
+ const g={level,limit:level+1,goal:[0,3,4,6][level],turn:0,active:0,round:1,phase:level===3?'mulligan':'place',winner:null,
+ board:[],edges:[],scores:[0,0],states:{},market:[],hands:[[],[]],badges:[level===3,level===3],used:[],played:false,bonus:false,pending:null,log:[],discard:[],idle:0,prior:'0,0',
+ deck:shuffle(level===3?seq(20,55):[...seq(34,47),...(level===2?[20,21,22,24,25,26,30,31]:[])]),
+ stock:shuffle(level===3?[...seq(3,19),56,57]:[...basic,...(level===2?[...gray,10,11,14,15]:[])])}
+ if(level===1)for(const c of [0,1]){const index=g.stock.findIndex(id=>testimony(id).c===c);g.stock.push(g.stock.splice(index,1)[0])}
+ if(level===2)for(const h of g.hands)for(const k of ['witness','link'])h.push(g.deck.splice(g.deck.findIndex(id=>kind(id)===k),1)[0])
+ refill(g,0);refill(g,1);market(g)
+ log(g,'开庭！检方先手，先得 '+g.goal+' 分获胜')
+ return g
+}
+const settle=g=>{
+ const {scores,states,fixed}=evaluate(g.board,g.edges)
+ if(g.scores[0]!==scores[0]||g.scores[1]!==scores[1])log(g,'比分变为　检方 '+scores[0]+' ∶ '+scores[1]+' 辩方')
+ g.scores=scores;g.states=states
+ for(const p of g.board)if(fixed[p.id]){p.fact=fixed[p.id];p.mark=0}
+}
+const finish=(g,w)=>{g.phase='over';g.winner=w;g.pending=null;log(g,w<0?'平局，休庭':name(w)+'胜诉')}
+function win(g){
+ if(Math.max(...g.scores)>=g.goal)finish(g,g.scores[0]===g.scores[1]?-1:+(g.scores[1]>g.scores[0]))
+ return g.phase==='over'
+}
+function start(g){
+ g.turn=g.active;g.played=false;g.used=[];g.bonus=false
+ g.phase=market(g)?'place':'play'
+}
+function end(g){
+ refill(g,g.active)
+ const s=g.scores.join(',')
+ g.idle=s===g.prior?g.idle+1:0;g.prior=s
+ g.active=1-g.active;g.round++;start(g)
+ if((g.phase==='play'&&g.idle>=4)||g.round>80){
+  log(g,'庭审结束，按当前分数裁定')
+  finish(g,g.scores[0]===g.scores[1]?-1:+(g.scores[1]>g.scores[0]))
+ }
+}
+function drop(g,s,card,bin=true){
+ const hand=g.hands[s],i=hand.indexOf(card)
+ if(i<0)throw Error('找不到这张手牌')
+ hand.splice(i,1);if(bin)g.discard.push(card)
+}
+function apply(g,m){
+ const {type,id,a,b,card,dir}=m
+ if(type==='witness'){
+  g.board=g.board.map(p=>p.id===id?{...p,mark:p.mark+dir}:p)
+  g.used=[...g.used,id]
+ }else if(type==='link')g.edges=[...g.edges,{a,b,card,op:op(card)}]
+ else if(type==='swap')Object.assign(g,swap(g.board,g.edges,a,b))
+ else if(type==='cut'||type==='remove'){
+  if(type==='remove')g.board=g.board.filter(p=>p.id!==id)
+  g.edges=g.edges.filter(e=>{
+   const remove=type==='cut'?e.a===a&&e.b===b:e.a===id||e.b===id
+   if(remove)g.discard.push(e.card)
+   return !remove
+  })
+ }
+}
+const sets=hand=>hand.reduce((acc,c)=>[...acc,...acc.map(a=>[...a,c])],[[]])
+function handMoves(g,s){
+ const moves=[],{board,edges}=g
+ const add=(type,card,args)=>{
+  const m={type,card,...args},t={...g,discard:[]}
+  try{apply(t,m);evaluate(t.board,t.edges);moves.push(m)}catch{}
+ }
+ for(const card of g.hands[s]){
+  const k=kind(card)
+  if(k==='witness'){
+   for(const p of board){
+    if(p.c===2||p.fact||Math.abs(p.mark)===2||g.used.includes(p.id))continue
+    const status=g.states[p.id].status
+    for(const dir of [1,-1])if(status!==(dir===1?'逻辑假':'逻辑真'))add(k,card,{id:p.id,dir})
+   }
+  }else if(k==='link'){
+   for(const pair of links(board,edges))add(k,card,pair)
+  }else if(k==='cut'){
+   for(const {a,b} of edges)add(k,card,{a,b})
+  }else if(k==='swap'){
+   for(const p of board)for(const q of board)if(p.id<q.id&&adjacent(p,q))add(k,card,{a:p.id,b:q.id})
+  }else if(k==='remove'){
+   for(const p of board)if(!p.fact&&!p.mark&&board.filter(q=>adjacent(p,q)).length+Number(p.x===0&&p.y===1)<=1)add(k,card,{id:p.id})
+  }
+ }
+ return moves
+}
+function responses(g){
+ const r=[{type:'pass'}]
+ for(const card of g.hands[g.turn]){
+  const type=kind(card)
+  if(type==='object'&&g.pending.type!=='place'||type==='wait'&&!g.reactExtra)r.push({type,card})
+ }
+ return r
+}
+function legal(g,s){
+ if(g.turn!==s||g.phase==='over')return []
+ const h=g.hands[s]
+ if(g.phase==='mulligan')return sets(h).map(cards=>({type:'mulligan',cards}))
+ if(g.phase==='response')return responses(g)
+ if(g.phase==='extra')return [...handMoves(g,s),{type:'pass'}]
+ const moves=[]
+ if(g.phase==='place'){
+  for(const card of g.market)for(const xy of placements(g.board,testimony(card)))moves.push({type:'place',card,...xy})
+  if(g.bonus||!moves.length)moves.push({type:'pass'})
+  if(g.badges[s]&&g.stock.length)moves.push({type:'badge'})
+ }else{
+  if(g.badges[s]&&g.stock.length)moves.push({type:'badge'})
+  moves.push(...handMoves(g,s),{type:'end'})
+  if(!g.played)for(const cards of sets(h))if(cards.length)moves.push({type:'discard',cards})
+ }
+ return moves
+}
+function view(g,side){
+ if(side!==0&&side!==1)throw Error('座位无效')
+ const {level,limit,goal,turn,active,round,phase,winner,board,edges,scores,states,market,badges,log,pending,bonus}=g
+ return {level,limit,goal,turn,active,round,phase,winner,board,edges,scores,states,market,badges,log,pending,bonus,hand:g.hands[side],otherCount:g.hands[1-side].length,deckCount:g.deck.length,marketCount:g.stock.length,moves:legal(g,side)}
+}
+const desc=m=>({link:'连接了逻辑牌',witness:m.dir>0?'传唤证人支持证言':'传唤证人反对证言',swap:'使用逆转交换了证言',cut:'使用看招拆除了逻辑',remove:'使用肃静移除了证言'})[m.type]
+function resolve(g,obj=false,wait=false){
+ const m=g.pending,s=1-g.turn
+ g.pending=null
+ if(m.type!=='place'){
+  if(obj||m.type!=='link')g.discard.push(m.card)
+  if(!obj){apply(g,m);log(g,name(s)+desc(m)+(m.id?' #'+m.id:' #'+m.a+'、#'+m.b));settle(g)}
+ }
+ if(win(g))return
+ if(wait){g.phase='extra';return}
+ g.turn=g.active;g.phase=g.bonus?'place':'play'
+}
+function offer(g,m){
+ g.reactExtra=g.phase==='extra'
+ g.pending=m;g.turn=1-g.turn;g.phase='response'
+ if(responses(g).length===1)resolve(g)
+}
+function same(a,b){
+ return Object.keys(a).every(k=>k==='cards'?Array.isArray(b.cards)&&b.cards.length===a.cards.length&&a.cards.every(id=>b.cards.includes(id)):a[k]===b[k])
+}
+function act(g,side,input){
+ const m=input&&legal(g,side).find(v=>same(v,input))
+ if(!m)throw Error('当前无法执行此操作')
+ const {type,card,cards}=m,who=name(side)
+ if(type==='mulligan'){
+  for(const id of cards)drop(g,side,id,false)
+  refill(g,side);g.deck=shuffle([...g.deck,...cards])
+  log(g,who+(cards.length?'更换了 '+cards.length+' 张手牌':'保留起手牌'))
+  if(side===0)g.turn=1
+  else start(g)
+ }else if(type==='badge'){
+  g.badges[side]=false;market(g,true);log(g,who+'出示徽章，刷新了公开证言')
+ }else if(type==='place'){
+  g.market.splice(g.market.indexOf(card),1)
+  const p={...testimony(card),x:m.x,y:m.y,mark:0,fact:0}
+  g.board.push(p);settle(g)
+  g.bonus=market(g)&&p.c===2
+  log(g,who+'放置了'+['红色','蓝色','中立'][p.c]+'证言 #'+card)
+  offer(g,m)
+ }else if(type==='end'||type==='discard'){
+  if(cards){for(const id of cards)drop(g,side,id);log(g,who+'弃掉 '+cards.length+' 张牌')}
+  else log(g,who+'结束回合')
+  end(g)
+ }else if(g.phase==='response'){
+  if(type!=='pass'){drop(g,side,card);log(g,who+(type==='object'?'提出异议，对手的手牌无效':'打出等等，获得一次出牌机会'))}
+  resolve(g,type==='object',type==='wait')
+ }else if(type==='pass'){
+  if(g.phase==='place')g.bonus=false
+  g.turn=g.active;g.phase=g.bonus?'place':'play'
+ }else{
+  drop(g,side,card,false)
+  if(g.phase==='play')g.played=true
+  offer(g,m)
+ }
+ return g
+}
+function bot(g,s){
+ const ms=legal(g,s)
+ if(!ms.length)return null
+ if(g.phase==='mulligan')return ms.find(m=>!m.cards.length)
+ if(g.phase==='response')return ms.find(m=>m.type==='object')||ms.find(m=>m.type==='wait')||ms[0]
+ const diff=z=>z[s]-z[1-s]
+ let best=ms[0],score=-Infinity
+ for(const m of ms){
+  let n=0
+  if(m.type==='place'){
+   const p=testimony(m.card);n=(p.c===s?5+p.val:p.c===2?4:1)-0.1*(Math.abs(m.x)+Math.abs(m.y))
+  }else if(m.type==='discard')n=m.cards.length*0.01
+  else if(m.card!=null){
+   const t={...g,discard:[]}
+   apply(t,m)
+   const z=evaluate(t.board,t.edges)
+   n=diff(z.scores)-diff(g.scores)
+   if(m.type==='witness'&&m.dir===1&&g.board.find(p=>p.id===m.id).c===s)n+=0.25
+   if(z.scores[s]>=g.goal)n+=100
+  }
+  n+=Math.random()*0.003
+  if(n>score){best=m;score=n}
+ }
+ return best
+}
+
+function roomArt(){
+const w='1b1428 291a2e 392035 522635 723337 99463e ba6047 d77e53 f19d5c ffca79'.split(' '),g='35182b 673338 95503a bc723e d78c41 efa94e ffce62 ffe690 fff5c0'.split(' '),c='1d1025 340f28 50132b 70162c 992235 bd2e39 df433e fc6851'.split(' ');
+let s='',seed=6738;const rnd=n=>Math.floor(((seed=Math.imul(seed,1664525)+1013904223>>>0)/4294967296)*n),r=Math.round,fill=k=>typeof k==='number'?'#'+w[k]:k[0]==='@'?'url(#'+k.slice(1)+')':'#'+k,R=(x,y,a,b,k)=>s+='<path fill="'+fill(k)+'" d="M'+r(x)+' '+r(y)+'h'+r(a)+'v'+r(b)+'H'+r(x)+'z"/>',D=(x,y,a,k)=>{for(let i=-a;i<=a;i++){let h=r(Math.sqrt(a*a-i*i));R(x-h,y+i,2*h+1,1,k)}},L=(x,y,a,b,k,d=1)=>{let n=Math.max(1,Math.abs(a-x),Math.abs(b-y));for(let i=0;i<=n;i++)R(x+(a-x)*i/n,y+(b-y)*i/n,d,d,k)},rail=(x,y,a,str)=>{for(let k of str)R(x,y++,a,1,+k)},panel=(x,y,a,b)=>{R(x,y,a,b,0);R(x+1,y+1,a-2,b-2,4);R(x+2,y+2,a-4,b-4,1);R(x+3,y+3,a-6,b-6,2);R(x+2,y+b-3,a-4,1,5)},star=(x,y)=>{R(x-1,y,3,1,g[7]);R(x,y-2,1,5,g[7])};
+R(0,0,200,250,2);for(let x=-5;x<200;x+=20)panel(x,0,20,146);
+for(let [x,a] of [[0,18],[52,24],[108,19],[160,18]]){
+for(let j=8;j>0;j--){let col=+'062234521'[j];D(x,71,a+j,col);R(x-a-j,71,2*(a+j)+1,68,col)}
+for(let i=-a;i<=0;i++){let h=r(Math.sqrt(a*a-i*i));R(x-h,71+i,2*h+1,1,i<-10?'f5895d':'ffa76b')}
+R(x-a,71,2*a+1,68,'@glass');for(let i=-a;i<=a;i++)R(x+i,127+r(Math.sin(i/5)*3)+rnd(4),1,15,'c2664b');
+for(let i=1;i<8;i++){let t=i*Math.PI/8;L(x,71,x+Math.cos(t)*a,71-Math.sin(t)*a,'a5563f')}
+D(x,71,6,5);D(x,71,4,9);D(x,71,2,5);
+for(let i=-2;i<=2;i++){let xx=x+i*a/3;R(xx,72,1,68,'b96140');R(xx+1,72,1,68,'ffcd76')}
+for(let y=71;y<139;y+=17){R(x-a,y,2*a+1,1,'b45f42');R(x-a,y+1,2*a+1,1,'ffcc77')}
+rail(x-a,70,2*a+1,'5357');rail(x-a-5,139,2*a+11,'8752331')}
+rail(0,139,200,'7554263112134');for(let x=-5;x<200;x+=13)panel(x,151,13,20);
+for(let a of [19,83,136,185]){R(a-7,50,15,100,1);for(let i=-6;i<=6;i+=3){R(a+i,50,1,83,5);R(a+i+1,50,1,83,3)}R(a+6,67,1,55,7);R(a-6,67,1,55,6);rail(a-11,30,23,'1664022531');rail(a-9,40,19,'452444217');rail(a-8,49,17,'53115332541');for(let i=-7;i<=7;i+=4)R(a+i,42,2,3,2);D(a,44,3,1);D(a,44,2,g[5]);rail(a-9,133,19,'17542612224541431');panel(a-10,149,21,22)}
+for(let x=0;x<200;x+=21)panel(x,0,21,18);rail(0,19,200,'125326423110');
+for(let x of [130,142]){R(x-2,78,5,9,'ffdb84');R(x-1,79,3,7,'fff7ba');rail(x-3,76,7,'37');rail(x-3,87,7,'36');L(x,89,136,93,6)}
+rail(142,104,58,'6684331153335244432215');for(let x=143;x<202;x+=8){R(x,114,2,6,2);R(x+2,114,1,6,5)}
+for(let j=0;j<5;j++){let h=138-4*j;for(let i=0;i<=9;i++)L(0,137+j*14+i,h,146+j*10+i,+'1654314321'[i]);panel(h-7,142+j*10,12,20);rail(h-8,142+j*10,14,'175531')}
+rail(0,183,126,'16421143');for(let x=0;x<126;x+=12)panel(x,189,12,12);
+for(let x of [5,112]){panel(x,180,13,20);D(x+6,176,4,1);D(x+6,176,3,4);R(x+5,174,3,1,6);rail(x-1,180,15,'16431')}
+for(let x=0;x<164;x++){let y=r(80*(1-x/163)**1.76);R(x,0,1,y+1,c[3]);if(x%3===0)R(x,y+2,1,3,g[4])}
+for(let i=0;i<6;i++){let m=163-i*19;for(let x=0;x<m;x++){let y=r((80-i*10)*(1-x/m)**1.76);R(x,0,1,y+1,c[2]);R(x,y-6,1,3,c[4]);R(x,y-4,1,2,c[5]);R(x,y-2,1,1,c[3]);R(x,y,1,1,i===0?g[7]:c[1]);if(!i)R(x,y+1,1,2,g[3])}}
+for(let y=0;y<160;y++){let k=r(15+(y<90?45*(1-y/90)**1.48:(y-90)*.18));R(0,y,k,1,c[1]);for(let i=0;i<4;i++){let u=k*(i+.15)/4;R(u,y,k*.15,1,c[3]);R(u+1,y,k*.07,1,c[5])}R(k-2,y,1,1,c[6]);R(k-1,y,1,1,g[5])}
+for(let i=0;i<5;i++)L(0,86+i,17,90+i,g[[1,5,7,4,2][i]]);for(let x of [18,24]){R(x,93,1,12,g[5]);D(x,104,2,g[6]);for(let j=-2;j<=2;j++)L(x,106,x+j,117,g[5-Math.abs(j)])}
+for(let i=0;i<3;i++){let x=150+5*i,y=5+10*i;L(x,y,181,y+7,g[2],4);L(x,y,181,y+7,g[6]);L(x,y+1,181,y+8,g[4])}
+for(let i=0;i<45;i++)R(rnd(192),rnd(184),1,1,g[3+rnd(4)]);for(let p of [[19,32],[68,62],[113,128],[122,75],[167,103],[36,165]])star(...p);
+let half=s;s='';for(let [a,k] of [[27,0],[26,g[2]],[25,g[5]],[24,g[3]],[23,g[1]],[21,g[6]],[20,g[3]],[19,2],[18,'421b2c']])D(199,27,a,k);
+for(let i=0;i<32;i++)R(199+Math.cos(i*Math.PI/16)*23,27+Math.sin(i*Math.PI/16)*23,1,1,g[7]);for(let x of [189,209]){for(let q of [-5,5])L(x,23,x+q,31,g[5]);for(let j=0;j<4;j++)R(x-5+j,31+j,11-2*j,1,g[7-j]);L(199,21,x,22,g[4],2);L(199,20,x,21,g[7]);D(x,22,1,g[7])}R(198,16,3,20,g[5]);R(199,15,1,21,g[7]);D(199,16,2,g[7]);D(199,22,3,g[2]);D(199,22,2,g[6]);R(196,36,7,2,g[7]);R(193,38,13,2,g[5]);star(178,14);star(219,43);
+rail(0,197,400,'0864444344447866442210452104332');for(let i=0;i<165;i++)R(rnd(399),200+rnd(9),1+rnd(7),1,3+rnd(4));for(let i=-25;i<400;i+=50){panel(i,228,50,28);panel(i+4,232,42,21);D(i,240,2,g[3])}
+return '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 1000" preserveAspectRatio="none"><defs><linearGradient id="glass" x2="0" y2="1"><stop stop-color="#ffc778"/><stop offset=".5" stop-color="#fff1ab"/><stop offset="1" stop-color="#ec754f"/></linearGradient><radialGradient id="v"><stop offset="45%" stop-color="#211432" stop-opacity="0"/><stop offset="100%" stop-color="#180e29" stop-opacity=".46"/></radialGradient><clipPath id="cl"><rect width="200" height="250"/></clipPath><g id="half" clip-path="url(#cl)">'+half+'</g></defs><g transform="scale(4)" shape-rendering="crispEdges"><use xlink:href="#half"/><use xlink:href="#half" transform="translate(400,0) scale(-1,1)"/>'+s+'</g><rect width="1600" height="1000" fill="url(#v)"/></svg>'
+}
+
+function pixel(n){
+let rows=n===1?[
+'KKKKKKKKKKK..','..KKKKKKKKKK.','.KKKKSSSSKKS.','..KKKSSSSSSS.','...KSKSESSSE.','..KKSSSgSSSg.','....KSSSSSSS.','.....BBWTBBBS','.....BBWtBBS.','.....WBBBB...','.....BBBBB...','......B.B....','......K.K....'
+]:n===0?[
+'.....HHHHH...','..HHHHDDHHH..','..HDDHDDHHHH.','..HSSSSSSHHH.','..HSESSSEHSH.','...SgSSSgHS..','...SSSSSSS...','.SSRRWWW.R...','..RRRWWARR...','.....RAARR...','.....RRRRR...','......R.R....','......K.K....'
+]:n===2?[
+'....YYYYY....','...YYSSSYY...','...YDSSSDYS..','OOOOSSSSSYY..','OOOOSYSSSYY..','..OSSSSSSY...','..YSYYYYY....','..Y.AAAAt....','....AAATA....','....AAAAA....','....AAAAA....','.....T.T.....'
+]:null
+let pal={K:'#151325',E:'#251926',g:'#536762',S:'#ffda9e',W:'#fff9e5',B:'#3767b8',t:'#f16381',T:'#7c3930',H:'#c1c5ae',D:'#7e806d',R:'#a2354b',A:'#524538',Y:'#f6df9a',O:'#de9124'}
+if(!rows){let v=n%8;pal.H=['#391f2a','#97d9ee','#1f1629','#d36333','#402b25','#654127','#8f5533','#e5aa34'][v];pal.B=['#921c39','#383144','#9573ac','#e09ca3','#6c8442','#332142','#5475ab','#f5ca42'][v];rows=['....HHHHH....','...HHHHHHH...','...HHSSSSH...','...HSESSSE...','...HSSSSSS...','...HBBWWB....','...SBWBBW....','....BBBBB....','.....K.K.....'];if(v%2===0)rows[4]='...HSSSSSH...'}
+return '<svg viewBox="0 0 13 '+rows.length+'" shape-rendering="crispEdges" aria-hidden="true">'+rows.map((r,y)=>[...r].map((d,x)=>pal[d]?'<path fill="'+pal[d]+'" d="M'+x+' '+y+'h1v1h-1z"/>':'').join('')).join('')+'</svg>'
+}
+
+const get=id=>document.getElementById(id),root=get('root'),dlg=get('dialog')
+const safe=s=>String(s??'').replace(/[&<>"']/g,k=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[k]))
+const clean=s=>String(s||'').replace(/[\u0000-\u001f\u202a-\u202e\u2066-\u2069]/g,'').trim().slice(0,16)
+const levelName=['','初次开庭','逻辑交锋','完整庭审'],colorName=['红','蓝','灰']
+const storeGet=(k,f=null)=>{try{return JSON.parse(localStorage.getItem('court.v2.'+location.pathname+'.'+k))??f}catch{return f}}
+const storeSet=(k,v)=>{try{localStorage.setItem('court.v2.'+location.pathname+'.'+k,JSON.stringify(v))}catch{}}
+const idAlphabet='ABCDEFGHJKLMNPQRSTUVWXYZ23456789'
+function randomId(n){return [...crypto.getRandomValues(new Uint8Array(n))].map(i=>idAlphabet[i%32]).join('')}
+const tidyCode=s=>String(s||'').toUpperCase().replace(/[\s-]/g,'')
+const validCode=s=>s.length===10&&[...s].every(c=>idAlphabet.includes(c))
+const roomTag=c=>'turnabout-v2-'+c
+const originURL=()=>/^https?:$/.test(location.protocol)?location.origin+location.pathname:''
+let toastTimer,cycle=0,net=null,local=null,match=null,side=0,table=null,code='',nick=storeGet('nick',''),level=1,busy=false,label='',ticket=null,solo=false,tab='create',botTimer,rematch=[0,0],rival=false,seen=-1
+function say(t){let e=get('msg');e.textContent=t;clearTimeout(toastTimer);toastTimer=setTimeout(()=>e.textContent='',3800)}
+function status(t){label=t;let e=get('connection');if(e)e.textContent=t}
+function clearNet(){
+ const old=net;cycle++;net=null;local=null;table=null;match=null;ticket=null;solo=false;busy=false;label='';rival=false;seen=-1;rematch=[0,0];clearTimeout(botTimer);clearTimeout(old?.timer);clearInterval(old?.beat);old?.p?.destroy()
+}
+function resetURL(hash=''){try{history.replaceState({},'',location.href.split('#')[0]+hash)}catch{}}
+function leave(){
+ clearNet();code='';resetURL();dlg.close();lobby()
+}
+function copy(t){
+ if(navigator.clipboard?.writeText)navigator.clipboard.writeText(t).then(()=>say('已复制到剪贴板')).catch(()=>prompt('复制下方内容',t))
+ else prompt('复制下方内容',t)
+}
+function persist(){
+ if(solo||!local)return
+ storeSet('last',code);storeSet('host.'+code,{...local,at:Date.now()})
+}
+function loadPeer(){
+ if(window.Peer)return Promise.resolve()
+ if(window.peerLoading)return window.peerLoading
+ window.peerLoading=new Promise((ok,fail)=>{
+ const urls=['https://cdn.jsdelivr.net/npm/peerjs@1.5.5/dist/peerjs.min.js','https://unpkg.com/peerjs@1.5.5/dist/peerjs.min.js']
+ function run(){
+ if(window.Peer)return ok()
+ if(!urls.length)return fail(Error('联机组件加载失败，请确认网络可访问 jsDelivr 或 unpkg'))
+ const el=document.createElement('script');let done=false
+ const next=()=>{if(done)return;done=true;clearTimeout(timer);if(window.Peer)ok();else{el.remove();run()}}
+ const timer=setTimeout(next,8000);el.onload=next;el.onerror=next;el.src=urls.shift();document.head.append(el)
+ }
+ run()
+ }).finally(()=>window.peerLoading=null)
+ return window.peerLoading
+}
+function snapshot(r,s){return {type:'state',version:r.version,players:r.names,side:s,rematch:r.votes,game:view(r.game,s)}}
+function command(r,s,message){
+ if(message.version!==r.version)throw Error('局面已更新，请重新选择')
+ const g=r.game
+ if(message.type==='resign'&&g.phase!=='over'){log(g,name(s)+'认输');finish(g,1-s)}
+ else if(message.type==='vote'&&g.phase==='over'&&[1,2,3].includes(message.level)){
+ r.votes[s]=message.level
+ if(r.votes[1-s]===message.level){
+ r.level=message.level;r.votes=[0,0];r.game=createGame(r.level);r.host=1-r.host;r.names.reverse()
+ }
+ }else if(message.type==='move')act(g,s,message.move)
+ else throw Error('此操作已失效')
+ r.version++
+}
+function joinSeat(r,key,n){
+ need(/^[A-Z2-9]{32}$/.test(key)&&clean(n),'请重新填写昵称')
+ if(r.key&&r.key!==key)throw Error('两席已满，请向朋友索取新邀请')
+ if(!r.key){r.key=key;r.names[1-r.host]=clean(n);r.game=createGame(r.level);r.version++}
+}
+function receive(v){
+ if(v.version<=seen)return
+ seen=v.version;match=v.players;side=v.side;table=v.game;level=table.level;rematch=v.rematch;busy=false
+ if(dlg.open&&dlg.dataset.keep!=='1')dlg.close()
+ resetChoice();render()
+}
+function sync(){
+ if(!local?.game)return
+ persist()
+ if(!solo&&rival&&net?.conn?.open)net.conn.send(snapshot(local,1-local.host))
+ receive(snapshot(local,local.host))
+ if(solo&&table.winner===null&&table.turn!==side){
+ const epoch=cycle
+ clearTimeout(botTimer);botTimer=setTimeout(()=>{
+ if(epoch!==cycle||!local)return
+ try{let g=local.game;command(local,g.turn,{type:'move',move:bot(g,g.turn),version:local.version});sync()}catch(e){say(e.message)}
+ },820)
+ }
+}
+function practice(l=level){
+ clearNet();resetURL();solo=true;code='';level=l;local={game:createGame(l),level:l,host:0,names:[nick||'实习检察官','练习对手'],votes:[0,0],version:0};sync()
+}
+function send(m){
+ if(busy)return
+ const msg={...m,version:seen}
+ try{
+ if(local){if(!solo&&!rival)return say('等待对方重新连线');command(local,side,msg);sync()}
+ else if(net?.conn?.open&&rival){net.conn.send(msg);busy=true;let t=cycle;setTimeout(()=>{if(t===cycle&&busy&&msg.version===seen){busy=false;net.conn?.send({type:'sync'});say('等待房主确认，正在同步')}} ,5000)}
+ else say('正在重连，请稍候')
+ }catch(e){say(e.message)}
+}
+function failNet(t){
+ if(!net)return
+ if(table||local?.game){status(t);say(t);return}
+ clearNet();lobby();show('暂时无法入庭','<p>'+safe(t)+'</p><p>请确认双方能访问联机服务，房主保持网页开启。也可以先进行单人练习。</p>'+button('close','返回大厅','primary'))
+}
+function listen(c,instance){
+ let authed=false
+ c.on('data',v=>{
+ if(instance!==net||!v||typeof v!=='object')return
+ try{
+ if(v.type==='hello'){
+ c.send({type:'ticket',host:local.names[local.host],level:local.level,full:!!local.key&&local.key!==v.key})
+ return
+ }
+ if(v.type==='join'){
+ joinSeat(local,v.key,v.nick);let old=net.conn
+ net.conn=c;authed=true;rival=true;status('双方在线')
+ if(old&&old!==c)old.close()
+ sync();return
+ }
+ if(!authed||c!==net.conn)return
+ if(v.type==='sync'){c.send(snapshot(local,1-local.host));return}
+ command(local,1-local.host,v);sync()
+ }catch(e){if(c.open){c.send({type:'err',message:e.message});if(authed)c.send(snapshot(local,1-local.host))}}
+ })
+ function lost(){if(instance===net&&c===net.conn){rival=false;status('对方掉线 · 等待重连')}}
+ c.on('close',lost);c.on('error',lost)
+}
+function connectGuest(instance){
+ if(instance!==net||!net.p.open)return
+ const c=net.p.connect(roomTag(code),{reliable:true});net.conn=c
+ function valid(){return instance===net&&net.conn===c}
+ function lost(){
+ if(!valid())return
+ rival=false;busy=false;status('重新连接房主…')
+ clearTimeout(net.timer);net.timer=setTimeout(()=>{if(valid())connectGuest(instance)},2600)
+ }
+ c.on('open',()=>{
+ if(!valid())return
+ c.send({type:'hello',key:net.key})
+ if(net.accepted)c.send({type:'join',nick,key:net.key})
+ })
+ c.on('data',v=>{
+ if(!valid()||!v)return
+ if(v.type==='ticket'&&!net.accepted&&[1,2,3].includes(v.level)&&typeof v.host==='string'){
+ clearTimeout(net.timer);level=v.level;ticket=v;invite()
+ }else if(v.type==='state'&&net.accepted){
+ clearTimeout(net.timer);rival=true;status('双方在线');busy=false;storeSet('last',code);receive(v)
+ }else if(v.type==='err'){busy=false;if(!table)failNet(v.message);else say(v.message)}
+ })
+ c.on('close',lost);c.on('error',lost)
+}
+async function online(host,restore=null){
+ clearNet();const epoch=cycle
+ if(host&&!restore)code=randomId(10)
+ if(!validCode(code))return say('房间码应为 10 位字母和数字')
+ let key=storeGet('key.'+code)||randomId(32)
+ if(!host)storeSet('key.'+code,key)
+ const instance=net={key,host,accepted:false,conn:null,p:null}
+ loading(host?'正在准备法庭':'正在查验邀请')
+ try{
+ await loadPeer();if(epoch!==cycle)return
+ const p=net.p=host?new Peer(roomTag(code),{secure:true}):new Peer({secure:true})
+ const timeout=()=>{if(epoch===cycle&&!rival&&!ticket&&!table&&!local)failNet(host?'联机服务暂时没有响应':'未连上房主，请检查房间码或换个网络再试')}
+ setTimeout(timeout,19000)
+ p.on('error',e=>{
+ if(epoch!==cycle)return
+ if(e.type==='unavailable-id')return failNet('这个法庭已经开启，请查看原来的浏览器标签页')
+ if(!local&&!table&&!ticket)return failNet(e.type==='peer-unavailable'?'未找到法庭，房主可能已关闭网页':'无法连接联机服务，请换一个网络再试')
+ if(!host&&!rival){clearTimeout(net.timer);net.timer=setTimeout(()=>connectGuest(instance),3500)}
+ if(!rival)status('连接中断 · 请检查网络')
+ })
+ p.on('disconnected',()=>{if(epoch===cycle&&!p.destroyed)setTimeout(()=>{if(epoch===cycle&&p.disconnected&&!p.destroyed)p.reconnect()},2400)})
+ p.on('open',()=>{
+ if(epoch!==cycle)return
+ resetURL('#'+code)
+ if(host){
+ if(local)return
+ let s=Math.random()<.5?0:1
+ local=restore||{level,host:s,names:s?['',nick]:[nick,''],votes:[0,0],key:'',version:0}
+ persist()
+ if(local.game){status('等待朋友重新入庭');sync()}else waiting()
+ }else if(!net.conn||!net.conn.open)connectGuest(instance)
+ })
+ if(host)p.on('connection',c=>{if(instance===net)listen(c,instance)})
+ }catch(e){if(epoch===cycle)failNet(e.message)}
+}
+function accept(){
+ if(!net?.conn?.open)return say('等待与房主重新连接')
+ const epoch=cycle
+ setTimeout(()=>{if(epoch===cycle&&net?.accepted&&!table)failNet('入座确认超时，请检查网络后凭码重试')},18000)
+ net.accepted=true;net.conn.send({type:'join',nick,key:net.key});loading('正在入庭')
+}
+function enterCode(id){
+ code=tidyCode(id);if(!validCode(code))return say('请输入正确的 10 位房间码')
+ const resume=storeGet('host.'+code)
+ if(resume&&Date.now()-resume.at<86400000){level=resume.level;nick=resume.names[resume.host];online(true,resume)}
+ else online(false)
+}
+function inviteLink(){
+ if(originURL())return originURL()+'#'+code
+ return '邀请你一起玩《逆转裁判》！用浏览器打开同一份游戏，选「凭码入庭」，输入房间码 '+code
+}
+
+let pick=null,first=null,trash=false,marked=[],zoom=1,activeMenu=[],recentLog='',nextLevel=1
+function button(a,t,k='',disabled=false){return '<button type="button" data-do="'+a+'" class="'+k+'" '+(disabled?'disabled':'')+'>'+t+'</button>'}
+function show(title,content,keep=false){
+ dlg.dataset.keep=keep?'1':'0'
+ dlg.innerHTML=button('close','×','close')+'<div class="bookhead">COURT RECORD</div><h2>'+title+'</h2>'+content
+ if(!dlg.open)dlg.showModal();dlg.scrollTop=0
+}
+function shell(body){
+ root.innerHTML='<div class="lobby"><div class="hero">'+pixel(1)+'</div><div class="hero right">'+pixel(0)+'</div><div class="brand"><h1>逆转<i>裁判</i></h1><span>证言交锋　·　TURNABOUT DUEL</span></div><section class="letter paper">'+body+'</section><footer><span>原桌游设计 · <a href="https://space.bilibili.com/365451020" target="_blank" rel="noopener noreferrer" class="creator">游戏设计师游歌</a></span><span class="fan-edition">非官方同好改编 · 仅供非商业交流</span></footer></div>'
+}
+const inputName=()=>'<label>昵称<input id="nickname" placeholder="请输入你的昵称" autocomplete="nickname" maxlength="16" value="'+safe(nick)+'"></label>'
+const stamp='<span class="seal">入庭</span>'
+const titleBlock=(a,t)=>'<div class="eyebrow">COURT SUMMONS</div><h2>'+a+'</h2><p class="byline">'+t+'</p>'
+const levels=['','初次开庭 · 证人','逻辑交锋 · 证人＋逻辑','完整庭审 · 全部牌型']
+function lobby(){
+ const last=storeGet('last'),make=tab==='create'
+ shell(titleBlock('入庭邀请','两席相对，凭证言与逻辑赢得庭审。')+stamp+
+ '<div class="rows"><div class="tabs">'+button('createTab','创建法庭',make?'on':'')+button('joinTab','凭码入庭',make?'':'on')+'</div>'+inputName()+
+ (make?'<label>模式<select id="level">'+[1,2,3].map(i=>'<option value="'+i+'" '+(i===level?'selected':'')+'>'+levels[i]+'</option>').join('')+'</select></label>':
+ '<label>庭号<input id="code" maxlength="14" autocomplete="off" autocapitalize="characters" value="'+safe(code)+'" placeholder="10 位房间码"></label>')+
+ '<div class="inline" id="explain">'+(make?modeInfo():'查验房间码后，可以查看对方的入庭邀请。')+'</div>'+
+ button(make?'host':'check',make?'开庭并邀请好友':'查看入庭邀请','primary')+
+ '<div class="line">'+button('solo','单人练习','text')+button('guide','玩法手册','text')+(last&&validCode(last)?button('resume','重返上庭','text'):'')+'</div></div>')
+}
+const modeInfo=()=>['','每人 2 张手牌，先得 3 分。适合第一次玩。','每人 3 张手牌，先得 4 分。学习逻辑推导。','每人 4 张手牌，先得 6 分。加入辩术和徽章。'][level]
+function loading(t){shell(titleBlock(t,'请稍候…')+button('home','返回大厅','hollow'))}
+function waiting(){
+ shell(titleBlock('静候入庭','把这张邀请发给另一位玩家。')+stamp+'<div class="rows"><div>'+safe(nick)+'　·　'+levelName[level]+'</div><div><small>私人房间码</small><div class="code">'+code+'</div></div>'+button('copy',originURL()?'复制入庭邀请链接':'复制入庭邀请','primary')+
+ '<p class="inline">'+(originURL()?'朋友打开链接，填写昵称就能入座。':'请把网页文件也发给朋友，对方打开后凭码入庭。')+'<br>请保持本页开启，入座后自动开庭。</p><div class="line">'+button('copyCode','复制房间码','text')+button('guide','玩法手册','text')+button('home','离开','text')+'</div></div>')
+}
+function invite(){
+ shell(stamp+titleBlock('入庭邀请','来自 <b>'+safe(ticket.host)+'</b> 的对战邀请')+'<div class="rows"><div class="note">第 '+code+' 庭　·　'+levelName[level]+'<br>'+modeInfo()+'</div>'+(ticket.full?'<p>两席已满，无法入座。</p>':inputName()+button('accept','接受邀请，入庭','primary'))+'<div class="line">'+button('guide','了解玩法','text')+button('home','返回大厅','text')+'</div></div>')
+}
+function guide(){
+ const rules=[
+ ['开庭与得分','检方是红色，辩方是蓝色，检方先行。联机随机分配，练习时你先走。<b>证言给牌面标明的一方计分</b>，与谁放下它无关。若红色证言写着真＋1、假＋0，被采信就给检方 1 分，失信则回到 0 分。双色证言为真给主色 2 分，为假给另一方 1 分。每次操作都重算，达到目标立即胜诉。'],
+ ['一回合怎么走','先从公开的 3 张证言中挑 1 张。第一张放在开庭牌下，之后沿上下左右接到已有证言旁。带前置条件的牌要接到指定颜色之后。灰牌不计分，隔断逻辑，不能使用证人，放下后可再放 1 张。然后打任意张手牌，或一张也不出并选择弃掉任意张。结束时补满。'],
+ ['证人和永久事实','选证人、点证言，再选支持或反对。双方都可支持或反对任意颜色。支持与反对互相抵消，平手未采信。每回合每条证言最多接受一张证人。两次同向且没有相反逻辑时锁定为事实真（白）或事实假（黑），此后不能推翻。'],
+ ['逻辑如何生效','相邻两条证言可以连一张逻辑牌。距离开庭较近为 A，较远为 B。选牌后点两条发光证言，确认框会标明 A、B。禁止闭环、重复连接和与事实冲突。A→B 在 A 为真时支持 B，A 为假时无法据此判断 B。若 B 已经是事实假，可反推 A 为假。<br><br>一枚证人标记与一份同向逻辑，或强逻辑直接推定，都会让证言成为逻辑真或逻辑假。此时只能顺势补证人，不能逆向打证人，也不能用它反推。拆掉逻辑后会重新计算。'],
+ ['五种辩术与徽章','<b>异议</b> 取消对手刚出的手牌。<b>等等</b> 在对手放证言或出手牌后插入一次出牌。<b>看招</b> 拆掉一条逻辑。<b>逆转</b> 交换相邻证言，标记随牌，逻辑留在原位。<b>肃静</b> 移除没有证人标记的末端证言。完整局起手可换一次牌，每人有一次出示徽章刷新公开证言的机会。'],
+ ['网页版的补充约定','第一、二庭分别采用 3 分和 4 分的精简牌组。完整庭按 6 分结算。逻辑推导中暂时采信或失信按 1 份，事实或逻辑锁定按 2 份传递，支持与反对抵消。前置颜色按最近路径判定。起手换牌和徽章按演示补充。手牌堆空后重洗弃牌，无可放证言时跳过放牌。证言停摆且连续 4 回合分数未变，或打满 80 回合，按现有高分裁定，同分平局。'],
+ ['联机与隐私','朋友通过房间码或邀请链接入座。房间码只发给对战的朋友。联机使用 PeerJS 建立直连，房主的浏览器负责裁定并保存牌局，因此只建议和信任的朋友玩。房主应保持页面开启。断线时可在原浏览器选择重返上庭。不同网络可能限制直连。']]
+ show('玩法手册','<div class="credit-note"><strong>原桌游设计 · <a href="https://space.bilibili.com/365451020" target="_blank" rel="noopener noreferrer" class="creator">游戏设计师游歌</a></strong><p>感谢游歌分享《逆转裁判》桌游的规则与卡牌。这个网页版根据体验版 1.0 V2 改编，加入了分级练习和自动判定。</p><div class="source-links"><a href="https://www.bilibili.com/video/BV1hhPXeTEbc/" target="_blank" rel="noopener noreferrer">第一期 · 桌游介绍</a><a href="https://www.bilibili.com/video/BV1jWNBezE51/" target="_blank" rel="noopener noreferrer">第二期 · 规则补充</a></div></div>'+rules.map(([t,p],i)=>'<details class="rule" '+(i===0?'open':'')+'><summary>'+t+'</summary><p>'+p+'</p></details>').join('')+'<div class="line">'+button('close','知道了','primary')+'</div>',true)
+}
+function resetChoice(){pick=first=null;trash=false;marked=[];activeMenu=[]}
+const signs={ab:'A→B',ba:'B→A',anb:'A→¬B',bna:'B→¬A',nab:'¬A→B',eq:'A=B',neq:'A=¬B'}
+const explain={ab:'A 真则 B 真',ba:'B 真则 A 真',anb:'A 真则 B 假',bna:'B 真则 A 假',nab:'A 假则 B 真',eq:'同真或同假',neq:'一真一假'}
+const titles={place:'证言',witness:'证人',object:'异议！',cut:'看招！',swap:'逆转！',wait:'等等！',remove:'肃静！',link:'逻辑'}
+const effect={witness:'支持或反对一条证言',object:'取消对手刚打出的手牌',cut:'移除一张逻辑牌',swap:'交换两张相邻证言',wait:'在对方回合插入一次出牌',remove:'移除无证人的末端证言'}
+const short={witness:'支持 / 反对',object:'取消手牌',cut:'拆除逻辑',swap:'相邻换位',wait:'立即出牌',remove:'移除末端'}
+const cname=i=>['red','blue','gray'][i]
+const no=id=>'#'+String(id).padStart(2,'0')
+function face(id,base=''){
+ let p=testimony(id),k=kind(id)
+ if(k==='place')return '<span class="face '+cname(p.c)+(p.alt?' dual':'')+' '+base+'"><small>'+no(id)+' · '+colorName[p.c]+'证</small>'+(p.c===2?'<b>隔断</b><small>可再放 1 张</small>':'<b>真 +'+p.val+'</b><span class="'+(p.alt?cname(1-p.c):'gray')+'">假 +'+p.alt+'</span><small>'+(p.req===null?'不限前置':'前置须'+colorName[p.req]+'色')+'</small>')+'</span>'
+ return '<span class="face '+k+' '+base+'"><small>'+(k==='link'?'逻辑':k==='witness'?'证人':'辩术')+'</small>'+(k==='witness'?pixel(id):'<b>'+(k==='link'?signs[op(id)]:titles[k])+'</b>')+'<small>'+(k==='link'?explain[op(id)]:short[k])+'</small></span>'
+}
+function tile(p){
+ const st=table.states[p.id],s=st.truth>0?p.c:1-p.c,points=st.truth>0?p.val:p.alt
+ const valid=choices().some(m=>m.id===p.id||((m.a===p.id||m.b===p.id)&&(first===null||first===m.a||first===m.b)))
+ const mark=p.fact?(p.fact>0?'○ 白':'● 黑'):p.mark?(p.mark>0?'＋':'−')+Math.abs(p.mark):'—'
+ return button('tile:'+p.id,'<span class="tag">'+no(p.id)+'　'+mark+'</span><b>'+(p.c===2?'隔断':st.status)+'</b><span class="worth '+(points&&st.truth?cname(s):'')+'">'+(points&&st.truth?name(s)+' +'+points:'不计分')+'</span>','tile '+cname(p.c)+(first===p.id?' chosen':valid?' legal':''))
+}
+const choices=()=>table.moves.filter(m=>m.card===pick)
+function evidence(){
+ const moves=choices().filter(m=>m.type==='place'),all=[{x:0,y:0},...table.board,...moves]
+ const xs=all.map(p=>p.x),ys=all.map(p=>p.y),x0=Math.min(...xs),y0=Math.min(...ys),cols=Math.max(...xs)-x0+1,rows=Math.max(...ys)-y0+1
+ const anchor=p=>'left:'+((p.x-x0+.5)*100/cols)+'%;top:'+((p.y-y0+.5)*100/rows)+'%'
+ const pt=(p,el)=>'<div class="point" style="'+anchor(p)+'">'+el+'</div>'
+ const connect=table.edges.map(e=>{
+ let a=table.board.find(p=>p.id===e.a),b=table.board.find(p=>p.id===e.b)
+ return '<div class="joint" style="'+anchor({x:(a.x+b.x)/2,y:(a.y+b.y)/2})+'">'+button('edge:'+e.card,signs[e.op],'wire '+(a.y===b.y?'vertical':''))+'</div>'
+ }).join('')
+ const judge=pt({x:0,y:0},'<div class="tile judge">'+pixel(2)+'<b>开庭</b></div>')
+ const loc=moves.map(m=>pt(m,button('loc:'+m.x+':'+m.y,'＋<small>放在这里</small>','spot'))).join('')
+ return '<div class="stage" id="stage"><div id="mat" style="--cols:'+cols+';--rows:'+rows+'">'+judge+table.board.map(p=>pt(p,tile(p))).join('')+loc+connect+'</div></div>'
+}
+const has=t=>table.moves.find(m=>m.type===t)
+const dataBtn=(m,t,k='')=>m?button('m:'+(activeMenu.push(m)-1),t,k):''
+function tips(){
+ const g=table
+ if(g.phase==='over')return '庭审结束。点选证言可以查看判定依据。'
+ if(g.turn!==side)return g.phase==='response'?'对方正在决定是否回应。':'等待'+safe(match[g.turn])+'行动。你可以点选证言查看得分依据。'
+ if(g.phase==='mulligan')return '点选想换掉的手牌，也可以全部保留。建议至少留一张证人。'
+ if(trash)return '点选要弃掉的牌，然后结束回合。弃牌后会补满。'
+ if(g.phase==='response'){
+ const m=g.pending
+ return '<b>轮到你回应</b>　对方打出'+(m.type==='place'?no(m.card)+' 证言':(m.type==='link'?signs[op(m.card)]:titles[m.type])+(m.dir?(m.dir>0?'支持':'反对')+no(m.id):m.a?' '+no(m.a)+' 与 '+no(m.b):m.id?' '+no(m.id):''))+'，你可出牌或放行。'
+ }
+ if(pick!==null){
+ const k=kind(pick)
+ if(k==='place')return '点发光的「＋」放置证言。'+(testimony(pick).c===2?'灰色证言隔断逻辑，可追加一张。':'放下后需要证人或逻辑，才可能得分。')
+ if(k==='witness')return '点发光的证言，再选择支持或反对。'+(g.level===1?'支持'+colorName[side]+'色证言，能帮你得分。':'')
+ if(k==='remove')return '点一张没有标记的末端证言。'
+ if(k==='cut')return '点要移除的绿色连线，或依次点两端。'
+ return (first===null?'依次点选两张相邻的证言。':'已选 '+no(first)+'，再点另一张发光的证言。')+(k==='link'?'靠近法官的是 A。':'两张牌将交换位置。')
+ }
+ if(g.phase==='place'&&g.level===1&&!g.market.some(id=>testimony(id).c===side))return '没有你的颜色？先放一张对方的证言，再让证人反对它，或去支持场上己方证言。'
+ if(g.phase==='place')return g.bonus?'灰色证言生效。再放一张，或跳过。':'先从公开证言中选 1 张。'+(g.level===1?'你是'+name(side)+'，留意'+colorName[side]+'色牌的「真＋1」。':'前置条件会自动检查。')
+ if(g.phase==='extra')return '「等等！」生效，你有一次额外出牌机会。'
+ if(g.level===1&&g.phase==='play'&&g.moves.some(m=>m.type==='witness')&&g.round<=2)return '点击证人，再选一张亮起的证言。支持'+colorName[side]+'色证言可为自己得分，反对'+colorName[1-side]+'色证言可以抵消对方的支持。'
+ if(g.moves.some(m=>m.card!=null))return g.level===1?'选手中的证人，再点亮起的证言。每条证言每回合限一位证人。':'选择手牌，再点场上发光的目标。可以连续出牌。'
+ return '暂时没有可出的手牌，可以结束回合。'+(has('discard')?'也可以弃牌后补满。':'')
+}
+function controls(){
+ const g=table
+ if(g.phase==='over')return button('result','查看判决','primary')
+ if(g.turn!==side)return button('record','庭审记录')
+ if(g.phase==='mulligan'||trash){
+ const m=g.moves.find(m=>m.cards&&m.cards.length===marked.length&&marked.every(c=>m.cards.includes(c)))
+ return (trash?button('clear','取消'):'')+button('m:'+(activeMenu.push(m)-1),trash?'弃牌并结束':marked.length?'更换 '+marked.length+' 张':'保留手牌','primary',!m)
+ }
+ return (pick!==null?button('clear','取消选择'):'')+dataBtn(has('badge'),'出示徽章')+
+ dataBtn(has('pass'),g.phase==='response'?'不回应':'跳过')+
+ (has('discard')&&pick===null?button('discard','弃牌'):'')+dataBtn(has('end'),'结束回合','primary')
+}
+function cardStrip(ids){
+ return ids.map(id=>{
+ const can=table.moves.some(m=>m.card===id)||((trash||has('mulligan'))&&table.hand.includes(id))
+ return button('pick:'+id,face(id),'card '+(pick===id||marked.includes(id)?'selected ':can?'available':'muted'))
+ }).join('')
+}
+function player(s){
+ return '<div class="player '+cname(s)+(table.turn===s&&table.phase!=='over'?' live':'')+'">'+pixel(s)+'<div><b>'+safe(match[s])+'</b><small>'+name(s)+(side===s?' · 你':' · '+table.otherCount+' 张')+'</small></div><strong>'+table.scores[s]+'</strong></div>'
+}
+function render(){
+ let g=table
+ if(!g)return
+ activeMenu=[]
+ const phases={mulligan:'起手换牌',place:'放置证言',play:'自由出牌',response:'回应',extra:'额外出牌',over:'休庭'}
+ root.innerHTML='<div class="game"><div class="bar">'+button('exit','离庭','text')+'<span class="token">'+(solo?'练习庭':'庭号 '+code)+'</span><span id="connection">'+safe(label)+'</span><span class="space"></span>'+button('record','记录','text')+button('guide','规则','text')+'</div>'+
+ '<div class="scores">'+player(0)+'<div class="vs"><small>'+levelName[level]+'</small><b>先得 '+g.goal+' 分</b></div>'+player(1)+'</div>'+
+ '<div class="playfield"><div class="desk"><div class="deskhead"><b>第 '+g.round+' 回合 · '+phases[g.phase]+'</b><div>'+button('smaller','−')+button('fit','居中')+button('larger','＋')+'</div></div>'+evidence()+'</div>'+
+ '<section class="supply"><div class="heading">公开证言 <small>余 '+g.marketCount+'</small></div><div class="cards">'+(cardStrip(g.market)||'<small>证言已用尽</small>')+'</div><div class="logs"><div class="heading">庭审记录</div>'+g.log.slice(0,4).map(x=>'<p>'+safe(x)+'</p>').join('')+'</div></section></div>'+
+ '<div class="hint" aria-live="polite"><div class="faceJudge">'+pixel(2)+'</div><div><strong>'+(g.phase==='over'?'法官宣判':g.turn===side?'你的行动':'对方行动')+'</strong>　'+tips()+'</div></div>'+
+ '<div class="tray"><div class="heading">我的手牌 <small>'+g.hand.length+' / '+g.limit+'</small></div><div class="cards">'+(cardStrip(g.hand)||'<small>等待补牌</small>')+'</div><div class="controls">'+controls()+'</div></div></div>'
+ fit()
+ if(g.phase==='over'){storeSet('stage',Math.max(storeGet('stage',1),Math.min(3,g.level+1)));result()}
+}
+function fit(){
+ const st=get('stage'),mat=get('mat');if(!st||!mat)return
+ const n=+mat.style.getPropertyValue('--cols'),r=+mat.style.getPropertyValue('--rows')
+ const step=Math.max(97,Math.min(166,(st.clientWidth-10)/n,(st.clientHeight-10)/r))*zoom
+ mat.style.setProperty('--unit',Math.max(93,step)+'px')
+ const target=mat.querySelector('.chosen')?.parentElement||mat.querySelector('.legal,.spot')?.parentElement
+ const midX=(st.scrollWidth-st.clientWidth)/2,midY=(st.scrollHeight-st.clientHeight)/2
+ st.scrollLeft=target?Math.max(0,target.offsetLeft-st.clientWidth/2):midX
+ st.scrollTop=target?Math.max(0,target.offsetTop-st.clientHeight/2):midY
+}
+function result(){
+ const g=table
+ if(g.phase!=='over')return
+ const next=Math.min(3,level+1)
+ const proposal=rematch[1-side]
+ const choose=l=>button('vote:'+l,(solo?'':'')+(l===level?'再来一局':'进入'+levelName[l]),l===next?'primary':'hollow')
+ show(g.winner<0?'本庭平局':g.winner===side?'你胜诉了！':'对方胜诉',
+ '<p>检方 '+g.scores[0]+' 分　·　辩方 '+g.scores[1]+' 分</p><p>'+safe(g.log.slice(0,2).join('　'))+'</p>'+
+ (level<3?'<div class="note">'+(level===1?'下一庭加入逻辑牌，把证言连在一起，看清一条证言怎样影响另一条。':'下一庭加入五种辩术、双色证言、换牌与徽章，先得 6 分胜诉。')+'</div>':'')+
+ (proposal?'<p>对方提议「'+levelName[proposal]+'」，选择相同模式即可开庭。</p>':'')+
+ (rematch[side]?'<p>已提议「'+levelName[rematch[side]]+'」，等待对方。</p>':'')+
+ '<div class="line">'+choose(level)+(next!==level?choose(next):'')+button('close','复盘','text')+button('home','大厅','text')+'</div>')
+}
+function onCard(id){
+ let k=kind(id)
+ if((trash||has('mulligan'))&&table.hand.includes(id)){
+ marked=marked.includes(id)?marked.filter(i=>i!==id):[...marked,id];render();return
+ }
+ const moves=table.moves.filter(m=>m.card===id)
+ if(!moves.length){
+ const t=testimony(id)
+ const text=k==='place'?(t.c===2?'隔断逻辑，放下后可以再放一张证言。':(t.req===null?'无前置限制。':'前置须为'+colorName[t.req]+'色。')+'为真时'+name(t.c)+'得 '+t.val+' 分。'+(t.alt?'为假时'+name(1-t.c)+'得 1 分。':'')):k==='link'?explain[op(id)]+'。请选择相邻且还未连通的证言。':effect[k]
+ show(titles[k],'<div class="line">'+face(id)+'</div><p>'+text+'</p><small>当前阶段或场上的证言不符合这张牌的使用条件。</small>');return
+ }
+ if(k==='object'||k==='wait')return confirmMove(moves[0])
+ pick=pick===id?null:id;first=null;render()
+}
+function inspect(id){
+ let g=table,p=g.board.find(v=>v.id===id),st=g.states[id]
+ const edges=g.edges.filter(e=>[e.a,e.b].includes(id)).map(e=>'<p>'+no(e.a)+' 为 A，'+no(e.b)+' 为 B　·　'+explain[e.op]+'</p>').join('')
+ let details='<div class="line">'+face(id)+'</div><p>'+st.why+'</p>'+edges
+ let ms=choices().filter(m=>m.id===id)
+ if(ms.length){
+ show(no(id)+' · '+st.status,details+'<div class="line">'+ms.map(m=>dataBtn(m,m.type==='remove'?'确认移除':m.dir===1?'支持':'反对',m.dir===-1?'hollow':'primary')).join('')+'</div>');return
+ }
+ let possible=choices().filter(m=>m.a===id||m.b===id)
+ if(possible.length){
+ if(first===id){first=null;render();return}
+ const m=possible.find(e=>e.a===first||e.b===first)
+ if(m)return confirmMove(m)
+ first=id;render();return
+ }
+ show(no(id)+' · '+st.status,details+(pick!==null?'<p>请选择发光的证言作为这张牌的目标。</p>':'')+'<div class="line">'+button('close','返回庭审','primary')+'</div>')
+}
+function confirmMove(m){
+ let t={object:'取消对方打出的这张手牌。',wait:'在对方的牌结算后立即获得一次出牌机会。',cut:'移除 '+no(m.a)+' 和 '+no(m.b)+' 之间的逻辑。',swap:'交换 '+no(m.a)+' 与 '+no(m.b)+' 的位置。',badge:'本局限一次，刷新三张公开证言。',link:'A 是 '+no(m.a)+'，B 是 '+no(m.b)+'。'+explain[op(m.card)]+'。'}[m.type]
+ show(titles[m.type]||'出示徽章','<p>'+t+'</p><div class="line">'+button('close','取消','hollow')+dataBtn(m,'确认使用','primary')+'</div>')
+}
+function dispatch(action){
+ const [a,u,v]=action.split(':'),i=Number(u)
+ if(a==='close')return dlg.close()
+ if(a==='home'){leave();return}
+ if(a==='guide')return guide()
+ if(a==='record'){show('庭审记录',table.log.map(l=>'<p>'+safe(l)+'</p>').join(''),true);return}
+ if(a==='createTab'||a==='joinTab'){tab=a==='createTab'?'create':'join';lobby();return}
+ if(a==='resume')return enterCode(storeGet('last',''))
+ if(a==='host'||a==='accept'||a==='solo'||a==='check'){
+ nick=clean(get('nickname').value)
+ if(!nick&&a!=='solo'&&a!=='check'){get('nickname').focus();return say('请先填写昵称')}
+ if(nick)storeSet('nick',nick)
+ if(a==='solo')return practice()
+ if(a==='check')return enterCode(get('code').value)
+ if(a==='accept')return accept()
+ return online(true)
+ }
+ if(a==='copy')return copy(inviteLink())
+ if(a==='copyCode')return copy(code)
+ if(a==='pick')return onCard(i)
+ if(a==='tile')return inspect(i)
+ if(a==='edge'){
+ const e=table.edges.find(e=>e.card===i),m=choices().find(x=>x.type==='cut'&&x.a===e.a&&x.b===e.b)
+ if(m)return confirmMove(m)
+ return show(signs[e.op],'<p>A 是 '+no(e.a)+'，B 是 '+no(e.b)+'。'+explain[e.op]+'。</p>')
+ }
+ if(a==='discard'){resetChoice();trash=true;render();return}
+ if(a==='clear'){resetChoice();render();return}
+ if(['fit','larger','smaller'].includes(a)){zoom=a==='fit'?1:Math.min(2,Math.max(.6,zoom+(a==='larger'?.2:-.2)));fit();return}
+ if(a==='loc'||a==='m'){
+ let m=a==='loc'?choices().find(m=>m.x===i&&m.y===Number(v)):activeMenu[i]
+ if(!m)return
+ if(m.type==='badge'&&!dlg.open)return confirmMove(m)
+ dlg.close();send({type:'move',move:m});return
+ }
+ if(a==='exit')return show('离开法庭',solo?'<p>本局练习将结束。</p><div class="line">'+button('home','结束练习','primary')+'</div>':'<p>暂离会中断连接。用原浏览器选择「重返上庭」可尝试恢复。</p><div class="line">'+button('home','暂时离开','hollow')+(table.phase==='over'?'':button('resign','认输','primary'))+'</div>')
+ if(a==='resign'){dlg.close();return send({type:'resign'})}
+ if(a==='result')return result()
+ if(a==='vote'){dlg.close();if(solo)practice(i);else send({type:'vote',level:i});return}
+}
+document.addEventListener('click',e=>{let el=e.target.closest('[data-do]');if(el&&!el.disabled)dispatch(el.dataset.do)})
+document.addEventListener('change',e=>{if(e.target.id==='level'){level=+e.target.value;get('explain').textContent=modeInfo()}})
+document.addEventListener('input',e=>{if(e.target.id==='nickname')nick=clean(e.target.value)})
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.tagName==='INPUT')root.querySelector('.primary')?.click();if(e.key==='Escape'&&!dlg.open&&table){resetChoice();render()}})
+window.addEventListener('resize',fit)
+get('scene').innerHTML=roomArt()
+const hash=tidyCode(location.hash.slice(1))
+if(validCode(hash))enterCode(hash);else lobby()
+
+})();
+</script></body></html>
