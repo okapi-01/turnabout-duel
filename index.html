@@ -1,15 +1,38 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="referrer" content="no-referrer"><title>逆转裁判 · 证言交锋</title><meta name="description" content="双人法庭卡牌对战，支持单人练习、昵称入座和房间码邀请。非官方同好作品，仅供非商业交流。"><meta name="robots" content="noindex,nofollow"><meta name="color-scheme" content="light"><style>*{box-sizing:border-box}html{background:#170e24;color:#fff5db;font-size:16px;--gold:#ffd78b;--paper:#fff1cf;--ink:#332338;--r:#b12d3b;--b:#235ea0;--slab:"Songti SC",STSong,"Noto Serif SC","SimSun",serif}body{margin:0;font:1rem/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;isolation:isolate}button,input,select{color:inherit;font:inherit;min-height:42px}button,select{cursor:pointer}button{font-weight:650;padding:9px 16px;background:#35233d;border:1px solid #b08b65;border-radius:5px;color:#fff0cd;transition:filter .16s,transform .16s;touch-action:manipulation}button:hover:not([disabled]){filter:brightness(1.14);transform:translateY(-2px)}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #f7ad43;outline-offset:2px}button:disabled{opacity:.55;cursor:default}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--slab);font-weight:900}h2{letter-spacing:3px;font-size:1.85rem}h3{margin:12px 0 5px;color:#8a3528}b,strong{font-weight:750}p{line-height:1.7}small{font-size:.85rem}#scene{z-index:-2;position:fixed;inset:0;overflow:hidden;background:radial-gradient(ellipse,#ffc06b 5%,#5c282f 65%,#220f25 100%)}#scene svg{position:absolute;width:max(100vw,110vh);height:100%;left:50%;transform:translateX(-50%)}#scene:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,#1409182b 64%,#0e07195c 88%,#130e1bd9)}#root{min-height:100vh;min-height:100dvh}.lobby{display:grid;min-height:100vh;min-height:100dvh;place-items:center;align-content:center;gap:16px;padding:clamp(86px,17vh,195px) 16px 62px;position:relative;overflow:hidden}.hero{position:absolute;left:17%;bottom:20.6%;width:min(23vw,36vh);transform:translateX(-50%);filter:drop-shadow(0 8px 0 #230d27ad) drop-shadow(0 0 20px #ffb84a44)}.hero.right{left:83%}.hero svg{display:block;width:100%}.brand{transform:skew(-7deg) rotate(-2deg);text-align:center;position:relative;margin-top:-4px;filter:drop-shadow(0 4px #200e24)}.brand h1{line-height:1.12;color:white;font-size:clamp(3.1rem,8.4vh,5rem);font-family:var(--slab);text-shadow:1px 2px #7c3130,-2px -2px #371625,3px 5px #3e1822,0 0 18px #371625;letter-spacing:5px;white-space:nowrap}.brand h1 i{font-style:normal;color:#ffda81}.brand span{font:700 .78rem/1.4 Georgia,serif;letter-spacing:5px;color:var(--gold);padding:3px 12px;background:#35192c}.paper,dialog{position:relative;background:linear-gradient(105deg,#fde8bb,#fff7e6 44%,#fdefce 85%,#f3d69f);color:var(--ink);border:3px solid #603732;outline:1px solid #ffe8a2;box-shadow:inset 0 0 0 4px #ffe7b2,inset 0 0 0 5px #b48651,0 15px 30px #130c1fd1;border-radius:6px;padding:26px 31px 24px;width:min(446px,100%)}.letter{text-align:center;animation:in .32s ease-out}.letter:before,.letter:after{content:"◆";color:#915531;position:absolute;top:8px;font-size:.83rem}.letter:before{left:12px}.letter:after{right:12px}.eyebrow,.bookhead{font:700 .78rem/1.4 Georgia,serif;color:#895430;letter-spacing:3px}.byline{font-size:.875rem;color:#6d473a;margin:4px 0 12px}.seal{width:58px;height:58px;position:absolute;right:24px;top:21px;display:grid;place-items:center;transform:rotate(13deg);font:800 1.05rem var(--slab);color:#b53d36;border:3px double;border-radius:50%}.rows{display:grid;gap:11px}.tabs{display:flex;gap:3px;padding:3px;background:#c7914c38;border-radius:6px}.tabs button{flex:1;min-height:36px;font-size:.94rem;color:#6b422f;background:none;border:0;padding:6px}.tabs .on{background:#fff9e9;color:#94242e;box-shadow:0 1px 4px #61413155}label{display:flex;align-items:center;text-align:left;font-weight:650;gap:12px;font-size:.94rem}input,select{flex:1;min-width:0;font-size:1rem;border-radius:4px;padding:8px 10px;background:#fffaf0;border:1px solid #be955b}select{appearance:none;background:#fffaf0 url("data:image/svg+xml,%3Csvg fill='none' stroke='%23663424' stroke-width='2' viewBox='0 0 14 8' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1L7 7L13 1'/%3E%3C/svg%3E") no-repeat right 10px center/12px;padding-right:25px}.primary{background:linear-gradient(#c23d3d,#921d2b);border-color:#762331;color:#fff6dd;box-shadow:inset 0 0 0 2px #d48452,0 3px #631927;font-weight:800;letter-spacing:2px}.letter .primary{font-size:1.08rem;min-height:48px}.hollow{background:transparent;color:#703829;border:1px solid #b48a5a}.text{background:none;padding:3px 8px;min-height:30px;border:0;color:inherit;font-size:.925rem;text-decoration:underline;text-decoration-color:#b89570;text-underline-offset:4px}.line{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:9px}.lobby footer{position:absolute;bottom:12px;font-size:.8rem;color:#ffe6bc;text-align:center;padding:0 15px;text-shadow:0 1px 3px #0d0012}.code{font:bold clamp(1.5rem,5vw,2rem) monospace;letter-spacing:.13em;color:#962f2e;border:1px dashed #b57745;border-width:1px 0;display:block;padding:12px 0;margin:10px auto;user-select:all}#msg{pointer-events:none;position:fixed;bottom:16%;left:50%;transform:translateX(-50%);z-index:15;max-width:min(96%,500px);width:max-content;padding:11px 20px;border-radius:7px;background:#160e26f2;color:#ffe4aa;box-shadow:0 3px 16px #0005;text-align:center}#msg:empty{display:none}dialog{padding:26px;max-height:87dvh;width:min(530px,94vw);overflow:auto}dialog::backdrop{background:#090619b8;backdrop-filter:blur(4px)}dialog[open]{animation:in .17s ease-out}dialog h2{font-size:1.55rem;margin:0 22px 12px 0}dialog p{margin-bottom:9px}dialog .line{margin:13px 0 3px}dialog .close{position:absolute;top:9px;right:9px;color:#603732;background:none;border:0;font-size:1.55rem;line-height:1;min-width:40px;padding:3px}.note{background:#efd7a65e;border-left:3px solid #ae6a43;padding:10px 12px;margin:10px 0;font-size:.95rem}.rule{padding:6px 0}.rule summary{font-weight:bold;cursor:pointer;color:#832829}.rule p{margin-top:5px}.rule+.rule{border-top:1px solid #75362440}.inline{font-size:.89rem;color:#72422d}#dialog button.primary{min-width:125px}@keyframes in{from{transform:translateY(9px);opacity:.25}}
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="referrer" content="no-referrer"><title>逆转裁判 · 证言交锋</title><meta name="description" content="双人法庭卡牌对战，支持单人练习、昵称入座和房间码邀请。非官方同好作品，仅供非商业交流。"><meta name="robots" content="noindex,nofollow"><meta name="color-scheme" content="light"><style>*{box-sizing:border-box}html{background:#170e24;color:#fff5db;font-size:16px;--gold:#ffd78b;--paper:#fff1cf;--ink:#332338;--r:#b12d3b;--b:#235ea0;--slab:"Songti SC",STSong,"Noto Serif SC","SimSun",serif}body{margin:0;font:1rem/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;isolation:isolate}button,input,select{color:inherit;font:inherit;min-height:42px}button,select{cursor:pointer}button{font-weight:650;padding:9px 16px;background:#35233d;border:1px solid #b08b65;border-radius:5px;color:#fff0cd;transition:filter .16s,transform .16s;touch-action:manipulation}button:hover:not([disabled]){filter:brightness(1.14);transform:translateY(-2px)}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #f7ad43;outline-offset:2px}button:disabled{opacity:.55;cursor:default}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--slab);font-weight:900}h2{letter-spacing:3px;font-size:1.85rem}h3{margin:12px 0 5px;color:#8a3528}b,strong{font-weight:750}p{line-height:1.7}small{font-size:.85rem}#scene{z-index:-2;position:fixed;inset:0;overflow:hidden;background:radial-gradient(ellipse,#ffc06b 5%,#5c282f 65%,#220f25 100%)}#scene svg{position:absolute;width:max(100vw,110vh);height:100%;left:50%;transform:translateX(-50%)}#scene:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,#1409182b 64%,#0e07195c 88%,#130e1bd9)}#root{min-height:100vh;min-height:100dvh}.lobby{display:grid;min-height:100vh;min-height:100dvh;place-items:center;align-content:center;gap:16px;padding:clamp(86px,17vh,195px) 16px 62px;position:relative;overflow:hidden}.hero{position:absolute;left:17%;bottom:20.6%;width:min(23vw,36vh);transform:translateX(-50%);filter:drop-shadow(0 8px 0 #230d27ad) drop-shadow(0 0 20px #ffb84a44)}.hero.right{left:83%}.hero svg{display:block;width:100%}.brand{transform:skew(-7deg) rotate(-2deg);text-align:center;position:relative;margin-top:-4px;filter:drop-shadow(0 4px #200e24)}.brand h1{line-height:1.12;color:white;font-size:clamp(3.1rem,8.4vh,5rem);font-family:var(--slab);text-shadow:1px 2px #7c3130,-2px -2px #371625,3px 5px #3e1822,0 0 18px #371625;letter-spacing:5px;white-space:nowrap}.brand h1 i{font-style:normal;color:#ffda81}.brand span{font:700 .78rem/1.4 Georgia,serif;letter-spacing:5px;color:var(--gold);padding:3px 12px;background:#35192c}.paper,dialog{position:relative;background:linear-gradient(105deg,#fde8bb,#fff7e6 44%,#fdefce 85%,#f3d69f);color:var(--ink);border:3px solid #603732;outline:1px solid #ffe8a2;box-shadow:inset 0 0 0 4px #ffe7b2,inset 0 0 0 5px #b48651,0 15px 30px #130c1fd1;border-radius:6px;padding:26px 31px 24px;width:min(446px,100%)}.letter{text-align:center;animation:in .32s ease-out}.letter:before,.letter:after{content:"◆";color:#915531;position:absolute;top:8px;font-size:.83rem}.letter:before{left:12px}.letter:after{right:12px}.eyebrow,.bookhead{font:700 .78rem/1.4 Georgia,serif;color:#895430;letter-spacing:3px}.byline{font-size:.875rem;color:#6d473a;margin:4px 0 12px}.seal{width:58px;height:58px;position:absolute;right:24px;top:21px;display:grid;place-items:center;transform:rotate(13deg);font:800 1.05rem var(--slab);color:#b53d36;border:3px double;border-radius:50%}.rows{display:grid;gap:11px}.tabs{display:flex;gap:3px;padding:3px;background:#c7914c38;border-radius:6px}.tabs button{flex:1;min-height:36px;font-size:.94rem;color:#6b422f;background:none;border:0;padding:6px}.tabs .on{background:#fff9e9;color:#94242e;box-shadow:0 1px 4px #61413155}label{display:flex;align-items:center;text-align:left;font-weight:650;gap:12px;font-size:.94rem}input,select{flex:1;min-width:0;font-size:1rem;border-radius:4px;padding:8px 10px;background:#fffaf0;border:1px solid #be955b}select{appearance:none;background:#fffaf0 url("data:image/svg+xml,%3Csvg fill='none' stroke='%23663424' stroke-width='2' viewBox='0 0 14 8' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1L7 7L13 1'/%3E%3C/svg%3E") no-repeat right 10px center/12px;padding-right:25px}.primary{background:linear-gradient(#c23d3d,#921d2b);border-color:#762331;color:#fff6dd;box-shadow:inset 0 0 0 2px #d48452,0 3px #631927;font-weight:800;letter-spacing:2px}.letter .primary{font-size:1.08rem;min-height:48px}.hollow{background:transparent;color:#703829;border:1px solid #b48a5a}.text{background:none;padding:3px 8px;min-height:30px;border:0;color:inherit;font-size:.925rem;text-decoration:underline;text-decoration-color:#b89570;text-underline-offset:4px}.line{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:9px}.lobby footer{position:absolute;bottom:12px;font-size:.8rem;color:#ffe6bc;text-align:center;padding:0 15px;text-shadow:0 1px 3px #0d0012}.code{font:bold clamp(1.5rem,5vw,2rem) monospace;letter-spacing:.13em;color:#962f2e;border:1px dashed #b57745;border-width:1px 0;display:block;padding:12px 0;margin:10px auto;user-select:all}#msg{pointer-events:none;position:fixed;bottom:16%;left:50%;transform:translateX(-50%);z-index:15;max-width:min(96%,500px);width:max-content;padding:11px 20px;border-radius:7px;background:#291c14f2;color:#ffe4aa;box-shadow:0 3px 16px #0005;text-align:center}#msg:empty{display:none}dialog{padding:26px;max-height:87dvh;width:min(530px,94vw);overflow:auto}dialog::backdrop{background:#170e07ae;backdrop-filter:blur(4px)}dialog[open]{animation:in .17s ease-out}dialog h2{font-size:1.55rem;margin:0 22px 12px 0}dialog p{margin-bottom:9px}dialog .line{margin:13px 0 3px}dialog .close{position:absolute;top:9px;right:9px;color:#603732;background:none;border:0;font-size:1.55rem;line-height:1;min-width:40px;padding:3px}.note{background:#efd7a65e;border-left:3px solid #ae6a43;padding:10px 12px;margin:10px 0;font-size:.95rem}.rule{padding:6px 0}.rule summary{font-weight:bold;cursor:pointer;color:#832829}.rule p{margin-top:5px}.rule+.rule{border-top:1px solid #75362440}.inline{font-size:.89rem;color:#72422d}#dialog button.primary{min-width:125px}@keyframes in{from{transform:translateY(9px);opacity:.25}}
 @media(max-width:840px){.hero{left:10%;width:25vw}.hero.right{left:90%}}@media(max-width:630px){.lobby{padding:98px 12px 65px;gap:10px}.hero{width:76px;left:calc(50% - 139px);bottom:auto;top:15px}.hero.right{left:calc(50% + 139px)}.paper{padding:22px 20px 19px}.lobby footer{font-size:.77rem}.seal{right:17px;width:48px;height:48px;font-size:.92rem}.brand h1{font-size:3rem}}@media(max-height:720px) and (min-width:631px){.lobby{padding:60px 16px 46px;gap:9px}.letter{padding:16px 26px}.rows{gap:8px}.brand h1{font-size:2.75rem}.brand span{font-size:.72rem}.letter h2{font-size:1.55rem}.letter .byline{margin:3px 0 7px}}
-.game{--card:clamp(88px,8vw,118px);max-width:1550px;margin:auto;min-height:650px;height:100dvh;display:grid;grid-template-rows:auto auto minmax(255px,1fr) auto auto;gap:8px;padding:0 clamp(10px,3vw,50px) 14px;background:#130f23a6;backdrop-filter:blur(3px)}
+.game{--card:clamp(88px,8vw,118px);max-width:1550px;margin:auto;min-height:650px;height:100dvh;display:grid;grid-template-rows:auto auto minmax(255px,1fr) auto auto;gap:8px;padding:0 clamp(10px,3vw,50px) 14px;background:#2c1b13de;backdrop-filter:blur(3px)}
 .bar,.heading,.deskhead,.controls{display:flex;align-items:center;gap:10px}.heading,.deskhead{color:#ffe5ad;justify-content:space-between;font-weight:700}.heading small{color:#e1c6af;font-weight:400}.space{flex:1}.bar{font-size:.9rem;min-height:38px}.bar button{font-size:.9rem}.token{font-family:monospace;color:#ffdb95;letter-spacing:1px}#connection{font-size:.8rem;color:#e3dac6}
-.scores{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:2vw}.player{display:flex;align-items:center;gap:10px;border:1px solid #e8bc89;border-radius:6px;background:linear-gradient(105deg,var(--tone),#221c31 93%);padding:6px clamp(10px,2vw,30px);min-width:0;box-shadow:0 5px 10px #08071460}.player div{min-width:0}.player svg{width:46px;flex-shrink:0;filter:drop-shadow(0 2px 2px #0006)}.player b,.player small{display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}.player strong{margin-left:auto;font:bold 2.15rem Georgia;color:#fff1be}.player.live{outline:2px solid var(--gold);outline-offset:1px}.player:last-child{flex-direction:row-reverse;background:linear-gradient(-105deg,var(--tone),#221c31 93%);text-align:right}.player:last-child strong{margin-left:0;margin-right:auto}.vs{display:grid;text-align:center}.vs b{color:var(--gold);letter-spacing:2px;font-family:var(--slab)}
-.playfield{display:grid;min-height:0;grid-template-columns:minmax(0,1fr) auto;gap:10px}.desk,.supply,.tray,.hint{background:#231931f7;border:1px solid #9b7657;border-radius:7px;box-shadow:0 6px 12px #0c071b66}.desk{display:grid;grid-template-rows:40px minmax(0,1fr);overflow:hidden}.deskhead{padding:0 8px 0 15px;font-size:.95rem;border-bottom:1px solid #855d46}.deskhead button{line-height:1.2;min-height:30px;padding:3px 10px;margin-left:4px;font-size:.87rem}
-.stage{overflow:auto;display:flex;position:relative;background:radial-gradient(#c3d4ae22 1px,transparent 1.6px) 0 0/20px 20px,radial-gradient(ellipse at center,#274e4c,#142f32);scrollbar-width:thin;scrollbar-color:#b48d54 #1c2528;overscroll-behavior:contain;box-shadow:inset 0 0 30px #0004}
+.scores{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:2vw}.player{display:flex;align-items:center;gap:10px;border:1px solid #e8bc89;border-radius:6px;background:linear-gradient(105deg,var(--tone),#37281f 93%);padding:6px clamp(10px,2vw,30px);min-width:0;box-shadow:0 5px 10px #24130760}.player div{min-width:0}.player svg{width:46px;flex-shrink:0;filter:drop-shadow(0 2px 2px #0006)}.player b,.player small{display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}.player strong{margin-left:auto;font:bold 2.15rem Georgia;color:#fff1be}.player.live{outline:2px solid var(--gold);outline-offset:1px}.player:last-child{flex-direction:row-reverse;background:linear-gradient(-105deg,var(--tone),#37281f 93%);text-align:right}.player:last-child strong{margin-left:0;margin-right:auto}.vs{display:grid;text-align:center}.vs b{color:var(--gold);letter-spacing:2px;font-family:var(--slab)}
+.playfield{display:grid;min-height:0;grid-template-columns:minmax(0,1fr) auto;gap:10px}.desk,.supply,.tray,.hint{background:#38281f;border:1px solid #9b7657;border-radius:7px;box-shadow:0 6px 12px #21120966}.desk{display:grid;grid-template-rows:40px minmax(0,1fr);overflow:hidden}.deskhead{padding:0 8px 0 15px;font-size:.95rem;border-bottom:1px solid #855d46}.deskhead button{line-height:1.2;min-height:30px;padding:3px 10px;margin-left:4px;font-size:.87rem}
+/* Walnut tabletop, continuous grain even when the board is being panned. */
+.stage{
+ overflow:auto;display:flex;position:relative;isolation:isolate;
+ background:
+  radial-gradient(ellipse at 46% 42%,#eec58616 0%,#402b1a0a 56%,#2115095c 104%),
+  var(--grain),linear-gradient(122deg,#75553c,#89694e 51%,#74533a);
+ scrollbar-width:thin;scrollbar-color:#ba946c #38261a;overscroll-behavior:contain;
+ box-shadow:inset 0 0 0 3px #34211694,inset 0 0 0 4px #f4cc924a,inset 0 0 22px #23150a8c}
+
 #mat{position:relative;--unit:124px;margin:auto;flex-shrink:0;width:calc(var(--cols)*var(--unit));height:calc(var(--rows)*var(--unit));font-size:clamp(13px,calc(var(--unit)*.121),18px)}
-.point,.joint{position:absolute;transform:translate(-50%,-50%)}.point{width:calc(var(--unit)*.74);height:calc(var(--unit)*.74)}.joint{z-index:2}.wire{background:#205840;color:#e4ffc1;border-color:#abce86;font-weight:700;font-size:.76em;min-height:0;line-height:1.1;padding:3px 5px;white-space:nowrap;box-shadow:0 1px 5px #081f16aa}.wire.vertical,.wire.vertical:hover{transform:rotate(90deg)}
-.red{--tone:#aa3044;--pale:#ffe0d8}.blue{--tone:#2562a6;--pale:#d8eeff}.gray{--tone:#655c69;--pale:#e4e0da}
-.tile,.spot{display:flex;width:100%;height:100%;padding:0;align-items:center;flex-direction:column;justify-content:center;gap:.2em;border:2px solid var(--tone);background:linear-gradient(140deg,#fffbed,var(--pale));border-radius:5px;color:var(--tone);line-height:1.2;box-shadow:0 4px #15162785;font-size:inherit}.tile b{font-family:var(--slab);font-size:1.13em}.tag{font:700 .95em Georgia;color:var(--tone)}.worth{font-weight:700;color:#51423c;font-size:.94em}.worth.red,.worth.blue{background:var(--tone);color:white;padding:1px 5px;border-radius:2px}.judge{background:#3a2333;border-color:#e6ad65;color:#f4d191}.judge svg{height:55%;width:75%}.spot,.legal,.chosen{outline:2px solid #ffdf79;outline-offset:2px;box-shadow:0 0 12px #fcc25caf}.chosen{outline-color:white;outline-width:4px}.spot{background:#d6af521f;border:1px dashed #ffd477;font-size:1.7em;color:#ffdf84}.spot small{font-size:.51em}
-.supply{display:flex;flex-direction:column;gap:10px;padding:12px 14px;overflow:auto;max-width:calc(3 * var(--card) + 53px)}.cards{display:flex;flex-wrap:nowrap;gap:9px;align-items:center}.card{display:block;padding:0;border:0;min-height:0;background:none;flex:none;position:relative;box-shadow:0 4px #120e1c}.face{--size:var(--card,112px);width:var(--size);aspect-ratio:.87;display:flex;flex-direction:column;justify-content:space-evenly;text-align:center;align-items:center;border:3px solid var(--tone);border-radius:5px;box-shadow:inset 0 0 0 2px #fffefa,0 2px 5px #0002;background:linear-gradient(150deg,#fffcf3,#f6eaca);font-size:clamp(.875rem,calc(var(--size)*.15),1.1rem);line-height:1.1;color:var(--tone);font-weight:700}.face small{font-size:clamp(.75rem,calc(var(--size)*.135),.91rem);color:#432d2a;white-space:nowrap;letter-spacing:-.04em}.face b{font-size:1.26em;white-space:nowrap;font-family:Georgia,var(--slab)}.face span{color:var(--tone)}.dual{border-bottom-color:var(--ink)}.face.witness{--tone:#936537}.face svg{height:50%;width:85%}.face.link{--tone:#347344}.face.link b{font-size:1.12em}.face:is(.wait,.swap,.object,.cut,.remove){--tone:#a5252c}.face:is(.wait,.swap,.object,.cut,.remove) b{font-style:italic;transform:rotate(-8deg);font-size:1.55em;text-shadow:1px 1px #ffae49}.card.selected{outline:3px solid #ffda78;outline-offset:2px;transform:translateY(-4px)}.available{box-shadow:0 2px 9px #ffb95a66}.card.muted{filter:saturate(.68) brightness(.84)}.card.muted:hover{filter:none}.logs{margin-top:4px;font-size:.92rem}.logs p{border-top:1px solid #fff2ce22;padding:6px 0;color:#eedec8}.logs p:first-of-type{color:#ffd68c}.hint{display:flex;align-items:center;gap:12px;padding:6px 16px;background:#39223af5;min-height:55px;font-size:.97rem}.hint strong{color:#ffd28a}.faceJudge svg{width:40px;height:40px;display:block}.tray{padding:12px 17px;display:flex;align-items:center;justify-content:center;gap:20px}.tray .heading{flex-direction:column;gap:4px}.controls{flex-wrap:wrap;justify-content:flex-end;margin-left:auto;gap:8px}.controls button{font-size:.94rem;padding:7px 12px}.controls button.primary{letter-spacing:0}
+.point,.joint{position:absolute;transform:translate(-50%,-50%)}.point{width:calc(var(--unit)*.74);height:calc(var(--unit)*.74)}.joint{z-index:2;display:grid;place-items:center;pointer-events:none;--line:#d0b287;--gap:calc(var(--unit)*.26 + 2px);--wire-h:clamp(16px,calc(var(--unit)*.162),26px);width:0;height:0}
+.joint::before,.wire{position:absolute;pointer-events:auto}
+.joint::before{content:"";pointer-events:none;background:var(--line);box-shadow:0 0 0 1px #39251990,0 2px 3px #351c0a83;border-radius:2px}
+.joint.across::before{width:var(--gap);height:3px}
+.joint.down::before{width:3px;height:var(--gap)}
+.wire{background:linear-gradient(#563f2e,#36271d);color:#fae8c6;border:1px solid #ccae7b;font:700 clamp(11px,calc(var(--unit)*.099),16px)/1 Georgia,serif;min-height:0;height:var(--wire-h);padding:0 .42em;white-space:nowrap;box-shadow:0 2px 4px #1a130aa6;border-radius:4px;display:grid;place-items:center;transition:filter .15s}
+.wire::after{content:"";position:absolute;inset:-5px}
+.joint.across .wire{transform:rotate(90deg)}
+.joint.down .wire:hover{transform:none}
+.joint.glowing{--line:#fff2ad}
+.glowing::before{box-shadow:0 0 4px #ffcc60,0 0 10px #ffcc60,0 0 0 1px #a06220}
+.glowing .wire{border-color:#fff5ba;color:#522f14;background:linear-gradient(#fff4b4,#f6c978);box-shadow:0 0 5px #ffcf60,0 0 12px #ffd366bf,0 0 19px #ffa42f55}
+.cuttable .wire{outline:2px dashed #fff3c4;outline-offset:2px}
+.joint::before,.joint .wire,.joint .wire:hover{left:50%;top:50%;transform:translate(-50%,-50%)}
+.joint.across .wire,.joint.across .wire:hover{transform:translate(-50%,-50%) rotate(90deg)}
+
+.red{--tone:#994546;--pale:#f4d9d1}.blue{--tone:#365f85;--pale:#d9e5ed}.gray{--tone:#625c57;--pale:#e4e0da}
+.tile,.spot{display:flex;width:100%;height:100%;padding:0;align-items:center;flex-direction:column;justify-content:center;gap:.2em;border:2px solid var(--tone);background:linear-gradient(140deg,#fffbed,var(--pale));border-radius:5px;color:var(--tone);line-height:1.2;box-shadow:0 4px #2713075e;font-size:inherit}.tile b{font-family:var(--slab);font-size:1.13em}.worth{font-weight:700;color:#51423c;font-size:.94em}.worth.red,.worth.blue{background:var(--tone);color:white;padding:1px 5px;border-radius:2px}.judge{background:#453124;border-color:#e6ad65;color:#f4d191}.judge svg{height:55%;width:75%}.spot,.legal,.chosen{outline:2px solid #ffdf79;outline-offset:2px;box-shadow:0 0 12px #fcc25caf}.chosen{outline-color:white;outline-width:4px}.spot{background:#d6af521f;border:1px dashed #ffd477;font-size:1.7em;color:#ffdf84}.spot small{font-size:.51em}
+.supply{display:flex;flex-direction:column;gap:10px;padding:12px 14px;overflow:auto;max-width:calc(3 * var(--card) + 53px)}.cards{display:flex;flex-wrap:nowrap;gap:9px;align-items:center}.card{display:block;padding:0;border:0;min-height:0;background:none;flex:none;position:relative;box-shadow:0 4px #22140e}.face{--size:var(--card,112px);width:var(--size);aspect-ratio:.87;display:flex;flex-direction:column;justify-content:space-evenly;text-align:center;align-items:center;border:3px solid var(--tone);border-radius:5px;box-shadow:inset 0 0 0 2px #fffefa,0 2px 5px #0002;background:linear-gradient(150deg,#fffcf3,#f6eaca);font-size:clamp(.875rem,calc(var(--size)*.15),1.1rem);line-height:1.1;color:var(--tone);font-weight:700}.face small{font-size:clamp(.75rem,calc(var(--size)*.135),.91rem);color:#432d2a;white-space:nowrap;letter-spacing:-.04em}.face b{font-size:1.26em;white-space:nowrap;font-family:Georgia,var(--slab)}.face span{color:var(--tone)}.dual{border-bottom-color:var(--ink)}.face.witness{--tone:#936537}.face svg{height:50%;width:85%}.face.link{--tone:#72512d}.face.link b{font-size:1.12em}.face:is(.wait,.swap,.object,.cut,.remove){--tone:#a5252c}.face:is(.wait,.swap,.object,.cut,.remove) b{font-style:italic;transform:rotate(-8deg);font-size:1.55em;text-shadow:1px 1px #ffae49}.card.selected{outline:3px solid #ffda78;outline-offset:2px;transform:translateY(-4px)}.available{box-shadow:0 2px 9px #ffb95a66}.card.muted{filter:saturate(.68) brightness(.84)}.card.muted:hover{filter:none}.logs{margin-top:4px;font-size:.92rem}.logs p{border-top:1px solid #fff2ce22;padding:6px 0;color:#eedec8}.logs p:first-of-type{color:#ffd68c}.hint{display:flex;align-items:center;gap:12px;padding:6px 16px;background:#473326;min-height:55px;font-size:.97rem}.hint strong{color:#ffd28a}.faceJudge svg{width:40px;height:40px;display:block}.tray{padding:12px 17px;display:flex;align-items:center;justify-content:center;gap:20px}.tray .heading{flex-direction:column;gap:4px}.controls{flex-wrap:wrap;justify-content:flex-end;margin-left:auto;gap:8px}.controls button{font-size:.94rem;padding:7px 12px}.controls button.primary{letter-spacing:0}
 @media(min-width:851px) and (max-height:760px){.game{--card:88px;gap:6px;padding-bottom:7px}.tray{padding:6px 14px}.hint{min-height:42px;padding:3px 12px}.player svg{width:38px}}
 @media(max-width:1000px){.game{--card:84px}.controls{gap:6px}.controls button{padding:7px 10px}.tray{gap:12px}}
 @media(max-width:850px){.game{--card:clamp(78px,21vw,91px);min-height:690px;max-height:1150px;gap:6px;padding:0 8px 8px;grid-template-rows:auto auto minmax(303px,1fr) auto auto}.playfield{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(195px,1fr) auto;gap:6px}.supply{display:flex;max-width:none;flex-direction:row;align-items:center;justify-content:center;padding:6px;overflow:visible}.supply .heading,.tray .heading{flex-direction:column;font-size:.9rem;gap:4px}.game .face{aspect-ratio:.9}.logs{display:none}.tray{padding:8px;gap:8px;flex-wrap:wrap}.tray .cards{justify-content:center}.controls{margin:0;justify-content:center}.controls button{min-height:35px;font-size:.9rem;padding:5px 10px}.card.selected{transform:translateY(-1px)}.hint{font-size:.9rem;padding:5px 9px;min-height:48px}.player{font-size:.94rem;padding:3px 8px;gap:6px}.player svg{width:37px}.player strong{font-size:1.6rem}.vs{font-size:.9rem}.vs b{letter-spacing:0}.bar{gap:4px;min-height:33px}.bar button{padding:0 6px}.desk{grid-template-rows:36px minmax(0,1fr)}.faceJudge svg{width:33px;height:33px}.cards{gap:7px}.face small{font-size:12px}.face.link b{font-size:1em}.face:is(.wait,.swap,.object,.cut,.remove) b{font-size:1.23em}}
@@ -19,6 +42,85 @@
 .lobby footer{display:flex;justify-content:center;align-items:baseline;flex-wrap:wrap;gap:1px 22px;width:100%;line-height:1.5;bottom:10px;font-size:.91rem;color:#ffefcc}
 .lobby footer .creator{font-weight:750;color:#ffdb88}.creator,.source-links a{color:#832629;text-decoration:underline;text-underline-offset:3px}.creator:hover,.source-links a:hover{text-decoration-thickness:2px}.fan-edition{font-size:.83rem}.credit-note{border-block:1px solid #bd9258;margin:0 0 10px;padding:11px 0;color:#613722}.credit-note p{margin:5px 0;line-height:1.6;font-size:.93rem}.source-links{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:8px;font-size:.93rem}.brand span{letter-spacing:3px;white-space:nowrap}
 @media(max-width:540px){.lobby footer{flex-direction:column;align-items:center;bottom:8px}.lobby{padding-bottom:72px}.brand span{letter-spacing:1px;font-size:.75rem}.lobby footer .fan-edition{font-size:.76rem}.seal{right:13px;font-size:.87rem}}
+.letter h2:has(+.seal){margin-bottom:14px}
+body:has(.game) #scene{filter:sepia(.38) saturate(.55) brightness(.68)}
+.game{--gold:#eac68d;color:#f7eedf;background-color:#281b14ca;backdrop-filter:blur(6px)}
+.game .bar,.game .heading,.game .deskhead{color:#f2dfc1}
+.game .bar{padding:0 2px}
+.game .deskhead,.game .tray,.game .supply{background-image:linear-gradient(100deg,#efd59a06,#321e150e),var(--grain)}
+.game button:not(.card,.tile,.spot,.wire,.primary,.text){background:linear-gradient(#604634,#4c3527);border-color:#987454;color:#faebce}
+.game .primary{background:linear-gradient(#9b4b3b,#783326);box-shadow:inset 0 0 0 2px #b77f52,0 3px #3e211a;border-color:#5e2e1e}
+.game .player{border-color:#ab8a64;background:linear-gradient(105deg,#526576,#3a3732 74%,#362820);box-shadow:inset 0 1px 0 #f9d6a628,0 3px 9px #180c083d}
+.game .player:last-child{background:linear-gradient(-105deg,#85524a,#48302a 74%,#362820)}
+.game .player.live{outline-color:#f2d291;box-shadow:0 0 12px #f2ce9136}
+.player small,.game .heading small{color:#efdfca}
+.game .supply,.game .tray,.game .desk,.game .hint{border-color:#947356;box-shadow:0 3px 7px #170b0677,inset 0 1px 0 #f7cea31f}
+.game .hint{background:linear-gradient(100deg,#503a28,#3a2b22)}
+.game .hint strong,.game .token,.game .logs p:first-of-type{color:#f0cd90}
+.game .vs{color:#efe0ca}
+.face{background:linear-gradient(145deg,#fffcf2,#f3e7cf)}
+.face.witness{--tone:#886849}
+.face.witness svg{width:85%;height:55%;flex:none}
+.face.witness small{letter-spacing:.02em}
+.face.link{--tone:#705232}
+.tile.judge{background:linear-gradient(160deg,#604734,#39251c);border:2px solid #d7af73;color:#ffdf9f;box-shadow:inset 0 0 0 2px #533720,inset 0 0 0 3px #c197606e,0 3px 5px #2a160974}
+.tile.statement{justify-content:center;position:relative;padding-top:16%;gap:.24em;box-shadow:inset 0 0 0 2px #fffcf77a,0 3px 5px #27110555}
+.tag,.votes{position:absolute;top:.35em;font:700 .86em/1.1 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+.tag{left:.41em;letter-spacing:.02em}
+.votes{right:.35em;color:#5e4633}
+.tile.statement .worth{font-size:.83em;line-height:1.2;white-space:nowrap}
+.tile.statement b{font-size:1.1em}
+.red.fact-true{background:linear-gradient(145deg,#ce554d,#a73335);border-color:#ffd1b3}
+.blue.fact-true{background:linear-gradient(145deg,#478bdd,#205da4);border-color:#c4e5ff}
+.fact-true,.fact-true .tag{color:#fffdf5}
+.statement.fact-true .worth{background:#fff7e6;color:var(--tone)}
+.fact-false{background:linear-gradient(145deg,#d4d4d1,#aeaeaf);border-color:#757474;color:#393737}
+.fact-false .tag{color:var(--tone)}
+.fact-false .worth:not(.blue,.red){color:#373330}
+.tile.separator{background:transparent;border:2px dashed #edd6b9ad;box-shadow:none;border-radius:5px}
+.tile.separator:hover{border-color:#ffecc5}
+.tile.statement:is(.chosen,.legal),.tile.separator:is(.chosen,.legal){box-shadow:0 0 13px #ffcf73cf}
+.game .spot{background:#452c1c77;border-color:#fad798;color:#ffe9b6}
+.game .spot,.tile.legal{outline-color:#ffe2a1}
+.tile:hover:not([disabled]),.spot:hover:not([disabled]){transform:none;filter:brightness(1.06)}
+.pair{display:flex;align-items:center;justify-content:center;margin:17px 0 22px;padding:15px 0;background:#af81521a;border-block:1px solid #ba986660}
+.pair.column{flex-direction:column}
+.pair i{width:35px;height:3px;background:#8c6235}
+.pair.column i{width:3px;height:22px}
+.sample{display:grid;place-content:center;width:72px;height:66px;line-height:1.4;text-align:center;border:2px solid var(--tone);border-radius:5px;font-weight:700}
+.sample:not(.fact-true,.fact-false){background:var(--pale);color:var(--tone)}
+.sample small{font-weight:500}
+.logic-note,.verdict-scores{text-align:center}
+.verdict-scores{font-weight:750;font-size:1.1rem;font-family:var(--slab)}
+#dialog:has(.verdict-duo) :is(.bookhead,h2,p){text-align:center}
+#dialog:has(.verdict-duo) h2{margin:1px auto 8px}
+@media(max-width:570px){
+ .player svg{display:block;width:clamp(23px,7.2vw,34px)}
+ .player{gap:4px;padding:4px 5px}
+ .player strong{font-size:1.32rem}
+ .player small{font-size:.72rem}
+ .scores{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}
+ .player b{font-size:.85rem}
+ .face.witness small{letter-spacing:-.04em}
+ .game .vs b{font-size:.8rem}
+ .game .supply{padding-inline:2px}
+ .game .supply .heading{white-space:nowrap}
+ .game .tray .cards{max-width:100%}
+}
+
+.verdict-duo{display:block;width:min(100%,320px,37dvh);height:auto;margin:0 auto 14px}
+.verdict-duo :is(.vd-dance,.vd-bow)>g{opacity:0;animation-duration:.88s;animation-timing-function:step-end;animation-fill-mode:both}
+.verdict-duo .vd-dance>g{animation-iteration-count:infinite}
+.verdict-duo :is(.vd-dance,.vd-bow)>g:nth-child(1){animation-name:vd-one}
+.verdict-duo :is(.vd-dance,.vd-bow)>g:nth-child(2){animation-name:vd-two}
+.verdict-duo :is(.vd-dance,.vd-bow)>g:nth-child(3){animation-name:vd-three}
+.verdict-duo :is(.vd-dance,.vd-bow)>g:nth-child(4){animation-name:vd-four;opacity:1}
+@keyframes vd-one{0%{opacity:1}25%,100%{opacity:0}}
+@keyframes vd-two{0%,50%,100%{opacity:0}25%{opacity:1}}
+@keyframes vd-three{0%,75%,100%{opacity:0}50%{opacity:1}}
+@keyframes vd-four{0%{opacity:0}75%,100%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.verdict-duo :is(.vd-dance,.vd-bow)>g{animation:none}}
+
 </style></head><body><div id="scene"></div><main id="root"></main><dialog id="dialog"></dialog><div role="status" id="msg"></div><script>
 'use strict';
 (()=>{
@@ -100,7 +202,7 @@ function evaluate(board,edges){
   if(!waiting.get(e.b))ready.push(cards.get(e.b))
  }
  while(true){
-  const strengths=new Map(),hard=new Map(),states={},scores=[0,0],locks=[]
+  const strengths=new Map(),hard=new Map(),states={},scores=[0,0],locks=[],activity={}
   for(const p of ready){
    const {id,c}=p,fact=facts.get(id)||0,vote=fact?0:p.mark||0
    let support=0,against=0,back=false,req=fact
@@ -111,7 +213,9 @@ function evaluate(board,edges){
    }
    for(const e of ins.get(id)){
     const fn=ops.get(e.op)[0]
-    add(fn(strengths.get(e.a)),fn(hard.get(e.a)||0))
+    const forward=fn(strengths.get(e.a))||0
+    activity[e.card]={forward,reverse:facts.has(e.b)?ops.get(e.op)[1](2*facts.get(e.b))||0:0}
+    add(forward,fn(hard.get(e.a)||0))
    }
    for(const e of outs.get(id))if(facts.has(e.b)){
     const v=ops.get(e.op)[1](2*facts.get(e.b))
@@ -125,7 +229,7 @@ function evaluate(board,edges){
    strengths.set(id,v)
    let status='未采信',why=''
    if(c===2)why='中立证言隔断逻辑，不计分'
-   else if(fact){status=fact>0?'事实真':'事实假';why=(fact>0?'白标记永久证实':'黑标记永久证伪')+'，可反推'}
+   else if(fact){status=fact>0?'事实真':'事实假';why=(fact>0?'证言已确定为真':'证言已确定为假')+'，不可推翻，能沿逻辑反推。'}
    else{
     const r=[]
     if(vote)r.push(Math.abs(vote)+' 个证人'+(vote>0?'支持':'反对'))
@@ -141,7 +245,7 @@ function evaluate(board,edges){
    if(c!==2&&truth>0)scores[c]+=p.val||0
    if(c!==2&&truth<0)scores[1-c]+=p.alt||0
   }
-  if(!locks.length)return {scores,states,fixed}
+  if(!locks.length)return {scores,states,fixed,activity}
   for(const [id,v] of locks)facts.set(id,v)
  }
 }
@@ -180,7 +284,7 @@ function market(g,reset=false){
 function createGame(level=1){
  if(![1,2,3].includes(level))throw Error('无效难度')
  const g={level,limit:level+1,goal:[0,3,4,6][level],turn:0,active:0,round:1,phase:level===3?'mulligan':'place',winner:null,
- board:[],edges:[],scores:[0,0],states:{},market:[],hands:[[],[]],badges:[level===3,level===3],used:[],played:false,bonus:false,pending:null,log:[],discard:[],idle:0,prior:'0,0',
+ board:[],edges:[],serials:[0,0,0],activity:{},scores:[0,0],states:{},market:[],hands:[[],[]],badges:[level===3,level===3],used:[],played:false,bonus:false,pending:null,log:[],discard:[],idle:0,prior:'0,0',
  deck:shuffle(level===3?seq(20,55):[...seq(34,47),...(level===2?[20,21,22,24,25,26,30,31]:[])]),
  stock:shuffle(level===3?[...seq(3,19),56,57]:[...basic,...(level===2?[...gray,10,11,14,15]:[])])}
  if(level===1)for(const c of [0,1]){const index=g.stock.findIndex(id=>testimony(id).c===c);g.stock.push(g.stock.splice(index,1)[0])}
@@ -190,9 +294,9 @@ function createGame(level=1){
  return g
 }
 const settle=g=>{
- const {scores,states,fixed}=evaluate(g.board,g.edges)
- if(g.scores[0]!==scores[0]||g.scores[1]!==scores[1])log(g,'比分变为　检方 '+scores[0]+' ∶ '+scores[1]+' 辩方')
- g.scores=scores;g.states=states
+ const {scores,states,fixed,activity}=evaluate(g.board,g.edges)
+ if(g.scores[0]!==scores[0]||g.scores[1]!==scores[1])log(g,'比分变为　辩方 '+scores[1]+' ∶ '+scores[0]+' 检方')
+ g.scores=scores;g.states=states;g.activity=activity
  for(const p of g.board)if(fixed[p.id]){p.fact=fixed[p.id];p.mark=0}
 }
 const finish=(g,w)=>{g.phase='over';g.winner=w;g.pending=null;log(g,w<0?'平局，休庭':name(w)+'胜诉')}
@@ -291,15 +395,78 @@ function legal(g,s){
 function view(g,side){
  if(side!==0&&side!==1)throw Error('座位无效')
  const {level,limit,goal,turn,active,round,phase,winner,board,edges,scores,states,market,badges,log,pending,bonus}=g
- return {level,limit,goal,turn,active,round,phase,winner,board,edges,scores,states,market,badges,log,pending,bonus,hand:g.hands[side],otherCount:g.hands[1-side].length,deckCount:g.deck.length,marketCount:g.stock.length,moves:legal(g,side)}
+ return {level,limit,goal,turn,active,round,phase,winner,board,edges,scores,states,activity:g.activity,market,badges,log,pending,bonus,hand:g.hands[side],otherCount:g.hands[1-side].length,deckCount:g.deck.length,marketCount:g.stock.length,moves:legal(g,side)}
 }
-const desc=m=>({link:'连接了逻辑牌',witness:m.dir>0?'传唤证人支持证言':'传唤证人反对证言',swap:'使用逆转交换了证言',cut:'使用看招拆除了逻辑',remove:'使用肃静移除了证言'})[m.type]
+// Public numbers are assigned only once, when a testimony lands. Card IDs stay private to the rules.
+const caption=p=>p.c===2?'隔断':(p.c===1?'蓝证':'红证')+p.serial
+const cardAt=(g,id)=>g.board.find(p=>p.id===id)
+const cardLabel=(g,id)=>{const p=cardAt(g,id);return p?caption(p):'证言'}
+function restoreLabels(g){
+ if(!g.board.some(p=>!p.serial)&&g.activity&&g.serials)return
+ if(!g.serials){
+  const seq=[0,0,0],prior=new Map()
+  // Old game saves may contain the original deck IDs. Recover any deleted cards present in the log.
+  const add=id=>{
+   if(!prior.has(id)){
+    const p=testimony(id)
+    prior.set(id,{...p,serial:++seq[p.c]})
+   }
+  }
+  for(const p of g.board){
+   if(p.serial)seq[p.c]=Math.max(seq[p.c],p.serial)
+  }
+  if(g.board.some(p=>!p.serial)){
+   const events=g.log.slice().reverse().flatMap(s=>[...s.matchAll(/放置了(?:红色|蓝色|中立)证言 #(\d+)/g)].map(m=>+m[1]))
+   const start=events.length?g.board.findIndex(p=>events.includes(p.id)):-1
+   for(const p of g.board.slice(0,start<0?g.board.length:start))add(p.id)
+   for(const id of events)add(id)
+   for(const p of g.board){add(p.id);p.serial??=prior.get(p.id).serial}
+   g.log=g.log.map(line=>line.replace(/(?:红色|蓝色|中立)?(?:证言)? ?#(\d+)/g,(_,id)=>prior.has(+id)?caption(prior.get(+id)):'已移除的证言'))
+  }
+  g.serials=seq
+ }
+ if(!g.activity)g.activity=evaluate(g.board,g.edges).activity
+}
+function relation(g,m){
+ const a=cardAt(g,m.a),b=cardAt(g,m.b),horizontal=a.y===b.y
+ const ordered=horizontal?a.x<b.x:a.y<b.y
+ const [first,second]=horizontal?['左','右']:['上','下']
+ return {a,b,horizontal,ordered,first,second,A:ordered?first:second,B:ordered?second:first}
+}
+function logicWords(g,m){
+ const {A,B,first,second}=relation(g,m)
+ const rules={ab:A+'真则'+B+'真',ba:B+'真则'+A+'真',anb:A+'真则'+B+'假',bna:B+'真则'+A+'假',
+  nab:A+'假则'+B+'真',eq:first+second+'同真同假',neq:first+second+'一真一假'}
+ return rules[m.op||op(m.card)]
+}
+function effectText(g,e){
+ const {A,B}=relation(g,e),v=g.activity[e.card]
+ const phrase=(n,to)=>(n>0?'支持':'反对')+to+'方证言'
+ const out=[]
+ if(v?.reverse)out.push(B+'方事实反推，'+phrase(v.reverse,A))
+ if(v?.forward&&!cardAt(g,e.b).fact)out.push(A+'方'+phrase(v.forward,B))
+ if(!out.length&&v?.forward)out.push(B+'方已是事实，与推导一致')
+ return out.join('。')||'条件尚未满足，暂不生效'
+}
+function moveText(g,m){
+ const label=id=>cardLabel(g,id)
+ switch(m.type){
+ case 'place':return '放置了'+label(m.card)
+ case 'witness':return '传唤'+witnessName(m.card)+(m.dir>0?'支持':'反对')+label(m.id)
+ case 'remove':return '用「肃静」移除了'+label(m.id)
+ case 'link':return '连接'+label(m.a)+'与'+label(m.b)+'（'+logicWords(g,m)+'）'
+ case 'cut':return '拆除了'+label(m.a)+'与'+label(m.b)+'间的逻辑'
+ case 'swap':return '交换了'+label(m.a)+'与'+label(m.b)
+ default:return '打出了手牌'
+ }
+}
+
 function resolve(g,obj=false,wait=false){
  const m=g.pending,s=1-g.turn
  g.pending=null
  if(m.type!=='place'){
   if(obj||m.type!=='link')g.discard.push(m.card)
-  if(!obj){apply(g,m);log(g,name(s)+desc(m)+(m.id?' #'+m.id:' #'+m.a+'、#'+m.b));settle(g)}
+  if(!obj){const entry=moveText(g,m);apply(g,m);log(g,name(s)+entry);settle(g)}
  }
  if(win(g))return
  if(wait){g.phase='extra';return}
@@ -328,9 +495,9 @@ function act(g,side,input){
  }else if(type==='place'){
   g.market.splice(g.market.indexOf(card),1)
   const p={...testimony(card),x:m.x,y:m.y,mark:0,fact:0}
-  g.board.push(p);settle(g)
+  p.serial=++g.serials[p.c];g.board.push(p);settle(g)
   g.bonus=market(g)&&p.c===2
-  log(g,who+'放置了'+['红色','蓝色','中立'][p.c]+'证言 #'+card)
+  log(g,who+'放置了'+caption(p))
   offer(g,m)
  }else if(type==='end'||type==='discard'){
   if(cards){for(const id of cards)drop(g,side,id);log(g,who+'弃掉 '+cards.length+' 张牌')}
@@ -417,8 +584,241 @@ let rows=n===1?[
 '....YYYYY....','...YYSSSYY...','...YDSSSDYS..','OOOOSSSSSYY..','OOOOSYSSSYY..','..OSSSSSSY...','..YSYYYYY....','..Y.AAAAt....','....AAATA....','....AAAAA....','....AAAAA....','.....T.T.....'
 ]:null
 let pal={K:'#151325',E:'#251926',g:'#536762',S:'#ffda9e',W:'#fff9e5',B:'#3767b8',t:'#f16381',T:'#7c3930',H:'#c1c5ae',D:'#7e806d',R:'#a2354b',A:'#524538',Y:'#f6df9a',O:'#de9124'}
-if(!rows){let v=n%8;pal.H=['#391f2a','#97d9ee','#1f1629','#d36333','#402b25','#654127','#8f5533','#e5aa34'][v];pal.B=['#921c39','#383144','#9573ac','#e09ca3','#6c8442','#332142','#5475ab','#f5ca42'][v];rows=['....HHHHH....','...HHHHHHH...','...HHSSSSH...','...HSESSSE...','...HSSSSSS...','...HBBWWB....','...SBWBBW....','....BBBBB....','.....K.K.....'];if(v%2===0)rows[4]='...HSSSSSH...'}
+
 return '<svg viewBox="0 0 13 '+rows.length+'" shape-rendering="crispEdges" aria-hidden="true">'+rows.map((r,y)=>[...r].map((d,x)=>pal[d]?'<path fill="'+pal[d]+'" d="M'+x+' '+y+'h1v1h-1z"/>':'').join('')).join('')+'</svg>'
+}
+
+// The two sheets repeat six portraits. Keep the card order, including duplicates.
+const portraitOrder=[0,1,2,3,4,5,2,3,4,5,6,1,0,7]
+const portraits=[
+ ['宝月巴',{h:'81411e',d:'552612',C:'744821',Y:'ffc353',R:'ce2439'},[
+  '....hhhh.....',
+  '...hhhhhh....',
+  '..hhddddhh...',
+  '..hdSSSSdh...',
+  '..hSSSSSSh...',
+  '..hSKSSKSh...',
+  '..hSeSSeSh...',
+  '..hSSSSSSh...',
+  '..hYCRRRYh...',
+  '..hKCWYCKh...',
+  '..hKKKYKKR...',
+  '..hSSCCCCR...',
+  '....CCCCCR...',
+  '....CCCC.R...',
+  '....W..W.R...',
+  '....K..K.....'
+ ]],
+ ['狩魔冥',{h:'a4dced',d:'78b5d7',P:'8aa632',B:'488779'},[
+  '....hhhhhh...',
+  '...hhhhhhhh..',
+  '...hhShhhhh..',
+  '...hSSShhhh..',
+  '...SSShhSShh.',
+  '...SKSSKShhh.',
+  '...SeSSeShhh.',
+  '...SSSSSShhh.',
+  '....KKBdK....',
+  '...KKWdWKK...',
+  '..SKPKKPPK...',
+  '..b.KKKKKK...',
+  '..b.KKKKKK...',
+  'b.b.KKKKKK...',
+  '.b...W..W....',
+  '.....K..K....'
+ ]],
+ ['绫里真宵',{h:'211825',d:'4c344d',M:'9b72b7',L:'d7bad8',R:'ab5070',Y:'dfbd6a'},[
+  '...hhhh......',
+  '...hhhhMh....',
+  '..hhhhhhhh...',
+  '.hhhhhhhhhh..',
+  '.hhhhhhShhh..',
+  '.hhhShhSShh..',
+  '..SSSSSSShh..',
+  '..SKSSSKShh..',
+  '..SeSSSeShh..',
+  '..SSSSSSShh..',
+  '..hLWMMWLhh..',
+  '..hSWMYWShh..',
+  '...RRRLLMh...',
+  '...RLLLMM....',
+  '...RLLLM.....',
+  '...K..K......'
+ ]],
+ ['绫里春美',{h:'ce5329',d:'a13222',M:'d897a4',L:'f2bdc6',Y:'ecc66e'},[
+  '....hh..hh...',
+  '...h..MM..h..',
+  '....hhhhhh...',
+  '...hhhhhhhh..',
+  '..hhhhShhhhh.',
+  '..hhSSSShhhh.',
+  '..hSSSSSShh..',
+  '..hSKSSKShh..',
+  '..hSeSSeShh..',
+  '...SSSSSS....',
+  '...LLWMML....',
+  '...SLWYWLS...',
+  '....MMMMML...',
+  '....LLLLLL...',
+  '....W..W.....',
+  '....d..d.....'
+ ]],
+ ['糸锯圭介',{h:'25212a',d:'15233c',C:'58612b',T:'7e2331',Y:'e9ad7e'},[
+  '.......hh.h..',
+  '....hhhhhhh..',
+  '...hhhhhhhhh.',
+  '...hSSSSShh..',
+  '...hSSSSSSSS.',
+  '...SSKSSSKSS.',
+  '...SSeSSSeSS.',
+  '...SSSSSSSS..',
+  '...YSSSSSSY..',
+  '...CCCWCTCC..',
+  '...CCCWCTCC..',
+  '...CCCWCTCC..',
+  '...SSCWCTCS..',
+  '....CCdddCC..',
+  '....CCd.dCC..',
+  '.....KK..KK..'
+ ]],
+ ['绫里千寻',{h:'5b391d',d:'3e2417',C:'252438',Y:'d6a341',L:'b6c6d6'},[
+  '.....hhhh....',
+  '....hhhhhh...',
+  '...hhhhhhhh..',
+  '..hhhhhhShh..',
+  '..hhhhSSShh..',
+  '..hhhSSSSSh..',
+  '..hSSKSSKSh..',
+  '..hSSeSSeSh..',
+  '..hSSSSSSSh..',
+  '..hhCYWYCSh..',
+  '..hCCLLLCCh..',
+  '..hCCLLLCCh..',
+  '..hSCCCCCSh..',
+  '..h.CCCCC.h..',
+  '.....L..L....',
+  '.....K..K....'
+ ]],
+ ['宝月茜',{h:'704021',d:'4c2a1c',P:'ea6eab',L:'ffb5d9',B:'436196',C:'d4e4ed',Y:'df812f'},[
+  '....hh.......',
+  '...hhhhhhh...',
+  '..hhPLP.PLP..',
+  '..hdPPPdPPP..',
+  '..hhhhhhhhh..',
+  '..hhSSShhSh..',
+  '..hSSSSSSSh..',
+  '..hSKSSSKSh..',
+  '..hSeSSSeSh..',
+  '..hSSSSSSSh..',
+  '..hWCBBBCWh..',
+  '..hWWPLPWW...',
+  '..hSWBBBWY...',
+  '..hCWBBBWY...',
+  '....CBBBC....',
+  '.....S.S.....',
+  '.....d.d.....'
+ ]],
+ ['希月心音',{h:'ca7923',d:'9e551b',B:'517b9e',Y:'e4bb1a',T:'388997',C:'9ac7da'},[
+  '........hh...',
+  '.......hhhh..',
+  '.....hhBBhh..',
+  '....hhhB.hhh.',
+  '...hhhhhB.hh.',
+  '..hhhhhSh.hhh',
+  '.hhhhhSShhhhh',
+  '...hSSSSSh.hh',
+  '...SKSSKSh.hh',
+  '...SeSSeSh.hh',
+  '...SSSSSS.hhh',
+  '...YYWTYYSS.h',
+  '..SYYWCY..h.h',
+  '...YYYYY..h..',
+  '...WWWWW.....',
+  '....S.S......',
+  '....K.K......'
+ ]]
+]
+const portraitOf=id=>portraits[portraitOrder[id-34]]
+const witnessName=id=>portraitOf(id)?.[0]||'证人'
+const witnessSprites=portraits.map(([,colors,rows])=>{
+ const palette={K:'211c24',S:'f7d4a4',W:'fffdf4',e:'655a4b',b:'87461e',...colors}
+ const paths={}
+ rows.forEach((line,y)=>{
+  for(const m of line.matchAll(/([a-zA-Z])\1*/g)){
+   const k=m[1],w=m[0].length
+   paths[k]=(paths[k]||'')+'M'+m.index+' '+y+'h'+w+'v1h-'+w+'z'
+  }
+ })
+ return '<svg viewBox="0 0 13 '+rows.length+'" shape-rendering="crispEdges" aria-hidden="true">'+Object.entries(paths).map(([k,v])=>'<path fill="#'+palette[k]+'" d="'+v+'"/>').join('')+'</svg>'
+})
+const witnessPixel=id=>witnessSprites[portraitOrder[id-34]]||''
+
+function verdictArt(winner){
+  // The two seats have their own costumes. Draw each pose facing inward.
+  const seat=(side,x)=>{
+    const blue=side===1,win=winner===side,draw=winner===-1
+    const ink={K:'#211d26',S:'#f6c991',s:'#d9986b',E:'#352632',g:'#5d6664',
+      H:'#b4b4a3',D:'#747369',W:'#fff9e8',A:'#5d483d',T:'#b72e43',t:'#f47785',
+      B:blue?'#426faa':'#a63e53',b:blue?'#2e4e82':'#762c41',G:'#ce882c',Y:'#ffe497',L:'#7287a0'}
+    const hair=blue?['KKKKKKKKKKK.','..KKKKKKKKKK','.KKKKSSSSKKS','..KKKSSSSSSS','...KSKSESSSE','..KKSSSgSSSg','....KSSSSSSS']:
+      ['...HHHHH...','..HHHDDHHHH','.HHHHDDHDDH','.HHHSSSSSSH','.HSHESSSESH','..SHgSSSgS.','...SSSSSSS.']
+    const coat=blue?['BBWTB','BBWtB','WBBBB','bBBBB']:['BWWWB','BBWWA','BBAAB','bBBBB']
+    function frame(i){
+      const pixels=new Map()
+      function stamp(x,y,rows){
+        rows.forEach((row,j)=>[...row].forEach((c,i)=>{
+          if(c!=='.')pixels.set([x+i,y+j].join(' '),c)
+        }))
+      }
+      const lift=win?[1,0,1,3][i]:0,dx=win?[-1,0,1,0][i]:0,y=14-lift
+      // Arms, feet and lapels change independently instead of rotating the sprite.
+      if(win){
+        const arms=[
+          ['SS..............','.WB.............','.bbbbb...BBWS..'],
+          ['...............','...............','...bB.....BB...','...W.......W...','...S.......S...'],
+          ['.............SS','............BW.','..SWbb...BBBB..'],
+          ['SS............SS','.W............W.','.bbbbb....BBBBB.','.....b....B....']
+        ][i]
+        stamp(dx-(i===1||i===2?7:8),y-2,arms)
+        const feet=[
+          ['....b.BBBK.','....b...KK.','...KK......'],
+          ['....b.B....','...KK.KK...'],
+          ['.Kbbb.B....','.KK...B....','......KK...'],
+          ['...b...B...','..KK...KK..']
+        ][i]
+        stamp(dx-5,y+4,feet)
+      }else stamp(-5,y,['..b.....B..','..B.....B..','..W.....W..','..S.....S..','....b.B....','...KK.KK...'])
+      stamp(dx-2,y,coat)
+      const face=hair.slice(),bow=draw||win?0:i
+      if(win&&i!==1){
+        face[4]=blue?'...KSKSESSES':'.HSHESSESSH'
+        face[5]=blue?'..KKSSESEESE':'..SESEESES.'
+        face[6]=blue?'....KSSSSTSS':'...SSTSSSS.'
+      }else if(bow){
+        face[4]=blue?'...KSKSSSSSS':'.HSHSSSSSSH'
+        face[5]=blue?'..KKSSEESSEE':'..SHEESSEE.'
+        face[6]=blue?'....Ksssssss':'...sssssss.'
+        if(bow>1){
+          face.unshift(face[0])
+          face[2]=blue?'..KKKKKKKKKK':'.HHHHDDHDDH'
+          face[3]=blue?'.KKKKKKKKKKS':'.HHHDDHHHHH'
+          if(bow===3)face[4]=blue?'..KKKKKKKSSS':'.HHHHSSHHDH'
+        }
+      }
+      stamp(dx+(blue?-8:-6)+(bow>1?1:0),y-face.length+bow,face)
+      if(win){
+        const spark=(sx,sy,big)=>stamp(sx,sy,big?['.G.','GYG','.G.']:['G'])
+        spark(-12,6+[1,0,-1,-2][i],i%2===0)
+        spark(7,3+[0,1,2,-1][i],i%2===1)
+        stamp(-8+i,2+i%2,['Y'])
+      }else if(bow>1)stamp(-11,7+bow,['L.L','L.L','..L'])
+      const paths={}
+      for(const [xy,k] of pixels)paths[k]=(paths[k]||'')+'M'+xy+'h1v1h-1z'
+      return '<g>'+Object.entries(paths).map(([c,d])=>'<path fill="'+ink[c]+'" d="'+d+'"/>').join('')+'</g>'
+    }
+    return '<g transform="translate('+x+' 0) scale('+(blue?1:-1)+' 1)"><path fill="#522d22" opacity=".3" d="M-6 20h12v1H-6z"/><g class="'+(draw?'':win?'vd-dance':'vd-bow')+'">'+(draw?frame(0):[0,1,2,3].map(frame).join(''))+'</g></g>'
+  }
+  return '<svg class="verdict-duo" viewBox="0 0 64 23" shape-rendering="crispEdges" aria-hidden="true"><path fill="#bd8853" d="M2 20h60v1H2z"/><path fill="#875538" d="M4 21h56v1H4z"/><path fill="#583a2c" d="M5 22h54v1H5z"/><path fill="#f2c888" d="M3 20h5v1H3zM25 20h14v1H25zM56 20h5v1h-5z"/>'+seat(1,17)+seat(0,47)+'</svg>'
 }
 
 const get=id=>document.getElementById(id),root=get('root'),dlg=get('dialog')
@@ -488,7 +888,7 @@ function joinSeat(r,key,n){
 }
 function receive(v){
  if(v.version<=seen)return
- seen=v.version;match=v.players;side=v.side;table=v.game;level=table.level;rematch=v.rematch;busy=false
+ seen=v.version;match=v.players;side=v.side;table=v.game;restoreLabels(table);level=table.level;rematch=v.rematch;busy=false
  if(dlg.open&&dlg.dataset.keep!=='1')dlg.close()
  resetChoice();render()
 }
@@ -598,7 +998,7 @@ async function online(host,restore=null){
  let s=Math.random()<.5?0:1
  local=restore||{level,host:s,names:s?['',nick]:[nick,''],votes:[0,0],key:'',version:0}
  persist()
- if(local.game){status('等待朋友重新入庭');sync()}else waiting()
+ if(local.game){restoreLabels(local.game);status('等待朋友重新入庭');sync()}else waiting()
  }else if(!net.conn||!net.conn.open)connectGuest(instance)
  })
  if(host)p.on('connection',c=>{if(instance===net)listen(c,instance)})
@@ -633,11 +1033,11 @@ function shell(body){
 }
 const inputName=()=>'<label>昵称<input id="nickname" placeholder="请输入你的昵称" autocomplete="nickname" maxlength="16" value="'+safe(nick)+'"></label>'
 const stamp='<span class="seal">入庭</span>'
-const titleBlock=(a,t)=>'<div class="eyebrow">COURT SUMMONS</div><h2>'+a+'</h2><p class="byline">'+t+'</p>'
+const titleBlock=(a,t)=>'<div class="eyebrow">COURT SUMMONS</div><h2>'+a+'</h2>'+(t?'<p class="byline">'+t+'</p>':'')
 const levels=['','初次开庭 · 证人','逻辑交锋 · 证人＋逻辑','完整庭审 · 全部牌型']
 function lobby(){
  const last=storeGet('last'),make=tab==='create'
- shell(titleBlock('入庭邀请','两席相对，凭证言与逻辑赢得庭审。')+stamp+
+ shell(titleBlock('入庭邀请')+stamp+
  '<div class="rows"><div class="tabs">'+button('createTab','创建法庭',make?'on':'')+button('joinTab','凭码入庭',make?'':'on')+'</div>'+inputName()+
  (make?'<label>模式<select id="level">'+[1,2,3].map(i=>'<option value="'+i+'" '+(i===level?'selected':'')+'>'+levels[i]+'</option>').join('')+'</select></label>':
  '<label>庭号<input id="code" maxlength="14" autocomplete="off" autocapitalize="characters" value="'+safe(code)+'" placeholder="10 位房间码"></label>')+
@@ -656,10 +1056,10 @@ function invite(){
 }
 function guide(){
  const rules=[
- ['开庭与得分','检方是红色，辩方是蓝色，检方先行。联机随机分配，练习时你先走。<b>证言给牌面标明的一方计分</b>，与谁放下它无关。若红色证言写着真＋1、假＋0，被采信就给检方 1 分，失信则回到 0 分。双色证言为真给主色 2 分，为假给另一方 1 分。每次操作都重算，达到目标立即胜诉。'],
- ['一回合怎么走','先从公开的 3 张证言中挑 1 张。第一张放在开庭牌下，之后沿上下左右接到已有证言旁。带前置条件的牌要接到指定颜色之后。灰牌不计分，隔断逻辑，不能使用证人，放下后可再放 1 张。然后打任意张手牌，或一张也不出并选择弃掉任意张。结束时补满。'],
- ['证人和永久事实','选证人、点证言，再选支持或反对。双方都可支持或反对任意颜色。支持与反对互相抵消，平手未采信。每回合每条证言最多接受一张证人。两次同向且没有相反逻辑时锁定为事实真（白）或事实假（黑），此后不能推翻。'],
- ['逻辑如何生效','相邻两条证言可以连一张逻辑牌。距离开庭较近为 A，较远为 B。选牌后点两条发光证言，确认框会标明 A、B。禁止闭环、重复连接和与事实冲突。A→B 在 A 为真时支持 B，A 为假时无法据此判断 B。若 B 已经是事实假，可反推 A 为假。<br><br>一枚证人标记与一份同向逻辑，或强逻辑直接推定，都会让证言成为逻辑真或逻辑假。此时只能顺势补证人，不能逆向打证人，也不能用它反推。拆掉逻辑后会重新计算。'],
+ ['开庭与得分','左边是蓝色辩方，右边是红色检方。检方先行。联机随机分配，练习时你先走。<b>证言给牌面标明的一方计分</b>，与谁放下它无关。若红色证言写着真＋1、假＋0，被采信就给检方 1 分，失信则回到 0 分。双色证言为真给主色 2 分，为假给另一方 1 分。每次操作都重算，达到目标立即胜诉。'],
+ ['一回合怎么走','先从公开的 3 张证言中挑 1 张。第一张放在开庭牌下，之后沿上下左右接到已有证言旁。带前置条件的牌要接到指定颜色之后。灰牌不计分，隔断逻辑，不能使用证人，放下后只留下虚线框，可再放 1 张。红证、蓝证各按放置顺序编号，换位不改号。然后打任意张手牌，或一张也不出并选择弃掉任意张。结束时补满。'],
+ ['证人和永久事实','选证人、点证言，再选支持或反对。双方都可支持或反对任意颜色。支持与反对互相抵消，平手未采信。每回合每条证言最多接受一张证人。两次同向且没有相反逻辑时锁定为事实真（红、蓝实色底）或事实假（灰底），此后不能推翻。'],
+ ['逻辑如何生效','相邻两条证言可以连一张逻辑牌。距离开庭较近为 A，较远为 B。选牌后点两条发光证言，对照上下或左右方位确认。出现发光连线，表示这条逻辑正在传递支持或反对。点连线可以查看推导方向。禁止闭环、重复连接和与事实冲突。A→B 在 A 为真时支持 B，A 为假时无法据此判断 B。若 B 已经是事实假，可反推 A 为假。<br><br>一枚证人标记与一份同向逻辑，或强逻辑直接推定，都会让证言成为逻辑真或逻辑假。此时只能顺势补证人，不能逆向打证人，也不能用它反推。拆掉逻辑后会重新计算。'],
  ['五种辩术与徽章','<b>异议</b> 取消对手刚出的手牌。<b>等等</b> 在对手放证言或出手牌后插入一次出牌。<b>看招</b> 拆掉一条逻辑。<b>逆转</b> 交换相邻证言，标记随牌，逻辑留在原位。<b>肃静</b> 移除没有证人标记的末端证言。完整局起手可换一次牌，每人有一次出示徽章刷新公开证言的机会。'],
  ['网页版的补充约定','第一、二庭分别采用 3 分和 4 分的精简牌组。完整庭按 6 分结算。逻辑推导中暂时采信或失信按 1 份，事实或逻辑锁定按 2 份传递，支持与反对抵消。前置颜色按最近路径判定。起手换牌和徽章按演示补充。手牌堆空后重洗弃牌，无可放证言时跳过放牌。证言停摆且连续 4 回合分数未变，或打满 80 回合，按现有高分裁定，同分平局。'],
  ['联机与隐私','朋友通过房间码或邀请链接入座。房间码只发给对战的朋友。联机使用 PeerJS 建立直连，房主的浏览器负责裁定并保存牌局，因此只建议和信任的朋友玩。房主应保持页面开启。断线时可在原浏览器选择重返上庭。不同网络可能限制直连。']]
@@ -672,18 +1072,22 @@ const titles={place:'证言',witness:'证人',object:'异议！',cut:'看招！'
 const effect={witness:'支持或反对一条证言',object:'取消对手刚打出的手牌',cut:'移除一张逻辑牌',swap:'交换两张相邻证言',wait:'在对方回合插入一次出牌',remove:'移除无证人的末端证言'}
 const short={witness:'支持 / 反对',object:'取消手牌',cut:'拆除逻辑',swap:'相邻换位',wait:'立即出牌',remove:'移除末端'}
 const cname=i=>['red','blue','gray'][i]
-const no=id=>'#'+String(id).padStart(2,'0')
+const no=id=>cardLabel(table,id)
 function face(id,base=''){
  let p=testimony(id),k=kind(id)
- if(k==='place')return '<span class="face '+cname(p.c)+(p.alt?' dual':'')+' '+base+'"><small>'+no(id)+' · '+colorName[p.c]+'证</small>'+(p.c===2?'<b>隔断</b><small>可再放 1 张</small>':'<b>真 +'+p.val+'</b><span class="'+(p.alt?cname(1-p.c):'gray')+'">假 +'+p.alt+'</span><small>'+(p.req===null?'不限前置':'前置须'+colorName[p.req]+'色')+'</small>')+'</span>'
- return '<span class="face '+k+' '+base+'"><small>'+(k==='link'?'逻辑':k==='witness'?'证人':'辩术')+'</small>'+(k==='witness'?pixel(id):'<b>'+(k==='link'?signs[op(id)]:titles[k])+'</b>')+'<small>'+(k==='link'?explain[op(id)]:short[k])+'</small></span>'
+ if(k==='place')return '<span class="face '+cname(p.c)+(p.alt?' dual':'')+' '+base+'"><small>'+colorName[p.c]+'证</small>'+(p.c===2?'<b>隔断</b><small>可再放 1 张</small>':'<b>真 +'+p.val+'</b><span class="'+(p.alt?cname(1-p.c):'gray')+'">假 +'+p.alt+'</span><small>'+(p.req===null?'不限前置':'前置须'+colorName[p.req]+'色')+'</small>')+'</span>'
+ return '<span class="face '+k+' '+base+'"><small>'+(k==='link'?'逻辑':k==='witness'?witnessName(id):'辩术')+'</small>'+(k==='witness'?witnessPixel(id):'<b>'+(k==='link'?signs[op(id)]:titles[k])+'</b>')+'<small>'+(k==='link'?explain[op(id)]:short[k])+'</small></span>'
 }
 function tile(p){
  const st=table.states[p.id],s=st.truth>0?p.c:1-p.c,points=st.truth>0?p.val:p.alt
  const valid=choices().some(m=>m.id===p.id||((m.a===p.id||m.b===p.id)&&(first===null||first===m.a||first===m.b)))
- const mark=p.fact?(p.fact>0?'○ 白':'● 黑'):p.mark?(p.mark>0?'＋':'−')+Math.abs(p.mark):'—'
- return button('tile:'+p.id,'<span class="tag">'+no(p.id)+'　'+mark+'</span><b>'+(p.c===2?'隔断':st.status)+'</b><span class="worth '+(points&&st.truth?cname(s):'')+'">'+(points&&st.truth?name(s)+' +'+points:'不计分')+'</span>','tile '+cname(p.c)+(first===p.id?' chosen':valid?' legal':''))
+ const state=first===p.id?' chosen':valid?' legal':''
+ if(p.c===2)return '<button type="button" aria-label="隔断" data-do="tile:'+p.id+'" class="tile separator'+state+'"></button>'
+ const mark=p.mark&&!p.fact?'<span class="votes" aria-label="证人'+(p.mark>0?'支持':'反对')+Math.abs(p.mark)+'">'+(p.mark>0?'＋':'−')+Math.abs(p.mark)+'</span>':''
+ const fact=p.fact>0?' fact-true':p.fact<0?' fact-false':''
+ return button('tile:'+p.id,'<span class="tag">'+caption(p)+'</span>'+mark+'<b>'+st.status+'</b><span class="worth '+(points&&st.truth?cname(s):'')+'">'+(points&&st.truth?name(s)+' +'+points:'不计分')+'</span>','tile statement '+cname(p.c)+fact+state)
 }
+
 const choices=()=>table.moves.filter(m=>m.card===pick)
 function evidence(){
  const moves=choices().filter(m=>m.type==='place'),all=[{x:0,y:0},...table.board,...moves]
@@ -691,9 +1095,13 @@ function evidence(){
  const anchor=p=>'left:'+((p.x-x0+.5)*100/cols)+'%;top:'+((p.y-y0+.5)*100/rows)+'%'
  const pt=(p,el)=>'<div class="point" style="'+anchor(p)+'">'+el+'</div>'
  const connect=table.edges.map(e=>{
- let a=table.board.find(p=>p.id===e.a),b=table.board.find(p=>p.id===e.b)
- return '<div class="joint" style="'+anchor({x:(a.x+b.x)/2,y:(a.y+b.y)/2})+'">'+button('edge:'+e.card,signs[e.op],'wire '+(a.y===b.y?'vertical':''))+'</div>'
+  const {a,b,horizontal}=relation(table,e),v=table.activity[e.card]
+  const active=v&&(v.forward||v.reverse),hint=logicWords(table,e)+' · '+effectText(table,e)
+  const cut=choices().some(m=>m.type==='cut'&&m.a===e.a&&m.b===e.b)
+  const look='joint '+(horizontal?'across':'down')+(active?' glowing':'')+(cut?' cuttable':'')
+  return '<div class="'+look+'" style="'+anchor({x:(a.x+b.x)/2,y:(a.y+b.y)/2})+'"><button type="button" title="'+hint+'" aria-label="'+hint+'" data-do="edge:'+e.card+'" class="wire">'+signs[e.op]+'</button></div>'
  }).join('')
+
  const judge=pt({x:0,y:0},'<div class="tile judge">'+pixel(2)+'<b>开庭</b></div>')
  const loc=moves.map(m=>pt(m,button('loc:'+m.x+':'+m.y,'＋<small>放在这里</small>','spot'))).join('')
  return '<div class="stage" id="stage"><div id="mat" style="--cols:'+cols+';--rows:'+rows+'">'+judge+table.board.map(p=>pt(p,tile(p))).join('')+loc+connect+'</div></div>'
@@ -708,15 +1116,15 @@ function tips(){
  if(trash)return '点选要弃掉的牌，然后结束回合。弃牌后会补满。'
  if(g.phase==='response'){
  const m=g.pending
- return '<b>轮到你回应</b>　对方打出'+(m.type==='place'?no(m.card)+' 证言':(m.type==='link'?signs[op(m.card)]:titles[m.type])+(m.dir?(m.dir>0?'支持':'反对')+no(m.id):m.a?' '+no(m.a)+' 与 '+no(m.b):m.id?' '+no(m.id):''))+'，你可出牌或放行。'
+ return '<b>轮到你回应</b>　对方'+moveText(g,m)+'，你可出牌或放行。'
  }
  if(pick!==null){
  const k=kind(pick)
  if(k==='place')return '点发光的「＋」放置证言。'+(testimony(pick).c===2?'灰色证言隔断逻辑，可追加一张。':'放下后需要证人或逻辑，才可能得分。')
  if(k==='witness')return '点发光的证言，再选择支持或反对。'+(g.level===1?'支持'+colorName[side]+'色证言，能帮你得分。':'')
  if(k==='remove')return '点一张没有标记的末端证言。'
- if(k==='cut')return '点要移除的绿色连线，或依次点两端。'
- return (first===null?'依次点选两张相邻的证言。':'已选 '+no(first)+'，再点另一张发光的证言。')+(k==='link'?'靠近法官的是 A。':'两张牌将交换位置。')
+ if(k==='cut')return '点要移除的逻辑框，或依次点两端。'
+ return (first===null?'依次点选两张相邻的证言。':'再点相邻的另一张发光证言。')+(k==='link'?'靠近法官的是 A，确认时会显示方位。':'两张牌将交换位置。')
  }
  if(g.phase==='place'&&g.level===1&&!g.market.some(id=>testimony(id).c===side))return '没有你的颜色？先放一张对方的证言，再让证人反对它，或去支持场上己方证言。'
  if(g.phase==='place')return g.bonus?'灰色证言生效。再放一张，或跳过。':'先从公开证言中选 1 张。'+(g.level===1?'你是'+name(side)+'，留意'+colorName[side]+'色牌的「真＋1」。':'前置条件会自动检查。')
@@ -752,7 +1160,7 @@ function render(){
  activeMenu=[]
  const phases={mulligan:'起手换牌',place:'放置证言',play:'自由出牌',response:'回应',extra:'额外出牌',over:'休庭'}
  root.innerHTML='<div class="game"><div class="bar">'+button('exit','离庭','text')+'<span class="token">'+(solo?'练习庭':'庭号 '+code)+'</span><span id="connection">'+safe(label)+'</span><span class="space"></span>'+button('record','记录','text')+button('guide','规则','text')+'</div>'+
- '<div class="scores">'+player(0)+'<div class="vs"><small>'+levelName[level]+'</small><b>先得 '+g.goal+' 分</b></div>'+player(1)+'</div>'+
+ '<div class="scores">'+player(1)+'<div class="vs"><small>'+levelName[level]+'</small><b>先得 '+g.goal+' 分</b></div>'+player(0)+'</div>'+
  '<div class="playfield"><div class="desk"><div class="deskhead"><b>第 '+g.round+' 回合 · '+phases[g.phase]+'</b><div>'+button('smaller','−')+button('fit','居中')+button('larger','＋')+'</div></div>'+evidence()+'</div>'+
  '<section class="supply"><div class="heading">公开证言 <small>余 '+g.marketCount+'</small></div><div class="cards">'+(cardStrip(g.market)||'<small>证言已用尽</small>')+'</div><div class="logs"><div class="heading">庭审记录</div>'+g.log.slice(0,4).map(x=>'<p>'+safe(x)+'</p>').join('')+'</div></section></div>'+
  '<div class="hint" aria-live="polite"><div class="faceJudge">'+pixel(2)+'</div><div><strong>'+(g.phase==='over'?'法官宣判':g.turn===side?'你的行动':'对方行动')+'</strong>　'+tips()+'</div></div>'+
@@ -777,7 +1185,7 @@ function result(){
  const proposal=rematch[1-side]
  const choose=l=>button('vote:'+l,(solo?'':'')+(l===level?'再来一局':'进入'+levelName[l]),l===next?'primary':'hollow')
  show(g.winner<0?'本庭平局':g.winner===side?'你胜诉了！':'对方胜诉',
- '<p>检方 '+g.scores[0]+' 分　·　辩方 '+g.scores[1]+' 分</p><p>'+safe(g.log.slice(0,2).join('　'))+'</p>'+
+ verdictArt(g.winner)+'<p class="verdict-scores">辩方 '+g.scores[1]+' 分　·　检方 '+g.scores[0]+' 分</p><p>'+safe(g.log.slice(0,2).join('　'))+'</p>'+
  (level<3?'<div class="note">'+(level===1?'下一庭加入逻辑牌，把证言连在一起，看清一条证言怎样影响另一条。':'下一庭加入五种辩术、双色证言、换牌与徽章，先得 6 分胜诉。')+'</div>':'')+
  (proposal?'<p>对方提议「'+levelName[proposal]+'」，选择相同模式即可开庭。</p>':'')+
  (rematch[side]?'<p>已提议「'+levelName[rematch[side]]+'」，等待对方。</p>':'')+
@@ -792,18 +1200,18 @@ function onCard(id){
  if(!moves.length){
  const t=testimony(id)
  const text=k==='place'?(t.c===2?'隔断逻辑，放下后可以再放一张证言。':(t.req===null?'无前置限制。':'前置须为'+colorName[t.req]+'色。')+'为真时'+name(t.c)+'得 '+t.val+' 分。'+(t.alt?'为假时'+name(1-t.c)+'得 1 分。':'')):k==='link'?explain[op(id)]+'。请选择相邻且还未连通的证言。':effect[k]
- show(titles[k],'<div class="line">'+face(id)+'</div><p>'+text+'</p><small>当前阶段或场上的证言不符合这张牌的使用条件。</small>');return
+ show(k==='witness'?'证人 · '+witnessName(id):titles[k],'<div class="line">'+face(id)+'</div><p>'+text+'</p><small>当前阶段或场上的证言不符合这张牌的使用条件。</small>');return
  }
  if(k==='object'||k==='wait')return confirmMove(moves[0])
  pick=pick===id?null:id;first=null;render()
 }
 function inspect(id){
  let g=table,p=g.board.find(v=>v.id===id),st=g.states[id]
- const edges=g.edges.filter(e=>[e.a,e.b].includes(id)).map(e=>'<p>'+no(e.a)+' 为 A，'+no(e.b)+' 为 B　·　'+explain[e.op]+'</p>').join('')
+ const edges=g.edges.filter(e=>[e.a,e.b].includes(id)).map(e=>'<p>'+logicWords(g,e)+' · '+effectText(g,e)+'</p>').join('')
  let details='<div class="line">'+face(id)+'</div><p>'+st.why+'</p>'+edges
  let ms=choices().filter(m=>m.id===id)
  if(ms.length){
- show(no(id)+' · '+st.status,details+'<div class="line">'+ms.map(m=>dataBtn(m,m.type==='remove'?'确认移除':m.dir===1?'支持':'反对',m.dir===-1?'hollow':'primary')).join('')+'</div>');return
+ show(p.c===2?'隔断':no(id)+' · '+st.status,details+'<div class="line">'+ms.map(m=>dataBtn(m,m.type==='remove'?'确认移除':m.dir===1?'支持':'反对',m.dir===-1?'hollow':'primary')).join('')+'</div>');return
  }
  let possible=choices().filter(m=>m.a===id||m.b===id)
  if(possible.length){
@@ -812,12 +1220,23 @@ function inspect(id){
  if(m)return confirmMove(m)
  first=id;render();return
  }
- show(no(id)+' · '+st.status,details+(pick!==null?'<p>请选择发光的证言作为这张牌的目标。</p>':'')+'<div class="line">'+button('close','返回庭审','primary')+'</div>')
+ show(p.c===2?'隔断':no(id)+' · '+st.status,details+(pick!==null?'<p>请选择发光的证言作为这张牌的目标。</p>':'')+'<div class="line">'+button('close','返回庭审','primary')+'</div>')
 }
 function confirmMove(m){
- let t={object:'取消对方打出的这张手牌。',wait:'在对方的牌结算后立即获得一次出牌机会。',cut:'移除 '+no(m.a)+' 和 '+no(m.b)+' 之间的逻辑。',swap:'交换 '+no(m.a)+' 与 '+no(m.b)+' 的位置。',badge:'本局限一次，刷新三张公开证言。',link:'A 是 '+no(m.a)+'，B 是 '+no(m.b)+'。'+explain[op(m.card)]+'。'}[m.type]
- show(titles[m.type]||'出示徽章','<p>'+t+'</p><div class="line">'+button('close','取消','hollow')+dataBtn(m,'确认使用','primary')+'</div>')
+ if(m.type==='link'){
+  show(logicWords(table,m),pairPreview(table,m)+'<div class="line">'+button('close','取消','hollow')+dataBtn(m,'放置逻辑','primary')+'</div>')
+  return
+ }
+ const t={object:'取消对方打出的这张手牌。',wait:'在对方的牌结算后立即获得一次出牌机会。',badge:'本局限一次，刷新三张公开证言。'}
+ const body=m.type==='cut'?'移除「'+logicWords(table,table.edges.find(e=>e.a===m.a&&e.b===m.b))+'」这条逻辑。':m.type==='swap'?'交换'+no(m.a)+'与'+no(m.b)+'的位置。':t[m.type]
+ show(titles[m.type]||'出示徽章','<p>'+body+'</p><div class="line">'+button('close','取消','hollow')+dataBtn(m,'确认使用','primary')+'</div>')
 }
+function pairPreview(g,m){
+ const {a,b,ordered,horizontal}=relation(g,m)
+ const card=p=>'<span class="sample '+cname(p.c)+(p.fact>0?' fact-true':p.fact<0?' fact-false':'')+'">'+colorName[p.c]+'证<small>'+g.states[p.id].status+'</small></span>'
+ return '<div class="pair '+(horizontal?'row':'column')+'">'+card(ordered?a:b)+'<i></i>'+card(ordered?b:a)+'</div>'
+}
+
 function dispatch(action){
  const [a,u,v]=action.split(':'),i=Number(u)
  if(a==='close')return dlg.close()
@@ -842,7 +1261,7 @@ function dispatch(action){
  if(a==='edge'){
  const e=table.edges.find(e=>e.card===i),m=choices().find(x=>x.type==='cut'&&x.a===e.a&&x.b===e.b)
  if(m)return confirmMove(m)
- return show(signs[e.op],'<p>A 是 '+no(e.a)+'，B 是 '+no(e.b)+'。'+explain[e.op]+'。</p>')
+ return show(logicWords(table,e),pairPreview(table,e)+'<p class="logic-note">'+effectText(table,e)+'</p><div class="line">'+button('close','返回庭审','primary')+'</div>')
  }
  if(a==='discard'){resetChoice();trash=true;render();return}
  if(a==='clear'){resetChoice();render();return}
@@ -863,6 +1282,30 @@ document.addEventListener('change',e=>{if(e.target.id==='level'){level=+e.target
 document.addEventListener('input',e=>{if(e.target.id==='nickname')nick=clean(e.target.value)})
 document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.tagName==='INPUT')root.querySelector('.primary')?.click();if(e.key==='Escape'&&!dlg.open&&table){resetChoice();render()}})
 window.addEventListener('resize',fit)
+// Low-contrast woodcut texture. The same small pattern tiles across the boards and rails.
+function woodGrain(){
+ let seed=763,s=''
+ const rnd=n=>((seed=Math.imul(1664525,seed)+1013904223>>>0)/4294967296)*n
+ for(let i=0;i<4;i++){
+  const y=52*i
+  s+='<path d="M0 '+y+'h380" stroke="#261608" stroke-opacity=".16"/><path d="M0 '+(y+1)+'h380" stroke="#fff0cb" stroke-opacity=".07"/>'
+  const knot=60+Math.floor(rnd(260)),center=17+rnd(18)
+  for(let j=1;j<39;j++){
+   const v=2+j*1.2,dy=v-center,length=4+rnd(136),x=Math.floor(rnd(380-length))
+   let path=''
+   for(let t=x;t<x+length;t+=3){
+    const ripple=Math.sin((t+i*52)/32)*.72+Math.sin((t+i*76)/55)*.7
+    const warp=Math.sign(dy)*5.7*Math.exp(-((t-knot)**2/1200+Math.abs(dy)/6))
+    path+=(t===x?'M':'L')+t+' '+Math.round(y+v+ripple+warp)
+   }
+   s+='<path d="'+path+'" stroke="'+(j%3?'#301808':'#ffe9bf')+'" stroke-opacity="'+(.025+rnd(.06)).toFixed(3)+'"/>'
+  }
+ }
+ const svg='<svg xmlns="http://www.w3.org/2000/svg" width="380" height="208" fill="none" shape-rendering="crispEdges">'+s+'</svg>'
+ document.documentElement.style.setProperty('--grain','url("data:image/svg+xml,'+encodeURIComponent(svg)+'")')
+}
+
+woodGrain()
 get('scene').innerHTML=roomArt()
 const hash=tidyCode(location.hash.slice(1))
 if(validCode(hash))enterCode(hash);else lobby()
