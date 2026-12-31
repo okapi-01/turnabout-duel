@@ -31,7 +31,7 @@
 .joint.across .wire,.joint.across .wire:hover{transform:translate(-50%,-50%) rotate(90deg)}
 
 .red{--tone:#994546;--pale:#f4d9d1}.blue{--tone:#365f85;--pale:#d9e5ed}.gray{--tone:#625c57;--pale:#e4e0da}
-.tile,.spot{display:flex;width:100%;height:100%;padding:0;align-items:center;flex-direction:column;justify-content:center;gap:.2em;border:2px solid var(--tone);background:linear-gradient(140deg,#fffbed,var(--pale));border-radius:5px;color:var(--tone);line-height:1.2;box-shadow:0 4px #2713075e;font-size:inherit}.tile b{font-family:var(--slab);font-size:1.13em}.worth{font-weight:700;color:#51423c;font-size:.94em}.worth.red,.worth.blue{background:var(--tone);color:white;padding:1px 5px;border-radius:2px}.judge{background:#453124;border-color:#e6ad65;color:#f4d191}.judge svg{height:55%;width:75%}.spot,.legal,.chosen{outline:2px solid #ffdf79;outline-offset:2px;box-shadow:0 0 12px #fcc25caf}.chosen{outline-color:white;outline-width:4px}.spot{background:#d6af521f;border:1px dashed #ffd477;font-size:1.7em;color:#ffdf84}.spot small{font-size:.51em}
+.tile,.spot{display:flex;width:100%;height:100%;padding:0;align-items:center;flex-direction:column;justify-content:center;gap:.2em;border:2px solid var(--tone);background:linear-gradient(140deg,#fffbed,var(--pale));border-radius:5px;color:var(--tone);line-height:1.2;box-shadow:0 4px #2713075e;font-size:inherit}.tile b{font-family:var(--slab);font-size:1.13em}.judge{background:#453124;border-color:#e6ad65;color:#f4d191}.judge svg{height:55%;width:75%}.spot,.legal,.chosen{outline:2px solid #ffdf79;outline-offset:2px;box-shadow:0 0 12px #fcc25caf}.chosen{outline-color:white;outline-width:4px}.spot{background:#d6af521f;border:1px dashed #ffd477;font-size:1.7em;color:#ffdf84}.spot small{font-size:.51em}
 .supply{display:flex;flex-direction:column;gap:10px;padding:12px 14px;overflow:auto;max-width:calc(3 * var(--card) + 53px)}.cards{display:flex;flex-wrap:nowrap;gap:9px;align-items:center}.card{display:block;padding:0;border:0;min-height:0;background:none;flex:none;position:relative;box-shadow:0 4px #22140e}.face{--size:var(--card,112px);width:var(--size);aspect-ratio:.87;display:flex;flex-direction:column;justify-content:space-evenly;text-align:center;align-items:center;border:3px solid var(--tone);border-radius:5px;box-shadow:inset 0 0 0 2px #fffefa,0 2px 5px #0002;background:linear-gradient(150deg,#fffcf3,#f6eaca);font-size:clamp(.875rem,calc(var(--size)*.15),1.1rem);line-height:1.1;color:var(--tone);font-weight:700}.face small{font-size:clamp(.75rem,calc(var(--size)*.135),.91rem);color:#432d2a;white-space:nowrap;letter-spacing:-.04em}.face b{font-size:1.26em;white-space:nowrap;font-family:Georgia,var(--slab)}.face span{color:var(--tone)}.dual{border-bottom-color:var(--ink)}.face.witness{--tone:#936537}.face svg{height:50%;width:85%}.face.link{--tone:#72512d}.face.link b{font-size:1.12em}.face:is(.wait,.swap,.object,.cut,.remove){--tone:#a5252c}.face:is(.wait,.swap,.object,.cut,.remove) b{font-style:italic;transform:rotate(-8deg);font-size:1.55em;text-shadow:1px 1px #ffae49}.card.selected{outline:3px solid #ffda78;outline-offset:2px;transform:translateY(-4px)}.available{box-shadow:0 2px 9px #ffb95a66}.card.muted{filter:saturate(.68) brightness(.84)}.card.muted:hover{filter:none}.logs{margin-top:4px;font-size:.92rem}.logs p{border-top:1px solid #fff2ce22;padding:6px 0;color:#eedec8}.logs p:first-of-type{color:#ffd68c}.hint{display:flex;align-items:center;gap:12px;padding:6px 16px;background:#473326;min-height:55px;font-size:.97rem}.hint strong{color:#ffd28a}.faceJudge svg{width:40px;height:40px;display:block}.tray{padding:12px 17px;display:flex;align-items:center;justify-content:center;gap:20px}.tray .heading{flex-direction:column;gap:4px}.controls{flex-wrap:wrap;justify-content:flex-end;margin-left:auto;gap:8px}.controls button{font-size:.94rem;padding:7px 12px}.controls button.primary{letter-spacing:0}
 @media(min-width:851px) and (max-height:760px){.game{--card:88px;gap:6px;padding-bottom:7px}.tray{padding:6px 14px}.hint{min-height:42px;padding:3px 12px}.player svg{width:38px}}
 @media(max-width:1000px){.game{--card:84px}.controls{gap:6px}.controls button{padding:7px 10px}.tray{gap:12px}}
@@ -64,21 +64,43 @@ body:has(.game) #scene{filter:sepia(.38) saturate(.55) brightness(.68)}
 .face.witness small{letter-spacing:.02em}
 .face.link{--tone:#705232}
 .tile.judge{background:linear-gradient(160deg,#604734,#39251c);border:2px solid #d7af73;color:#ffdf9f;box-shadow:inset 0 0 0 2px #533720,inset 0 0 0 3px #c197606e,0 3px 5px #2a160974}
-.tile.statement{justify-content:center;position:relative;padding-top:16%;gap:.24em;box-shadow:inset 0 0 0 2px #fffcf77a,0 3px 5px #27110555}
-.tag,.votes{position:absolute;top:.35em;font:700 .86em/1.1 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
-.tag{left:.41em;letter-spacing:.02em}
-.votes{right:.35em;color:#5e4633}
-.tile.statement .worth{font-size:.83em;line-height:1.2;white-space:nowrap}
-.tile.statement b{font-size:1.1em}
+/* Read both possible payouts even before a testimony has been accepted. */
+.tile.statement{
+ display:grid;grid-template-rows:21% 31% 48%;grid-template-columns:100%;
+ gap:0;position:relative;align-items:center;justify-items:stretch;
+ padding:2.5% 4%;box-shadow:inset 0 0 0 2px #fffcf77a,0 3px 5px #27110555
+}
+.card-top{display:flex;justify-content:space-between;align-items:center;font-size:clamp(11px,calc(var(--unit)*.098),15px);line-height:1;white-space:nowrap;font-variant-numeric:tabular-nums}
+.votes{display:flex;align-items:center;gap:1px;font-size:.95em;color:#5e4633}
+.votes svg{width:.88em;height:1em;fill:currentColor}
+.tile.statement b{font-size:clamp(14px,calc(var(--unit)*.123),20px);line-height:1.12}
+.rates{display:grid;grid-template-rows:1fr 1fr;grid-template-columns:100%;height:100%;min-height:0;gap:1px;font-size:clamp(11px,calc(var(--unit)*.094),15px);line-height:1;font-variant-numeric:tabular-nums}
+.rate{display:flex;align-items:center;justify-content:space-between;gap:.1em;padding:0 .34em;color:var(--tone);background:#fffaf3a8;white-space:nowrap;border-radius:3px}
+.rate>span{font-weight:700}
+.rate>span+span{display:flex;align-items:center;gap:.26em}
+.rate.zero{color:#665f59}
+.rate.current{background:var(--tone);color:#fff}
+.rate.zero.current{background:#746e67}
+.fact-true .rate{background:#fffaf2da}
+.fact-true .rate.current{background:#fff8e9;color:var(--tone);box-shadow:0 0 0 1px #fff4dbaa}
+.fact-true .rate:not(.current){background:transparent;color:#fff}
+.fact-false .rate:not(.current){color:#4b4743;background:#efefef83}
+.face .rates{height:49%;width:89%;font-size:clamp(11px,calc(var(--size)*.158),16px);gap:2px}
+.face .rate{background:#efe3cd85;padding:0 .3em}
+.face .rate span{color:inherit}
+.face .rate.red{background:#f2dad0}
+.face .rate.blue{background:#dbe7f0}
+.face .rate.zero{background:#e7e2d8}
+.sample .rates{height:39px;font-size:12px;width:100%}
 .red.fact-true{background:linear-gradient(145deg,#ce554d,#a73335);border-color:#ffd1b3}
 .blue.fact-true{background:linear-gradient(145deg,#478bdd,#205da4);border-color:#c4e5ff}
 .fact-true,.fact-true .tag{color:#fffdf5}
-.statement.fact-true .worth{background:#fff7e6;color:var(--tone)}
 .fact-false{background:linear-gradient(145deg,#d4d4d1,#aeaeaf);border-color:#757474;color:#393737}
 .fact-false .tag{color:var(--tone)}
-.fact-false .worth:not(.blue,.red){color:#373330}
-.tile.separator{background:transparent;border:2px dashed #edd6b9ad;box-shadow:none;border-radius:5px}
-.tile.separator:hover{border-color:#ffecc5}
+.tile.separator{position:relative;background:transparent;border:2px dashed #edd6b9ad;box-shadow:none;border-radius:5px}
+.tile.separator::before,.tile.separator::after{content:"";position:absolute;top:50%;left:50%;width:99%;height:0;border-top:2px dashed currentColor;color:#edd6b9ad;transform:translate(-50%,-50%) rotate(45deg);pointer-events:none}
+.tile.separator::after{transform:translate(-50%,-50%) rotate(-45deg)}
+.tile.separator:hover,.tile.separator:hover::before,.tile.separator:hover::after{border-color:#ffecc5}
 .tile.statement:is(.chosen,.legal),.tile.separator:is(.chosen,.legal){box-shadow:0 0 13px #ffcf73cf}
 .game .spot{background:#452c1c77;border-color:#fad798;color:#ffe9b6}
 .game .spot,.tile.legal{outline-color:#ffe2a1}
@@ -87,7 +109,7 @@ body:has(.game) #scene{filter:sepia(.38) saturate(.55) brightness(.68)}
 .pair.column{flex-direction:column}
 .pair i{width:35px;height:3px;background:#8c6235}
 .pair.column i{width:3px;height:22px}
-.sample{display:grid;place-content:center;width:72px;height:66px;line-height:1.4;text-align:center;border:2px solid var(--tone);border-radius:5px;font-weight:700}
+.sample{display:grid;align-content:center;grid-template-columns:100%;width:92px;min-height:94px;gap:3px;padding:5px;line-height:1.2;text-align:center;border:2px solid var(--tone);border-radius:5px;font-weight:700}
 .sample:not(.fact-true,.fact-false){background:var(--pale);color:var(--tone)}
 .sample small{font-weight:500}
 .logic-note,.verdict-scores{text-align:center}
@@ -439,6 +461,17 @@ function logicWords(g,m){
   nab:A+'假则'+B+'真',eq:first+second+'同真同假',neq:first+second+'一真一假'}
  return rules[m.op||op(m.card)]
 }
+// B is the more distant testimony. Its own score may activate before it
+// can send a fact back to A, even on a card printed B → A.
+function backNote(g,e){
+ const {b,A,B}=relation(g,e),k=e.op||op(e.card),fn=ops.get(k)[1]
+ if(b.fact)return ''
+ const st=g.states[b.id],required=fn(1)?1:-1
+ const needed=(k==='eq'||k==='neq')?st.truth:required
+ if(!needed||(!fn(st.truth)&&k!=='ba'&&k!=='bna'))return ''
+ const action=fn(needed)>0?'支持':'反对'
+ return B+'方的后置证言目前为「'+st.status+'」。须成为「事实'+(needed>0?'真':'假')+'」，才能反推并'+action+A+'方的证言。'
+}
 function effectText(g,e){
  const {A,B}=relation(g,e),v=g.activity[e.card]
  const phrase=(n,to)=>(n>0?'支持':'反对')+to+'方证言'
@@ -446,7 +479,7 @@ function effectText(g,e){
  if(v?.reverse)out.push(B+'方事实反推，'+phrase(v.reverse,A))
  if(v?.forward&&!cardAt(g,e.b).fact)out.push(A+'方'+phrase(v.forward,B))
  if(!out.length&&v?.forward)out.push(B+'方已是事实，与推导一致')
- return out.join('。')||'条件尚未满足，暂不生效'
+ return out.join('。')||backNote(g,e)||'条件尚未满足，暂不生效'
 }
 function moveText(g,m){
  const label=id=>cardLabel(g,id)
@@ -790,10 +823,10 @@ function verdictArt(winner){
       }else stamp(-5,y,['..b.....B..','..B.....B..','..W.....W..','..S.....S..','....b.B....','...KK.KK...'])
       stamp(dx-2,y,coat)
       const face=hair.slice(),bow=draw||win?0:i
-      if(win&&i!==1){
-        face[4]=blue?'...KSKSESSES':'.HSHESSESSH'
-        face[5]=blue?'..KKSSESEESE':'..SESEESES.'
-        face[6]=blue?'....KSSSSTSS':'...SSTSSSS.'
+      if(blue&&win&&i!==1){
+        face[4]='...KSKSESSES'
+        face[5]='..KKSSESEESE'
+        face[6]='....KSSSSTSS'
       }else if(bow){
         face[4]=blue?'...KSKSSSSSS':'.HSHSSSSSSH'
         face[5]=blue?'..KKSSEESSEE':'..SHEESSEE.'
@@ -1056,10 +1089,12 @@ function invite(){
 }
 function guide(){
  const rules=[
- ['开庭与得分','左边是蓝色辩方，右边是红色检方。检方先行。联机随机分配，练习时你先走。<b>证言给牌面标明的一方计分</b>，与谁放下它无关。若红色证言写着真＋1、假＋0，被采信就给检方 1 分，失信则回到 0 分。双色证言为真给主色 2 分，为假给另一方 1 分。每次操作都重算，达到目标立即胜诉。'],
- ['一回合怎么走','先从公开的 3 张证言中挑 1 张。第一张放在开庭牌下，之后沿上下左右接到已有证言旁。带前置条件的牌要接到指定颜色之后。灰牌不计分，隔断逻辑，不能使用证人，放下后只留下虚线框，可再放 1 张。红证、蓝证各按放置顺序编号，换位不改号。然后打任意张手牌，或一张也不出并选择弃掉任意张。结束时补满。'],
+ ['开庭与得分','左边是蓝色辩方，右边是红色检方。检方先行。联机随机分配，练习时你先走。<b>证言给牌面标明的一方计分</b>，与谁放下它无关。若红色证言写着真＋1、假＋0，被采信就给检方 1 分，失信则回到 0 分。双色证言为真给主色 2 分，为假给另一方 1 分。每张证言都列出真、假两种分值和得分方。高亮的一行是当前的计分结果，未采信时两行都不生效。人形标记旁的数字只表示证人的净支持数。每次操作都重算，达到目标立即胜诉。'],
+ ['一回合怎么走','先从公开的 3 张证言中挑 1 张。第一张放在开庭牌下，之后沿上下左右接到已有证言旁。带前置条件的牌要接到指定颜色之后。灰牌不计分，隔断逻辑，不能使用证人，放下后用虚线框和虚线叉表示，可再放 1 张。红证、蓝证各按放置顺序编号，换位不改号。然后打任意张手牌，或一张也不出并选择弃掉任意张。结束时补满。'],
  ['证人和永久事实','选证人、点证言，再选支持或反对。双方都可支持或反对任意颜色。支持与反对互相抵消，平手未采信。每回合每条证言最多接受一张证人。两次同向且没有相反逻辑时锁定为事实真（红、蓝实色底）或事实假（灰底），此后不能推翻。'],
  ['逻辑如何生效','相邻两条证言可以连一张逻辑牌。距离开庭较近为 A，较远为 B。选牌后点两条发光证言，对照上下或左右方位确认。出现发光连线，表示这条逻辑正在传递支持或反对。点连线可以查看推导方向。禁止闭环、重复连接和与事实冲突。A→B 在 A 为真时支持 B，A 为假时无法据此判断 B。若 B 已经是事实假，可反推 A 为假。<br><br>一枚证人标记与一份同向逻辑，或强逻辑直接推定，都会让证言成为逻辑真或逻辑假。此时只能顺势补证人，不能逆向打证人，也不能用它反推。拆掉逻辑后会重新计算。'],
+ ['为什么 B→A 没有亮？','网页版把从后置 B 到前置 A 的推导视为反推。B 只有一位证人支持时，已经能按真计分，但还不能反推。B 成为「事实真」后，B→A 才会支持 A。单靠逻辑成为「逻辑真」也不能反推。A 的得分仍取决于它自己的牌面和其他支持、反对。'],
+ ['练习对手怎么出牌','练习对手只看当前一步。放牌时偏好己方高分证言，其次是隔断，最后是对方证言。相同牌面优先放在靠近开庭的格子。出手牌时会试算眼前的分差，优先取胜，略偏好支持己方，同分时随机选。它保留起手牌，回应时优先出异议，其次出等等。'],
  ['五种辩术与徽章','<b>异议</b> 取消对手刚出的手牌。<b>等等</b> 在对手放证言或出手牌后插入一次出牌。<b>看招</b> 拆掉一条逻辑。<b>逆转</b> 交换相邻证言，标记随牌，逻辑留在原位。<b>肃静</b> 移除没有证人标记的末端证言。完整局起手可换一次牌，每人有一次出示徽章刷新公开证言的机会。'],
  ['网页版的补充约定','第一、二庭分别采用 3 分和 4 分的精简牌组。完整庭按 6 分结算。逻辑推导中暂时采信或失信按 1 份，事实或逻辑锁定按 2 份传递，支持与反对抵消。前置颜色按最近路径判定。起手换牌和徽章按演示补充。手牌堆空后重洗弃牌，无可放证言时跳过放牌。证言停摆且连续 4 回合分数未变，或打满 80 回合，按现有高分裁定，同分平局。'],
  ['联机与隐私','朋友通过房间码或邀请链接入座。房间码只发给对战的朋友。联机使用 PeerJS 建立直连，房主的浏览器负责裁定并保存牌局，因此只建议和信任的朋友玩。房主应保持页面开启。断线时可在原浏览器选择重返上庭。不同网络可能限制直连。']]
@@ -1073,19 +1108,23 @@ const effect={witness:'支持或反对一条证言',object:'取消对手刚打�
 const short={witness:'支持 / 反对',object:'取消手牌',cut:'拆除逻辑',swap:'相邻换位',wait:'立即出牌',remove:'移除末端'}
 const cname=i=>['red','blue','gray'][i]
 const no=id=>cardLabel(table,id)
+function rates(p,truth=0){
+ const row=(sign,seat,amount)=>'<span class="rate '+cname(seat)+(amount?'':' zero')+(truth===sign?' current':'')+'"'+(truth===sign?' aria-current="true"':'')+'><span>'+(sign>0?'真':'假')+'</span><span>'+name(seat)+' <span>+'+amount+'</span></span></span>'
+ return '<span class="rates">'+row(1,p.c,p.val)+row(-1,1-p.c,p.alt)+'</span>'
+}
 function face(id,base=''){
  let p=testimony(id),k=kind(id)
- if(k==='place')return '<span class="face '+cname(p.c)+(p.alt?' dual':'')+' '+base+'"><small>'+colorName[p.c]+'证</small>'+(p.c===2?'<b>隔断</b><small>可再放 1 张</small>':'<b>真 +'+p.val+'</b><span class="'+(p.alt?cname(1-p.c):'gray')+'">假 +'+p.alt+'</span><small>'+(p.req===null?'不限前置':'前置须'+colorName[p.req]+'色')+'</small>')+'</span>'
+ if(k==='place')return '<span class="face '+cname(p.c)+(p.alt?' dual':'')+' '+base+'"><small>'+colorName[p.c]+'证</small>'+(p.c===2?'<b>隔断</b><small>可再放 1 张</small>':rates(p)+'<small>'+(p.req===null?'不限前置':'前置须'+colorName[p.req]+'色')+'</small>')+'</span>'
  return '<span class="face '+k+' '+base+'"><small>'+(k==='link'?'逻辑':k==='witness'?witnessName(id):'辩术')+'</small>'+(k==='witness'?witnessPixel(id):'<b>'+(k==='link'?signs[op(id)]:titles[k])+'</b>')+'<small>'+(k==='link'?explain[op(id)]:short[k])+'</small></span>'
 }
 function tile(p){
- const st=table.states[p.id],s=st.truth>0?p.c:1-p.c,points=st.truth>0?p.val:p.alt
+ const st=table.states[p.id]
  const valid=choices().some(m=>m.id===p.id||((m.a===p.id||m.b===p.id)&&(first===null||first===m.a||first===m.b)))
  const state=first===p.id?' chosen':valid?' legal':''
  if(p.c===2)return '<button type="button" aria-label="隔断" data-do="tile:'+p.id+'" class="tile separator'+state+'"></button>'
- const mark=p.mark&&!p.fact?'<span class="votes" aria-label="证人'+(p.mark>0?'支持':'反对')+Math.abs(p.mark)+'">'+(p.mark>0?'＋':'−')+Math.abs(p.mark)+'</span>':''
+ const mark=p.mark&&!p.fact?'<span class="votes" aria-label="证人'+(p.mark>0?'支持':'反对')+Math.abs(p.mark)+'"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M3 0h4v1h1v4H7v1H3V5H2V1h1zm-1 7h6v1h2v4H0V8h2z"/></svg>'+(p.mark>0?'+':'−')+Math.abs(p.mark)+'</span>':''
  const fact=p.fact>0?' fact-true':p.fact<0?' fact-false':''
- return button('tile:'+p.id,'<span class="tag">'+caption(p)+'</span>'+mark+'<b>'+st.status+'</b><span class="worth '+(points&&st.truth?cname(s):'')+'">'+(points&&st.truth?name(s)+' +'+points:'不计分')+'</span>','tile statement '+cname(p.c)+fact+state)
+ return button('tile:'+p.id,'<span class="card-top"><span class="tag">'+caption(p)+'</span>'+mark+'</span><b>'+st.status+'</b>'+rates(p,st.truth),'tile statement '+cname(p.c)+fact+state)
 }
 
 const choices=()=>table.moves.filter(m=>m.card===pick)
@@ -1171,8 +1210,8 @@ function render(){
 function fit(){
  const st=get('stage'),mat=get('mat');if(!st||!mat)return
  const n=+mat.style.getPropertyValue('--cols'),r=+mat.style.getPropertyValue('--rows')
- const step=Math.max(97,Math.min(166,(st.clientWidth-10)/n,(st.clientHeight-10)/r))*zoom
- mat.style.setProperty('--unit',Math.max(93,step)+'px')
+ const step=Math.max(104,Math.min(166,(st.clientWidth-10)/n,(st.clientHeight-10)/r))*zoom
+ mat.style.setProperty('--unit',Math.max(99,step)+'px')
  const target=mat.querySelector('.chosen')?.parentElement||mat.querySelector('.legal,.spot')?.parentElement
  const midX=(st.scrollWidth-st.clientWidth)/2,midY=(st.scrollHeight-st.clientHeight)/2
  st.scrollLeft=target?Math.max(0,target.offsetLeft-st.clientWidth/2):midX
@@ -1199,7 +1238,7 @@ function onCard(id){
  const moves=table.moves.filter(m=>m.card===id)
  if(!moves.length){
  const t=testimony(id)
- const text=k==='place'?(t.c===2?'隔断逻辑，放下后可以再放一张证言。':(t.req===null?'无前置限制。':'前置须为'+colorName[t.req]+'色。')+'为真时'+name(t.c)+'得 '+t.val+' 分。'+(t.alt?'为假时'+name(1-t.c)+'得 1 分。':'')):k==='link'?explain[op(id)]+'。请选择相邻且还未连通的证言。':effect[k]
+ const text=k==='place'?(t.c===2?'隔断逻辑，放下后可以再放一张证言。':(t.req===null?'无前置限制。':'前置须为'+colorName[t.req]+'色。')+'为真时'+name(t.c)+'得 '+t.val+' 分。'+'为假时'+name(1-t.c)+'得 '+t.alt+' 分。'):k==='link'?explain[op(id)]+'。请选择相邻且还未连通的证言。':effect[k]
  show(k==='witness'?'证人 · '+witnessName(id):titles[k],'<div class="line">'+face(id)+'</div><p>'+text+'</p><small>当前阶段或场上的证言不符合这张牌的使用条件。</small>');return
  }
  if(k==='object'||k==='wait')return confirmMove(moves[0])
@@ -1224,7 +1263,9 @@ function inspect(id){
 }
 function confirmMove(m){
  if(m.type==='link'){
-  show(logicWords(table,m),pairPreview(table,m)+'<div class="line">'+button('close','取消','hollow')+dataBtn(m,'放置逻辑','primary')+'</div>')
+  const sends=ops.get(op(m.card))[0](table.states[m.a].truth)
+  const why=sends?'':backNote(table,m)
+  show(logicWords(table,m),pairPreview(table,m)+(why?'<p class="logic-note">'+why+'</p>':'')+'<div class="line">'+button('close','取消','hollow')+dataBtn(m,'放置逻辑','primary')+'</div>')
   return
  }
  const t={object:'取消对方打出的这张手牌。',wait:'在对方的牌结算后立即获得一次出牌机会。',badge:'本局限一次，刷新三张公开证言。'}
@@ -1233,7 +1274,7 @@ function confirmMove(m){
 }
 function pairPreview(g,m){
  const {a,b,ordered,horizontal}=relation(g,m)
- const card=p=>'<span class="sample '+cname(p.c)+(p.fact>0?' fact-true':p.fact<0?' fact-false':'')+'">'+colorName[p.c]+'证<small>'+g.states[p.id].status+'</small></span>'
+ const card=p=>'<span class="sample '+cname(p.c)+(p.fact>0?' fact-true':p.fact<0?' fact-false':'')+'">'+colorName[p.c]+'证<small>'+g.states[p.id].status+'</small>'+rates(p,g.states[p.id].truth)+'</span>'
  return '<div class="pair '+(horizontal?'row':'column')+'">'+card(ordered?a:b)+'<i></i>'+card(ordered?b:a)+'</div>'
 }
 
